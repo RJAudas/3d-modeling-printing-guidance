@@ -1,0 +1,223 @@
+{
+  "A02": {
+    "id": "A02",
+    "name": "Interchangeable lid closures",
+    "gallery": "A",
+    "intent": "Compare a manual hook and a recessed button release on the same hinged enclosure.",
+    "installation": "Lower the left wall, slide in the floor, lower the right wall, seat the independent collar, then snap the lid into the rear bearing.",
+    "release": "Press the recessed front pad before swinging the lid. For teardown, remove the lid, release both structural collar hooks and reverse wall assembly.",
+    "retention": "The lid hook blocks lift and its snap pivot is axially captured. The outboard stop bears at 100 degrees. The collar retains the wall seams independently.",
+    "print_considerations": "Print wall and latch trials before applying decorative changes. Keep the rear sweep, access wells and collar release pads clear.",
+    "asset": "phase1-assemblies.blend",
+    "collection": "A02 MASTER",
+    "source": "scripts/demos.py",
+    "dependencies": [
+      "A01",
+      "J20",
+      "J21",
+      "G02-002",
+      "G03-003",
+      "G03-008",
+      "G02-010"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Front",
+      "Back",
+      "Left",
+      "Floor",
+      "Right",
+      "Collar",
+      "Lid"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "pivot_xyz_mm": [
+        0,
+        38,
+        39
+      ],
+      "opening_deg": 100,
+      "button_stroke_mm": 4,
+      "latch_datum_xyz_mm": [
+        17,
+        -34,
+        35
+      ]
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "A01-scale interface fixture with an 80 × 50 × 24 mm storage witness. Size the internal clearance and service opening for the intended contents. Confirm access, clip recovery and stop strength.",
+    "variants": [
+      "Manual hook on common interface"
+    ],
+    "stages": [
+      "Lower first side",
+      "Feed bottom from right",
+      "Lower final side over base",
+      "Seat collar and clips",
+      "Seat hinge and front catch",
+      "Button release",
+      "Button open and close",
+      "Manual hook release",
+      "Manual hook open and close",
+      "Remove structural collar after lid"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 17
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/A-digital.json"
+  },
+  "A03": {
+    "id": "A03",
+    "name": "Interchangeable actuator panel",
+    "gallery": "A",
+    "intent": "Compare four input cartridges against one guided mechanical witness.",
+    "installation": "Lower a cartridge into the receiver rebate. Feed the twin service pins from the front through both flange rails, then clip the right tip.",
+    "release": "Press or rock the input and watch the square flag below the frame. Reset the witness by hand or orient the fixture so gravity keeps the flag in contact.",
+    "retention": "The rebate locates the cartridge and the clipped service yoke blocks lift. The receiver guides the indicator and its lower shoulder prevents pull-through.",
+    "print_considerations": "Keep the indicator channel clear. Spring cartridges require the designated external coils. Inspect each module in isolation.",
+    "asset": "phase1-assemblies.blend",
+    "collection": "A03 MASTER",
+    "source": "scripts/demos.py",
+    "dependencies": [
+      "G04-001",
+      "G04-002",
+      "G02-001",
+      "G04-009",
+      "G13-014"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Receiver",
+      "Module frame",
+      "Service yoke",
+      "Yoke clip",
+      "Output witness",
+      "Indicator clip",
+      "Plunger",
+      "Clip"
+    ],
+    "nonprintable_proxies": [
+      "Compression spring",
+      "Return coil"
+    ],
+    "dimensions": {
+      "flange_mm": [
+        80,
+        38,
+        3
+      ],
+      "linear_stroke_mm": 4,
+      "rocker_rotation_deg": 14
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "The flag follows the input under gravity or manual bias. Verify spring return, pin and clip handling, and actual cartridge exchange.",
+    "variants": [
+      "Plain plunger",
+      "Coil-return plunger",
+      "Pivot lever",
+      "Right-angle input"
+    ],
+    "stages": [
+      "Install Output witness",
+      "Install Indicator clip",
+      "Install Module frame",
+      "Install Service yoke",
+      "Install Yoke clip",
+      "Plain plunger drives flag",
+      "Coil-return plunger drives flag",
+      "Pivot lever drives flag",
+      "Right-angle input drives flag"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/A-digital.json"
+  },
+  "A04": {
+    "id": "A04",
+    "name": "Engineering feature test board",
+    "gallery": "A",
+    "intent": "Compare eight separate coupons with their mating envelopes in the intended print orientation.",
+    "installation": "Select one coupon by label. Feed its gauge along its bore or pocket entry and inspect the seating surface in section.",
+    "release": "Withdraw the removable proxy along the original access direction.",
+    "retention": "Shoulders locate hardware. Pocket roofs trap side-loaded elements.",
+    "print_considerations": "Print horizontal bores on their feet. Keep head seats, closed floors and access wells facing up. The disk and nut require actual hardware.",
+    "asset": "phase1-assemblies.blend",
+    "collection": "A04 MASTER",
+    "source": "scripts/demos.py",
+    "dependencies": [
+      "G13-010",
+      "G13-003",
+      "G13-004",
+      "G13-002",
+      "G13-007",
+      "G13-013",
+      "G13-009"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Round roof - Sample",
+      "Peaked roof - Sample",
+      "Flat seat - Sample",
+      "Conical seat - Sample",
+      "Blind floor - Sample",
+      "Trapped nut - Sample",
+      "Shielded button - Sample",
+      "Captured disc - Carrier",
+      "Captured disc - Shutter"
+    ],
+    "nonprintable_proxies": [
+      "Round roof - Shaft gauge",
+      "Peaked roof - Shaft gauge",
+      "Flat seat - Flat-head shoulder proxy",
+      "Conical seat - Conical head proxy",
+      "Blind floor - Depth pin",
+      "Trapped nut - Hex nut proxy",
+      "Shielded button - Stroke gauge",
+      "Captured disc - Magnet proxy"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Separate digital comparison coupons. Fit-dependent models require target-specific inputs before print release.",
+    "variants": [],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": -20
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "static feature",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/A-digital.json"
+  }
+}

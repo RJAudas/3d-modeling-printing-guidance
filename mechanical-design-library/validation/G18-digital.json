@@ -1,0 +1,204 @@
+{
+  "G18-001": {
+    "travel": [
+      {
+        "stage": "Install Shaft gauge",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Round horizontal control": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 224,
+        "mesh_sha256": "34e4f22d54c975cfff5b006a3dfdbda067fd6ec33038f6aad4370e9313cba0d5",
+        "min_face_mm2": 0.06136306146206161,
+        "volume_mm3": 3783.63829,
+        "bounds_mm": [
+          -12.0,
+          -5.0,
+          0.0,
+          12.0,
+          5.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Shaft gauge": {
+        "triangles": 252,
+        "mesh_sha256": "afdec14cb33fe2b73a5b031c1bf54d12a7ad4ec7cf3bcfcd16b5b712d36acd88",
+        "min_face_mm2": 0.007551681510733488,
+        "volume_mm3": 702.58686,
+        "bounds_mm": [
+          -4.0,
+          -7.0,
+          4.0,
+          4.0,
+          7.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G18-002": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Horizontal underside": {}
+    },
+    "master_meshes": {
+      "Sloped underside": {
+        "triangles": 16,
+        "mesh_sha256": "5a91f7e26fc8a3ce4b5cc37efa0a595bd781d6e05d1de2836b9ec8ab0e23ae13",
+        "min_face_mm2": 20.0,
+        "volume_mm3": 1680.0,
+        "bounds_mm": [
+          -9.0,
+          -5.0,
+          0.0,
+          9.0,
+          5.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G18-003": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Bridge sample": {
+        "triangles": 36,
+        "mesh_sha256": "596ebc72f8987f2940b2a7b11d380c4875d3a9b206dacf1320a250cb2ca98214",
+        "min_face_mm2": 5.0,
+        "volume_mm3": 880.0,
+        "bounds_mm": [
+          -10.0,
+          -4.0,
+          0.0,
+          10.0,
+          4.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G18-004": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "After removal": {}
+    },
+    "master_meshes": {
+      "Print with membrane": {
+        "triangles": 1070,
+        "mesh_sha256": "6d42055921bfeeca6fc77260821689b8886e672f0f3603f4b2937527567f4faa",
+        "min_face_mm2": 0.0016971026517005328,
+        "volume_mm3": 1645.92965,
+        "bounds_mm": [
+          -9.0,
+          -9.0,
+          0.0,
+          9.0,
+          9.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G18-005": {
+    "travel": [
+      {
+        "stage": "Install Shelf with lap",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Unsplit upright": {},
+      "Independent print poses": {}
+    },
+    "master_meshes": {
+      "Upright with lap": {
+        "triangles": 36,
+        "mesh_sha256": "0ee28a08bc5f8a9d1e76df3a1a5f790aa88e9559f6d351d5c3a1e760387b19d0",
+        "min_face_mm2": 0.25,
+        "volume_mm3": 700.0,
+        "bounds_mm": [
+          -4.0,
+          -5.0,
+          0.0,
+          4.0,
+          5.0,
+          16.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Shelf with lap": {
+        "triangles": 24,
+        "mesh_sha256": "c3c8cfdca3e0ba5fed471420ae717208957480acf5a4b2489d49c5cfd7d1e771",
+        "min_face_mm2": 3.0,
+        "volume_mm3": 420.0,
+        "bounds_mm": [
+          0.0,
+          -5.0,
+          14.0,
+          16.0,
+          5.0,
+          17.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G18-006": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Square edge": {}
+    },
+    "master_meshes": {
+      "Relieved edges": {
+        "triangles": 20,
+        "mesh_sha256": "9b6443f04c96da46767d9557ab3772183f7ed2e927d914207d719c068d0d1eb6",
+        "min_face_mm2": 1.375,
+        "volume_mm3": 1077.5,
+        "bounds_mm": [
+          -9.0,
+          -5.0,
+          0.0,
+          9.0,
+          5.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

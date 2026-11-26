@@ -1,0 +1,305 @@
+{
+  "G17-001": {
+    "id": "G17-001",
+    "name": "Ribbed rotary knob",
+    "gallery": "G17",
+    "intent": "Grip a small knob around its axial ribs.",
+    "installation": "Pinch opposite ribs and turn about the center; leave the hub available for the target attachment.",
+    "release": "",
+    "retention": "Check rib spacing for fingertips and keep the mounting region backed.",
+    "print_considerations": "Print on the broad base. Inspect the user-contact edges in the intended orientation.",
+    "asset": "G17-ergonomics-and-user-interaction.blend",
+    "collection": "G17-001 MASTER",
+    "source": "scripts/phase2_grips.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Grip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "ribs": 14,
+      "height_mm": 10
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Smooth reference"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G17-digital.json",
+    "aliases": [
+      "axial grip ribs",
+      "turn a knob"
+    ],
+    "study_asset": "G17-ergonomics-and-user-interaction.blend",
+    "study_scene": "G17-001 · Ribbed rotary knob",
+    "local_collection": "G17-001 MASTER"
+  },
+  "G17-002": {
+    "id": "G17-002",
+    "name": "Textured thumbwheel",
+    "gallery": "G17",
+    "intent": "Roll a low disk with a coarse crossed grip texture.",
+    "installation": "Run a thumb tangentially over the crossed rows of raised pads.",
+    "release": "",
+    "retention": "The grip relief is modeled geometry. Resolution and comfort depend on print and user.",
+    "print_considerations": "Print on the broad base. Inspect the user-contact edges in the intended orientation.",
+    "asset": "G17-ergonomics-and-user-interaction.blend",
+    "collection": "G17-002 MASTER",
+    "source": "scripts/phase2_grips.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Grip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "repeats": 14,
+      "disk_height_mm": 6
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Smooth reference"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G17-digital.json",
+    "aliases": [
+      "grippy wheel edge",
+      "coarse diamond texture"
+    ],
+    "study_asset": "G17-ergonomics-and-user-interaction.blend",
+    "study_scene": "G17-002 · Textured thumbwheel",
+    "local_collection": "G17-002 MASTER"
+  },
+  "G17-003": {
+    "id": "G17-003",
+    "name": "Winged thumb grip",
+    "gallery": "G17",
+    "intent": "Turn a hub using two broad finger wings.",
+    "installation": "Pinch the rounded wings and turn around the hub.",
+    "release": "",
+    "retention": "Check wing root thickness and knuckle clearance at the intended installation.",
+    "print_considerations": "Print on the broad base. Inspect the user-contact edges in the intended orientation.",
+    "asset": "G17-ergonomics-and-user-interaction.blend",
+    "collection": "G17-003 MASTER",
+    "source": "scripts/phase2_grips.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Grip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "wing_span_mm": 25.6,
+      "wing_thickness_mm": 5
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G17-digital.json",
+    "aliases": [
+      "wing knob",
+      "thumb wings"
+    ],
+    "study_asset": "G17-ergonomics-and-user-interaction.blend",
+    "study_scene": "G17-003 · Winged thumb grip",
+    "local_collection": "G17-003 MASTER"
+  },
+  "G17-004": {
+    "id": "G17-004",
+    "name": "Pull tab and finger loop",
+    "gallery": "G17",
+    "intent": "Pull a plate along its length through an open finger loop.",
+    "installation": "Approach through the opening, then pull along the plane toward the free end.",
+    "release": "",
+    "retention": "The open loop can snag. Check finger access and both sides of the root.",
+    "print_considerations": "Print on the broad base. Inspect the user-contact edges in the intended orientation.",
+    "asset": "G17-ergonomics-and-user-interaction.blend",
+    "collection": "G17-004 MASTER",
+    "source": "scripts/phase2_grips.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Grip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "opening_length_mm": 25,
+      "opening_width_mm": 17,
+      "root_thickness_mm": 3
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G17-digital.json",
+    "aliases": [
+      "give me a pull loop",
+      "grab tab"
+    ],
+    "study_asset": "G17-ergonomics-and-user-interaction.blend",
+    "study_scene": "G17-004 · Pull tab and finger loop",
+    "local_collection": "G17-004 MASTER"
+  },
+  "G17-005": {
+    "id": "G17-005",
+    "name": "Recessed finger grip",
+    "gallery": "G17",
+    "intent": "Reach a panel or lift edge by fingertip.",
+    "installation": "Reach through the open upper edge before lifting the panel.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Preserve the stock under the scoop and the storage keep-out.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-012 MASTER",
+    "source": "scripts/phase2_grips.py",
+    "dependencies": [
+      "G13-012"
+    ],
+    "canonical_ref": "G13-012",
+    "implementation": "alias",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Finger envelope"
+    ],
+    "dimensions": {},
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Finger envelope"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G17-digital.json",
+    "aliases": [
+      "finger notch",
+      "thumb scoop"
+    ],
+    "study_asset": "G17-ergonomics-and-user-interaction.blend",
+    "study_scene": "G17-005 · Recessed finger grip",
+    "local_collection": "G17-005 SOURCE VIEW",
+    "canonical_evidence": "validation/G13-digital.json"
+  },
+  "G17-006": {
+    "id": "G17-006",
+    "name": "Tactile locator and thumb ramp",
+    "gallery": "G17",
+    "intent": "Find a raised marker and follow a shallow ramp by touch.",
+    "installation": "Approach along the long axis from the dot toward the high end.",
+    "release": "",
+    "retention": "Check marker resolution and edge feel. The pad stays fixed.",
+    "print_considerations": "Print on the broad base. Inspect the user-contact edges in the intended orientation.",
+    "asset": "G17-ergonomics-and-user-interaction.blend",
+    "collection": "G17-006 MASTER",
+    "source": "scripts/phase2_grips.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Grip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "marker_diameter_mm": 3.2,
+      "ramp_height_above_pad_mm": 2
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G17-digital.json",
+    "aliases": [
+      "tactile dot",
+      "thumb approach ramp"
+    ],
+    "study_asset": "G17-ergonomics-and-user-interaction.blend",
+    "study_scene": "G17-006 · Tactile locator and thumb ramp",
+    "local_collection": "G17-006 MASTER"
+  }
+}

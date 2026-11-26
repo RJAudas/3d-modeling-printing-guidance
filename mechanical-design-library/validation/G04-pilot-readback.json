@@ -1,0 +1,35 @@
+{
+  "file": "G04-buttons-and-actuators.blend",
+  "sha256": "7da2c46e54ba8e7ec53b3564a6e4851fc957e05f8849047b3350d31b95250e78",
+  "opening_scene": "00 \u00b7 Buttons and actuators",
+  "phase": "pilot",
+  "self_contained": true,
+  "patterns": {
+    "G04-001": {
+      "Guide": {
+        "faces": 528,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 964.65078
+      },
+      "Plunger": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1290.18571
+      },
+      "Clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 71.1078
+      }
+    }
+  },
+  "clean_append": {
+    "G04-001 MASTER": 3
+  }
+}

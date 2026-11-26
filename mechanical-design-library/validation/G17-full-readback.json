@@ -1,0 +1,71 @@
+{
+  "file": "G17-ergonomics-and-user-interaction.blend",
+  "sha256": "888c2e16f8af98733c1ecda7800312bed60740d4ea58b9f50834ce29ecd2d261",
+  "opening_scene": "00 \u00b7 Ergonomics and user interaction",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G17-001": {
+      "Grip": {
+        "faces": 896,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3309.84415
+      }
+    },
+    "G17-002": {
+      "Grip": {
+        "faces": 5320,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2821.75879
+      }
+    },
+    "G17-003": {
+      "Grip": {
+        "faces": 564,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 915.6353
+      }
+    },
+    "G17-004": {
+      "Grip": {
+        "faces": 540,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 704.88212
+      }
+    },
+    "G17-005": {
+      "Sample": {
+        "faces": 168,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3275.63441
+      }
+    },
+    "G17-006": {
+      "Grip": {
+        "faces": 198,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 616.74182
+      }
+    }
+  },
+  "clean_append": {
+    "G17-001 MASTER": 1,
+    "G17-002 MASTER": 1,
+    "G17-003 MASTER": 1,
+    "G17-004 MASTER": 1,
+    "G17-006 MASTER": 1,
+    "G13-012 MASTER": 1
+  }
+}

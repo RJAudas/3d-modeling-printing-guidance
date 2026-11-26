@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "scene": "00 · Printability and manufacturing patterns",
+    "path": "scene-previews/G18/overview.webp",
+    "sha256": "d7bb5b2e8e85218778493679ff5b76e7c3a8f5cbccf6c935adf438fe5ec49b59",
+    "source_blend_sha256": "ce737927f33b862974978024b11c202efc5e42f220bf2f1845f39d9f565d5838"
+  },
+  "G18-001": {
+    "scene": "G18-001 · Self-supporting horizontal opening",
+    "path": "scene-previews/G18/G18-001.webp",
+    "sha256": "2fe929f5c2dcf65f62deff888febf11cbaa8bca372c5f598abcf5b8f816c1a42",
+    "source_blend_sha256": "ce737927f33b862974978024b11c202efc5e42f220bf2f1845f39d9f565d5838"
+  },
+  "G18-002": {
+    "scene": "G18-002 · Chamfer under a ledge",
+    "path": "scene-previews/G18/G18-002.webp",
+    "sha256": "f06db1ba2b7784097d52440a78b83ca668b1bf86237c0e3e4973e0c16ee4c4e0",
+    "source_blend_sha256": "ce737927f33b862974978024b11c202efc5e42f220bf2f1845f39d9f565d5838"
+  },
+  "G18-003": {
+    "scene": "G18-003 · Short bridge over an open slot",
+    "path": "scene-previews/G18/G18-003.webp",
+    "sha256": "ebad5247d8e10a3034d27b055da9431284201316fdb51f92233d1e806a891366",
+    "source_blend_sha256": "ce737927f33b862974978024b11c202efc5e42f220bf2f1845f39d9f565d5838"
+  },
+  "G18-004": {
+    "scene": "G18-004 · Sacrificial membrane",
+    "path": "scene-previews/G18/G18-004.webp",
+    "sha256": "1598ef4054259b47ea2075447dd6330690d679b0718fc2368c9838195ff8b644",
+    "source_blend_sha256": "ce737927f33b862974978024b11c202efc5e42f220bf2f1845f39d9f565d5838"
+  },
+  "G18-005": {
+    "scene": "G18-005 · Split for print orientation",
+    "path": "scene-previews/G18/G18-005.webp",
+    "sha256": "cf7038a62582738254fd585a66f7e8fc56d72960e4ace881ef5e9483e19f4435",
+    "source_blend_sha256": "ce737927f33b862974978024b11c202efc5e42f220bf2f1845f39d9f565d5838"
+  },
+  "G18-006": {
+    "scene": "G18-006 · First-layer edge relief",
+    "path": "scene-previews/G18/G18-006.webp",
+    "sha256": "40db0cfde205a6f874e28bc533d27e5a9f1b8fc6d9086c918c333b57e3b26937",
+    "source_blend_sha256": "ce737927f33b862974978024b11c202efc5e42f220bf2f1845f39d9f565d5838"
+  }
+}

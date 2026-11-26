@@ -1,0 +1,57 @@
+{
+  "standalone_sha256_verified": 66,
+  "mixed_files_verified": 4,
+  "guides": {
+    "${CODEX_SKILLS_DIR}/design-durable-fdm-parts/SKILL.md": {
+      "before": "7ff2769df8f40e07443e383d1b73dd789d2c864dc01616b6cab0f7422d5fad43",
+      "after": "fc472603e9736ef567c28bbe5dc698be21a18c982aa863bbc277887320f939d8",
+      "original_bytes_recovered": true,
+      "discovery_edits": [
+        [
+          "For hinges, closures, controls and cut features, start with the ",
+          "For joints, motion guides, flexures, indexing, reinforcement, hardware seats, mounts, grips and printability examples, start with the "
+        ],
+        [
+          "For a model edit, resolve the gallery and MASTER collection, inspect the sequence, bind the target fit inputs and verify assembly, operation and removal.",
+          "For a model edit, resolve the canonical MASTER, inspect its study poses and evidence, apply the target fit policy and verify the adapted geometry in use."
+        ]
+      ]
+    },
+    "${GUIDE_PROJECT_ROOT}/skill_packages/design-durable-fdm-parts/SKILL.md": {
+      "before": "7ff2769df8f40e07443e383d1b73dd789d2c864dc01616b6cab0f7422d5fad43",
+      "after": "fc472603e9736ef567c28bbe5dc698be21a18c982aa863bbc277887320f939d8",
+      "original_bytes_recovered": true,
+      "discovery_edits": [
+        [
+          "For hinges, closures, controls and cut features, start with the ",
+          "For joints, motion guides, flexures, indexing, reinforcement, hardware seats, mounts, grips and printability examples, start with the "
+        ],
+        [
+          "For a model edit, resolve the gallery and MASTER collection, inspect the sequence, bind the target fit inputs and verify assembly, operation and removal.",
+          "For a model edit, resolve the canonical MASTER, inspect its study poses and evidence, apply the target fit policy and verify the adapted geometry in use."
+        ]
+      ]
+    },
+    "${GUIDE_PROJECT_ROOT}/.agents/skills/prepare-ai-deck-boxes/SKILL.md": {
+      "before": "c9a322f2434147e1ae40c3845d605c0889c74eb9a075f2753f82e3d9da00f426",
+      "after": "c9a322f2434147e1ae40c3845d605c0889c74eb9a075f2753f82e3d9da00f426",
+      "original_bytes_recovered": true,
+      "discovery_edits": []
+    },
+    "${GUIDE_PROJECT_ROOT}/guides/README.md": {
+      "before": "978dc428e8bf70108dd81e6e7a64bd94718df810f20d3fe4a6b28f0b6adc6909",
+      "after": "c8dc6b934c65b87c69e481a853994cc64d25a3f919a20a5c173735d4ea9f11cc",
+      "original_bytes_recovered": true,
+      "discovery_edits": [
+        [
+          "Choose a hinge, latch, button or pocket from a Blender example",
+          "Choose a mechanical pattern or printability feature from a Blender example"
+        ],
+        [
+          "pinless pivot, clicks shut, push to release, hidden hinge, cover a screw head, guarded button, removable module",
+          "hinge, latch, actuator, cutout, slide, spring, indexer, rib, hardware seat, mount, grip, bridge"
+        ]
+      ]
+    }
+  }
+}

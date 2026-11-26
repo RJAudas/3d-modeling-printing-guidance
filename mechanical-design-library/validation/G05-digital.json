@@ -1,0 +1,362 @@
+{
+  "G05-001": {
+    "travel": [
+      {
+        "stage": "Install Slider",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Travel",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Transverse displacement",
+        "intersection_mm3": 25.0,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Channel": {
+        "triangles": 28,
+        "mesh_sha256": "adc0de15cc5580ada001c130e3c2b3f9656f790c4d4a19a9e1c87ce3b267dc5d",
+        "min_face_mm2": 5.0,
+        "volume_mm3": 1584.0,
+        "bounds_mm": [
+          -18.0,
+          -6.0,
+          0.0,
+          18.0,
+          6.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Slider": {
+        "triangles": 12,
+        "mesh_sha256": "0224764f4d7f2f2002774f9da6fc68e7aa1c33e4f43f21ea971249f30ae839e5",
+        "min_face_mm2": 24.0,
+        "volume_mm3": 480.0,
+        "bounds_mm": [
+          -12.0,
+          -4.0,
+          2.0,
+          -2.0,
+          4.0,
+          8.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G05-002": {
+    "travel": [
+      {
+        "stage": "Install Carriage plate",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Travel",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Lift against track lips",
+        "intersection_mm3": 20.386364,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Track": {
+        "triangles": 28,
+        "mesh_sha256": "2f0b108a193fa3c1e2989123421d3f379f854f492b46494a15b671fa91c81c56",
+        "min_face_mm2": 7.129999459981917,
+        "volume_mm3": 3506.40001,
+        "bounds_mm": [
+          -18.0,
+          -9.0,
+          -1.0,
+          18.0,
+          9.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Carriage plate": {
+        "triangles": 34,
+        "mesh_sha256": "f54ae2348d4d6de148a55acc6a97c6c9b2af453a0f04599e94909effe52fb42e",
+        "min_face_mm2": 2.0999999046325684,
+        "volume_mm3": 706.0,
+        "bounds_mm": [
+          -12.0,
+          -7.0,
+          1.600000023841858,
+          -2.0,
+          7.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G05-003": {
+    "travel": [
+      {
+        "stage": "Install Carriage plate",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Travel",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Lift against track lips",
+        "intersection_mm3": 25.0,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Track": {
+        "triangles": 44,
+        "mesh_sha256": "ece2d1aa535edd5e28803b9fa18e3f227a445164bd4659b113219b014a7e0695",
+        "min_face_mm2": 2.5,
+        "volume_mm3": 3438.0,
+        "bounds_mm": [
+          -18.0,
+          -9.0,
+          -1.0,
+          18.0,
+          9.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Carriage plate": {
+        "triangles": 54,
+        "mesh_sha256": "226ebbdd97778ae5f5bee18bcb5dff2102754e505529c5775969faaba6ab870f",
+        "min_face_mm2": 1.2977869676302376,
+        "volume_mm3": 725.0,
+        "bounds_mm": [
+          -12.0,
+          -7.0,
+          1.5,
+          -2.0,
+          7.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G05-004": {
+    "travel": [
+      {
+        "stage": "Install Sleeve",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Travel",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Cross-axis displacement",
+        "intersection_mm3": 29.617368,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Rod": {
+        "triangles": 252,
+        "mesh_sha256": "5b2a085a228d5bba18ea088c657be9689c6884cd797b651f1c9ba991b3871ab8",
+        "min_face_mm2": 0.004247802461918582,
+        "volume_mm3": 1016.24171,
+        "bounds_mm": [
+          -18.0,
+          -3.0,
+          2.0,
+          18.0,
+          3.0,
+          8.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Sleeve": {
+        "triangles": 512,
+        "mesh_sha256": "601fa0e285029b1055098e565921ef7f9794a96d5b36fc4ceeeb45eb041e1d28",
+        "min_face_mm2": 0.011799482863664001,
+        "volume_mm3": 501.16646,
+        "bounds_mm": [
+          -12.0,
+          -5.0,
+          0.0,
+          -2.0,
+          5.0,
+          10.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G05-005": {
+    "travel": [
+      {
+        "stage": "Install Inner sleeve",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Travel",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Roll against square bore",
+        "intersection_mm3": 78.521126,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Outer sleeve": {
+        "triangles": 32,
+        "mesh_sha256": "d51ad7cf8599a3cd472f7562f26945d0ec22dfabc145f8135a25177877f93e95",
+        "min_face_mm2": 8.0,
+        "volume_mm3": 2400.0,
+        "bounds_mm": [
+          -16.0,
+          -6.0,
+          0.0,
+          14.0,
+          6.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Inner sleeve": {
+        "triangles": 32,
+        "mesh_sha256": "170277d76c9df8b165eaab7f24149bb759f454fa86025322881d9b3b97d0858a",
+        "min_face_mm2": 3.75,
+        "volume_mm3": 1053.0,
+        "bounds_mm": [
+          -12.0,
+          -4.0,
+          2.0,
+          15.0,
+          4.0,
+          10.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G05-006": {
+    "travel": [
+      {
+        "stage": "Install Slider",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Travel",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Overtravel beyond end face",
+        "intersection_mm3": 12.0,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Channel": {
+        "triangles": 56,
+        "mesh_sha256": "29e9450e95304e89f78402a4bc89feac54d800c314c697ad462b860756228e8c",
+        "min_face_mm2": 0.02118641104402741,
+        "volume_mm3": 1704.0,
+        "bounds_mm": [
+          -18.0,
+          -6.0,
+          0.0,
+          18.0,
+          6.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Slider": {
+        "triangles": 12,
+        "mesh_sha256": "0224764f4d7f2f2002774f9da6fc68e7aa1c33e4f43f21ea971249f30ae839e5",
+        "min_face_mm2": 24.0,
+        "volume_mm3": 480.0,
+        "bounds_mm": [
+          -12.0,
+          -4.0,
+          2.0,
+          -2.0,
+          4.0,
+          8.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

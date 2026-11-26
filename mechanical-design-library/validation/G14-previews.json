@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "scene": "00 · Structural reinforcement",
+    "path": "scene-previews/G14/overview.webp",
+    "sha256": "249a2af8c6988cfc1bbf5100c6f074dc1f49a8eecebf586160046e94d888408c",
+    "source_blend_sha256": "0191d86168874c9672c58368dc500ede7b280cfe9929d36cde5ca365a9484e58"
+  },
+  "G14-001": {
+    "scene": "G14-001 · Straight reinforcing rib",
+    "path": "scene-previews/G14/G14-001.webp",
+    "sha256": "c7dd0df7a52ba9580600d936669d067af117e736cbfe9bebd0f090d7dbabc876",
+    "source_blend_sha256": "0191d86168874c9672c58368dc500ede7b280cfe9929d36cde5ca365a9484e58"
+  },
+  "G14-002": {
+    "scene": "G14-002 · Triangular gusset",
+    "path": "scene-previews/G14/G14-002.webp",
+    "sha256": "70a0de85c20ec5e2fcfdc8068fb774f8d1957e421dbb8bf92ae3d3b09382e5f5",
+    "source_blend_sha256": "0191d86168874c9672c58368dc500ede7b280cfe9929d36cde5ca365a9484e58"
+  },
+  "G14-003": {
+    "scene": "G14-003 · Reinforced boss",
+    "path": "scene-previews/G14/G14-003.webp",
+    "sha256": "272ae4d2a2430c49d093a888186a00c534779569c99cc90b2785cd029e83a88d",
+    "source_blend_sha256": "0191d86168874c9672c58368dc500ede7b280cfe9929d36cde5ca365a9484e58"
+  },
+  "G14-004": {
+    "scene": "G14-004 · Root fillet",
+    "path": "scene-previews/G14/G14-004.webp",
+    "sha256": "475f137c40c7f7df37df80f21d935d134e0f2ee934189f081b04eef4978604a8",
+    "source_blend_sha256": "0191d86168874c9672c58368dc500ede7b280cfe9929d36cde5ca365a9484e58"
+  },
+  "G14-005": {
+    "scene": "G14-005 · Edge flange / return lip",
+    "path": "scene-previews/G14/G14-005.webp",
+    "sha256": "87ab91fce9e1c6fd9631147d7b7e8ac87b7d3e3e813d27469558328be41d059a",
+    "source_blend_sha256": "0191d86168874c9672c58368dc500ede7b280cfe9929d36cde5ca365a9484e58"
+  },
+  "G14-006": {
+    "scene": "G14-006 · Corrugated stiffening profile",
+    "path": "scene-previews/G14/G14-006.webp",
+    "sha256": "c4b5c2d411fa9935a5d9b548f2689c423dd89f5c8968e00ed63e83ef32748f2b",
+    "source_blend_sha256": "0191d86168874c9672c58368dc500ede7b280cfe9929d36cde5ca365a9484e58"
+  }
+}

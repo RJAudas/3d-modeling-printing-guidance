@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "scene": "00 · Mounting and attachment systems",
+    "path": "scene-previews/G16/overview.webp",
+    "sha256": "6d693ce32341cc5cf1d10f5834c58cfcf4a3d2b4bd8eef5d83ffdd8d8cdbb547",
+    "source_blend_sha256": "d95db1c3e99a353cd2a3b4fa510a7b56425a69eb8270d5ff3d8b147a813fc775"
+  },
+  "G16-001": {
+    "scene": "G16-001 · French cleat",
+    "path": "scene-previews/G16/G16-001.webp",
+    "sha256": "6b3216b3d5f5a93a9f4181beeb80d49d035e0350ae6757552ca84d049a040d02",
+    "source_blend_sha256": "d95db1c3e99a353cd2a3b4fa510a7b56425a69eb8270d5ff3d8b147a813fc775"
+  },
+  "G16-002": {
+    "scene": "G16-002 · Keyhole hanger",
+    "path": "scene-previews/G16/G16-002.webp",
+    "sha256": "77ed985987a2cb83b5fb851875806a1d00b2bcb3e19ec60f3e729acb736075b5",
+    "source_blend_sha256": "d95db1c3e99a353cd2a3b4fa510a7b56425a69eb8270d5ff3d8b147a813fc775"
+  },
+  "G16-003": {
+    "scene": "G16-003 · Hook-over-edge mount",
+    "path": "scene-previews/G16/G16-003.webp",
+    "sha256": "5c2584538903f7fed637dc2cefe2995239df88d7cafd05bb09215b3e8b44155a",
+    "source_blend_sha256": "d95db1c3e99a353cd2a3b4fa510a7b56425a69eb8270d5ff3d8b147a813fc775"
+  },
+  "G16-004": {
+    "scene": "G16-004 · Rail-mounted slide-on plate",
+    "path": "scene-previews/G16/G16-004.webp",
+    "sha256": "7619f3ce31bec12d95eec503ec78f39bbd0f4290208290e699335517f68f17d4",
+    "source_blend_sha256": "d95db1c3e99a353cd2a3b4fa510a7b56425a69eb8270d5ff3d8b147a813fc775"
+  },
+  "G16-005": {
+    "scene": "G16-005 · Pegboard hook",
+    "path": "scene-previews/G16/G16-005.webp",
+    "sha256": "3476bdbc78d7a7fcbd41e9efa48b51df18b79fd556b8a0857cddec14e68415b0",
+    "source_blend_sha256": "d95db1c3e99a353cd2a3b4fa510a7b56425a69eb8270d5ff3d8b147a813fc775"
+  },
+  "G16-006": {
+    "scene": "G16-006 · Magnetic attachment plate",
+    "path": "scene-previews/G16/G16-006.webp",
+    "sha256": "1fcec4642644eda262729541c55017c468d553cda4285c6f7449c52781fd33be",
+    "source_blend_sha256": "d95db1c3e99a353cd2a3b4fa510a7b56425a69eb8270d5ff3d8b147a813fc775"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "scene": "00 · Ratchets, detents and indexing",
+    "path": "scene-previews/G07/overview.webp",
+    "sha256": "6aec55830f95961443190222a24cc65b45b0d6accdfce3898a42ac995587d412",
+    "source_blend_sha256": "95e70c8c4c9e8b720791a4d11cf0ea7785947dcc18e5e593cd1e245a684461e7"
+  },
+  "G07-001": {
+    "scene": "G07-001 · Linear ratchet and pawl",
+    "path": "scene-previews/G07/G07-001.webp",
+    "sha256": "ff3492815cce9dd75246da15fe9398c4bd964d40ba825cccc676e804f3c783a1",
+    "source_blend_sha256": "95e70c8c4c9e8b720791a4d11cf0ea7785947dcc18e5e593cd1e245a684461e7"
+  },
+  "G07-002": {
+    "scene": "G07-002 · Rotary ratchet and pawl",
+    "path": "scene-previews/G07/G07-002.webp",
+    "sha256": "ab7963a0e9af64dc263b080e23a333a82a5e99a767e6a6a1d4fda868dbca73a9",
+    "source_blend_sha256": "95e70c8c4c9e8b720791a4d11cf0ea7785947dcc18e5e593cd1e245a684461e7"
+  },
+  "G07-003": {
+    "scene": "G07-003 · Linear bump detent",
+    "path": "scene-previews/G07/G07-003.webp",
+    "sha256": "7475303c8046b9259749398b92d0f6e88096a4110e7b4e7da43e16caef621ad0",
+    "source_blend_sha256": "95e70c8c4c9e8b720791a4d11cf0ea7785947dcc18e5e593cd1e245a684461e7"
+  },
+  "G07-004": {
+    "scene": "G07-004 · Rotary indexing detent",
+    "path": "scene-previews/G07/G07-004.webp",
+    "sha256": "ad087282228f974ca917f925d027d87fe607f7c7c10411fb840f5d45695a7282",
+    "source_blend_sha256": "95e70c8c4c9e8b720791a4d11cf0ea7785947dcc18e5e593cd1e245a684461e7"
+  },
+  "G07-005": {
+    "scene": "G07-005 · Index pin and hole array",
+    "path": "scene-previews/G07/G07-005.webp",
+    "sha256": "3f20b2a2147d4fa854deb517f894fbbd2ec9ae024258bac51db947f362770847",
+    "source_blend_sha256": "95e70c8c4c9e8b720791a4d11cf0ea7785947dcc18e5e593cd1e245a684461e7"
+  },
+  "G07-006": {
+    "scene": "G07-006 · Notched positioning rack",
+    "path": "scene-previews/G07/G07-006.webp",
+    "sha256": "0e5b48fff9e55c9a6fcc936ee4888e0ca270b2bc576536c0d2656cf0ca8caee6",
+    "source_blend_sha256": "95e70c8c4c9e8b720791a4d11cf0ea7785947dcc18e5e593cd1e245a684461e7"
+  }
+}

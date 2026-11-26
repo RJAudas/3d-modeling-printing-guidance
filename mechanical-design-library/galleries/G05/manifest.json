@@ -1,0 +1,330 @@
+{
+  "G05-001": {
+    "id": "G05-001",
+    "name": "Rectangular channel slide",
+    "gallery": "G05",
+    "intent": "Guide a block in one direction while allowing it to lift out.",
+    "installation": "Feed the slider from the open left end. Lift it off or reverse the feed to remove it.",
+    "release": "",
+    "retention": "Sidewalls guide the slider. Lift and endwise withdrawal remain free.",
+    "print_considerations": "Print the channel upright, open face up. Inspect side seams, the floor and slider edges.",
+    "asset": "G05-slides-and-linear-guides.blend",
+    "collection": "G05-001 MASTER",
+    "source": "scripts/phase2_slides.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Channel",
+      "Slider"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "channel_length_mm": 36,
+      "slider_width_mm": 8,
+      "stroke_mm": 15
+    },
+    "fit_status": "running_face_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Slider",
+      "Travel"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": -7
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G05-digital.json",
+    "aliases": [
+      "slide back and forth",
+      "open linear guide"
+    ],
+    "study_asset": "G05-slides-and-linear-guides.blend",
+    "study_scene": "G05-001 · Rectangular channel slide",
+    "local_collection": "G05-001 MASTER"
+  },
+  "G05-002": {
+    "id": "G05-002",
+    "name": "Captive dovetail slide",
+    "gallery": "G05",
+    "intent": "Guide a flat carriage repeatedly while shoulders capture it across the rail.",
+    "installation": "Feed the head through an open end. Slide back out through either end.",
+    "release": "",
+    "retention": "The undercut blocks lift. The open ends allow axial escape; long contact faces can bind.",
+    "print_considerations": "Print the track on its end to expose the profile. Check the lip and sliding faces for seams.",
+    "asset": "G05-slides-and-linear-guides.blend",
+    "collection": "G05-002 MASTER",
+    "source": "scripts/phase2_slides.py",
+    "dependencies": [
+      "J01"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Track",
+      "Carriage plate"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "rail_length_mm": 36,
+      "carriage_length_mm": 10,
+      "stroke_mm": 16
+    },
+    "fit_status": "running_flank_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Carriage plate",
+      "Travel"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": -6
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G05-digital.json",
+    "aliases": [
+      "slide without pulling out sideways",
+      "dovetail carriage"
+    ],
+    "study_asset": "G05-slides-and-linear-guides.blend",
+    "study_scene": "G05-002 · Captive dovetail slide",
+    "local_collection": "G05-002 MASTER"
+  },
+  "G05-003": {
+    "id": "G05-003",
+    "name": "Captive T-track slide",
+    "gallery": "G05",
+    "intent": "Guide a flat carriage repeatedly while shoulders capture it across the rail.",
+    "installation": "Feed the head through an open end. Slide back out through either end.",
+    "release": "",
+    "retention": "The undercut blocks lift. The open ends allow axial escape; long contact faces can bind.",
+    "print_considerations": "Print the track on its end to expose the profile. Check the lip and sliding faces for seams.",
+    "asset": "G05-slides-and-linear-guides.blend",
+    "collection": "G05-003 MASTER",
+    "source": "scripts/phase2_slides.py",
+    "dependencies": [
+      "J03"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Track",
+      "Carriage plate"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "rail_length_mm": 36,
+      "carriage_length_mm": 10,
+      "stroke_mm": 16
+    },
+    "fit_status": "running_flank_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Carriage plate",
+      "Travel"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": -6
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G05-digital.json",
+    "aliases": [
+      "T-slot carriage",
+      "captive T rail"
+    ],
+    "study_asset": "G05-slides-and-linear-guides.blend",
+    "study_scene": "G05-003 · Captive T-track slide",
+    "local_collection": "G05-003 MASTER"
+  },
+  "G05-004": {
+    "id": "G05-004",
+    "name": "Round rod and sleeve",
+    "gallery": "G05",
+    "intent": "Slide a sleeve along a round rod with free rotation about the same axis.",
+    "installation": "Thread the sleeve over either rod end. Slide off to remove.",
+    "release": "",
+    "retention": "A single round rod cannot index rotation or stop axial escape.",
+    "print_considerations": "Stand the sleeve on its annular end. Inspect the bore and the rod seam.",
+    "asset": "G05-slides-and-linear-guides.blend",
+    "collection": "G05-004 MASTER",
+    "source": "scripts/phase2_slides.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Rod",
+      "Sleeve"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "rod_diameter_mm": 6,
+      "sleeve_length_mm": 10,
+      "stroke_mm": 16
+    },
+    "fit_status": "radial_running_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Sleeve",
+      "Travel"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": -6
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G05-digital.json",
+    "aliases": [
+      "linear bushing",
+      "shaft sleeve"
+    ],
+    "study_asset": "G05-slides-and-linear-guides.blend",
+    "study_scene": "G05-004 · Round rod and sleeve",
+    "local_collection": "G05-004 MASTER"
+  },
+  "G05-005": {
+    "id": "G05-005",
+    "name": "Telescoping square tubes",
+    "gallery": "G05",
+    "intent": "Extend a nested tube while its square faces maintain angular alignment.",
+    "installation": "Insert the inner tube from the right. Extend 16 mm, leaving 10 mm of overlap; continue out for removal.",
+    "release": "",
+    "retention": "Flat faces prevent continuous roll. There is no end stop.",
+    "print_considerations": "Stand both tubes on open ends. Check corners, wall seams and play.",
+    "asset": "G05-slides-and-linear-guides.blend",
+    "collection": "G05-005 MASTER",
+    "source": "scripts/phase2_slides.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Outer sleeve",
+      "Inner sleeve"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "outer_width_mm": 12,
+      "inner_width_mm": 8,
+      "extended_overlap_mm": 10
+    },
+    "fit_status": "running_face_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Inner sleeve",
+      "Travel"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G05-digital.json",
+    "aliases": [
+      "extend without rotating",
+      "nested square sleeves"
+    ],
+    "study_asset": "G05-slides-and-linear-guides.blend",
+    "study_scene": "G05-005 · Telescoping square tubes",
+    "local_collection": "G05-005 MASTER"
+  },
+  "G05-006": {
+    "id": "G05-006",
+    "name": "Simple travel stop",
+    "gallery": "G05",
+    "intent": "Stop a translating block against an end shoulder.",
+    "installation": "Feed the slider from the open left end. Lift it off or reverse the feed to remove it.",
+    "release": "",
+    "retention": "The shoulder stops forward travel. The open top permits lift-out.",
+    "print_considerations": "Print the channel upright, open face up. Inspect side seams, the floor and slider edges.",
+    "asset": "G05-slides-and-linear-guides.blend",
+    "collection": "G05-006 MASTER",
+    "source": "scripts/phase2_slides.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Channel",
+      "Slider"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "channel_length_mm": 36,
+      "slider_width_mm": 8,
+      "stroke_mm": 17
+    },
+    "fit_status": "running_face_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Slider",
+      "Travel"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": -7
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G05-digital.json",
+    "aliases": [
+      "stop this slide at the end",
+      "end shoulder"
+    ],
+    "study_asset": "G05-slides-and-linear-guides.blend",
+    "study_scene": "G05-006 · Simple travel stop",
+    "local_collection": "G05-006 MASTER"
+  }
+}

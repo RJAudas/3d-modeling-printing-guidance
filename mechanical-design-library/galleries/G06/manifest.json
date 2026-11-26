@@ -1,0 +1,315 @@
+{
+  "G06-001": {
+    "id": "G06-001",
+    "name": "Cantilever leaf spring",
+    "gallery": "G06",
+    "intent": "Apply a transverse displacement at one free tip.",
+    "installation": "Hold the thick heel. Press the far end toward the foot; inspect the curved transition.",
+    "release": "",
+    "retention": "The displaced view is schematic. Material, recovery, force and cycle life require a printed trial.",
+    "print_considerations": "Lay the wide side down so toolpaths follow the beam. Inspect the 1.6 mm leaf and root.",
+    "asset": "G06-springs-and-compliant-mechanisms.blend",
+    "collection": "G06-001 MASTER",
+    "source": "scripts/phase2_springs.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Clamped leaf"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "leaf_mm": 1.6,
+      "free_length_mm": 19,
+      "root_radius_mm": 3
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Select material and layer orientation at target size. Return force, fatigue and allowable displacement require a physical trial.",
+    "variants": [],
+    "stages": [
+      "Schematic deflection"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "schematic_deflection",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G06-digital.json",
+    "aliases": [
+      "flex and spring back",
+      "cantilever beam"
+    ],
+    "study_asset": "G06-springs-and-compliant-mechanisms.blend",
+    "study_scene": "G06-001 · Cantilever leaf spring",
+    "local_collection": "G06-001 MASTER"
+  },
+  "G06-002": {
+    "id": "G06-002",
+    "name": "Supported leaf spring",
+    "gallery": "G06",
+    "intent": "Flex the center of a strip between two fixed feet.",
+    "installation": "Fix both feet and press the crown. Both ends share the load and remain fixed.",
+    "release": "",
+    "retention": "The displaced view is schematic. Material, recovery, force and cycle life require a printed trial.",
+    "print_considerations": "Print on its long side. Look for separation at both roots.",
+    "asset": "G06-springs-and-compliant-mechanisms.blend",
+    "collection": "G06-002 MASTER",
+    "source": "scripts/phase2_springs.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Double-ended leaf"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "leaf_mm": 1.5,
+      "support_span_mm": 22
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Select material and layer orientation at target size. Return force, fatigue and allowable displacement require a physical trial.",
+    "variants": [],
+    "stages": [
+      "Schematic deflection"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "schematic_deflection",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G06-digital.json",
+    "aliases": [
+      "center load",
+      "fixed-end leaf"
+    ],
+    "study_asset": "G06-springs-and-compliant-mechanisms.blend",
+    "study_scene": "G06-002 · Supported leaf spring",
+    "local_collection": "G06-002 MASTER"
+  },
+  "G06-003": {
+    "id": "G06-003",
+    "name": "Serpentine flexure",
+    "gallery": "G06",
+    "intent": "Extend the distance between two pads with three open turns.",
+    "installation": "Hold the lower pad and move the upper pad along Y. Keep adjacent turns clear.",
+    "release": "",
+    "retention": "The displaced view is schematic. Material, recovery, force and cycle life require a printed trial.",
+    "print_considerations": "Print flat. Inspect inner turns and confirm that neighboring runs remain separate.",
+    "asset": "G06-springs-and-compliant-mechanisms.blend",
+    "collection": "G06-003 MASTER",
+    "source": "scripts/phase2_springs.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Folded spring"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "ribbon_width_mm": 1.5,
+      "thickness_mm": 2,
+      "pitch_mm": 4
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Select material and layer orientation at target size. Return force, fatigue and allowable displacement require a physical trial.",
+    "variants": [],
+    "stages": [
+      "Schematic deflection"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "schematic_deflection",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G06-digital.json",
+    "aliases": [
+      "folded beam",
+      "serpentine spring"
+    ],
+    "study_asset": "G06-springs-and-compliant-mechanisms.blend",
+    "study_scene": "G06-003 · Serpentine flexure",
+    "local_collection": "G06-003 MASTER"
+  },
+  "G06-004": {
+    "id": "G06-004",
+    "name": "U-shaped spring clip",
+    "gallery": "G06",
+    "intent": "Squeeze two opposing contact tips toward each other.",
+    "installation": "Press the free tips inward. The rounded U joins both arms without a hook.",
+    "release": "",
+    "retention": "The displaced view is schematic. Material, recovery, force and cycle life require a printed trial.",
+    "print_considerations": "Print flat and inspect the inner bend before cycling.",
+    "asset": "G06-springs-and-compliant-mechanisms.blend",
+    "collection": "G06-004 MASTER",
+    "source": "scripts/phase2_springs.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "U spring"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "arm_width_mm": 2,
+      "thickness_mm": 4,
+      "bend_center_radius_mm": 5
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Select material and layer orientation at target size. Return force, fatigue and allowable displacement require a physical trial.",
+    "variants": [],
+    "stages": [
+      "Schematic deflection"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 6
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "schematic_deflection",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G06-digital.json",
+    "aliases": [
+      "spring jaws",
+      "flexible clip"
+    ],
+    "study_asset": "G06-springs-and-compliant-mechanisms.blend",
+    "study_scene": "G06-004 · U-shaped spring clip",
+    "local_collection": "G06-004 MASTER"
+  },
+  "G06-005": {
+    "id": "G06-005",
+    "name": "Spiral planar spring",
+    "gallery": "G06",
+    "intent": "Allow a small in-plane angular displacement at the center pad.",
+    "installation": "Hold the outer pad and turn the center pad through the illustrated short angle.",
+    "release": "",
+    "retention": "The displaced view is schematic. Material, recovery, force and cycle life require a printed trial.",
+    "print_considerations": "Print flat; inspect the inside termination and gaps between turns.",
+    "asset": "G06-springs-and-compliant-mechanisms.blend",
+    "collection": "G06-005 MASTER",
+    "source": "scripts/phase2_springs.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Spiral and anchors"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "turns": 1.65,
+      "ribbon_width_mm": 1.3,
+      "thickness_mm": 2
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Select material and layer orientation at target size. Return force, fatigue and allowable displacement require a physical trial.",
+    "variants": [],
+    "stages": [
+      "Schematic deflection"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "schematic_deflection",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G06-digital.json",
+    "aliases": [
+      "clock spring shape",
+      "planar torsion spring"
+    ],
+    "study_asset": "G06-springs-and-compliant-mechanisms.blend",
+    "study_scene": "G06-005 · Spiral planar spring",
+    "local_collection": "G06-005 MASTER"
+  },
+  "G06-006": {
+    "id": "G06-006",
+    "name": "Living hinge / thin-web flexure",
+    "gallery": "G06",
+    "intent": "Fold a one-piece cover for occasional opening.",
+    "installation": "Print the two leaves and connecting web together.",
+    "release": "Flex back to rest. The ligament is integral.",
+    "retention": "Continuity across the web holds the leaves together.",
+    "print_considerations": "Orient paths across the web and test the actual material, transition and cycle use.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-006 MASTER",
+    "source": "scripts/phase2_springs.py",
+    "dependencies": [
+      "G02-006"
+    ],
+    "canonical_ref": "G02-006",
+    "implementation": "alias",
+    "export_parts": [
+      "Web and leaves"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "web_span_mm": 6,
+      "web_section_mm": 0.7
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Select material and layer orientation at target size. Return force, fatigue and allowable displacement require a physical trial.",
+    "variants": [],
+    "stages": [
+      "Illustrative web curvature"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "schematic_deflection",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G06-digital.json",
+    "aliases": [
+      "flexible web",
+      "one-piece fold"
+    ],
+    "study_asset": "G06-springs-and-compliant-mechanisms.blend",
+    "study_scene": "G06-006 · Living hinge / thin-web flexure",
+    "local_collection": "G06-006 SOURCE VIEW",
+    "canonical_evidence": "validation/G02-digital.json"
+  }
+}

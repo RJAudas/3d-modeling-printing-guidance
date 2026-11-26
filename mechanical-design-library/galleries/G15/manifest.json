@@ -1,0 +1,344 @@
+{
+  "G15-001": {
+    "id": "G15-001",
+    "name": "Heat-set insert seat",
+    "gallery": "G15",
+    "intent": "Seat a specified brass insert in a backed boss.",
+    "installation": "Approach axially with the pilot. The entry view shows the insert before heat displacement.",
+    "release": "Service the attached fastener from above. Removing the embedded insert can damage the boss.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Seat geometry follows CNC Kitchen TC-M3x5.7. Verify polymer displacement, pull-out and thread alignment on a boss coupon.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-008 MASTER",
+    "source": "scripts/phase2_hardware.py",
+    "dependencies": [
+      "G13-008"
+    ],
+    "canonical_ref": "G13-008",
+    "implementation": "alias",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "TC-M3x5.7 proxy"
+    ],
+    "dimensions": {
+      "component": "TC-M3x5.7",
+      "insert_length_mm": 5.7,
+      "outer_diameter_mm": 4.6,
+      "specified_bore_mm": 4.0,
+      "source": "https://cdn.shopify.com/s/files/1/0654/4821/4767/files/Poster_Dimensions-Guidlines.pdf?v=1751444185"
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Manufacturer-specific bore defined. Polymer flow and installed retention require the actual insert and material.",
+    "variants": [
+      "Installed envelope after displacement"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "static feature",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G15-digital.json",
+    "aliases": [
+      "brass insert",
+      "threaded insert boss"
+    ],
+    "study_asset": "G15-fasteners-and-hardware-integration.blend",
+    "study_scene": "G15-001 · Heat-set insert seat",
+    "local_collection": "G15-001 SOURCE VIEW",
+    "canonical_evidence": "validation/G13-digital.json"
+  },
+  "G15-002": {
+    "id": "G15-002",
+    "name": "Captive hex nut pocket",
+    "gallery": "G15",
+    "intent": "Trap a nut axially and resist rotation.",
+    "installation": "Feed the nut through the side before installing the screw. The housing must cover the feed edge.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Inspect pocket roof and the flat backing each nut face.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-007 MASTER",
+    "source": "scripts/phase2_hardware.py",
+    "dependencies": [
+      "G13-007"
+    ],
+    "canonical_ref": "G13-007",
+    "implementation": "alias",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Hex nut proxy"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Hex nut proxy"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G15-digital.json",
+    "aliases": [
+      "keep a nut from turning",
+      "side-fed nut"
+    ],
+    "study_asset": "G15-fasteners-and-hardware-integration.blend",
+    "study_scene": "G15-002 · Captive hex nut pocket",
+    "local_collection": "G15-002 SOURCE VIEW",
+    "canonical_evidence": "validation/G13-digital.json"
+  },
+  "G15-003": {
+    "id": "G15-003",
+    "name": "Through-bolt and washer seat",
+    "gallery": "G15",
+    "intent": "Spread a bolt-head load over a flat washer seat on two aligned plates.",
+    "installation": "Stack the two plates, place the washer, feed the bolt, then approach from below with the nut. Remove in reverse.",
+    "release": "",
+    "retention": "External threads supply clamp force. The smooth envelopes show access; verify actual hardware and wrench swing.",
+    "print_considerations": "Print plates broad face down. Inspect annular bearing area and bore alignment.",
+    "asset": "G15-fasteners-and-hardware-integration.blend",
+    "collection": "G15-003 MASTER",
+    "source": "scripts/phase2_hardware.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Bottom plate",
+      "Upper plate"
+    ],
+    "nonprintable_proxies": [
+      "Washer envelope",
+      "Bolt envelope",
+      "Nut envelope"
+    ],
+    "dimensions": {
+      "illustrative_shank_diameter_mm": 4,
+      "illustrative_washer_OD_mm": 9,
+      "hardware_basis": "Nominal unthreaded placeholders; measure selected hardware."
+    },
+    "fit_status": "hardware_and_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Upper plate",
+      "Install Washer envelope",
+      "Install Bolt envelope",
+      "Install Nut envelope"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G15-digital.json",
+    "aliases": [
+      "bolt two plates",
+      "spread load with washer"
+    ],
+    "study_asset": "G15-fasteners-and-hardware-integration.blend",
+    "study_scene": "G15-003 · Through-bolt and washer seat",
+    "local_collection": "G15-003 MASTER"
+  },
+  "G15-004": {
+    "id": "G15-004",
+    "name": "Magnet recess",
+    "gallery": "G15",
+    "intent": "Retain an 8 × 3 mm disc magnet mechanically.",
+    "installation": "Slide the disc from −Y below the pocket roof. Fit the shutter from the same edge and trap its flange with the mating housing.",
+    "release": "Expose the flange, remove the shutter and slide out the disc.",
+    "retention": "The roof blocks normal withdrawal and the shutter blocks the feed channel. Capture the shutter in the final housing.",
+    "print_considerations": "Label the outward pole during assembly. Check roof bridging and the actual disc dimensions.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-009 MASTER",
+    "source": "scripts/phase2_hardware.py",
+    "dependencies": [
+      "G13-009"
+    ],
+    "canonical_ref": "G13-009",
+    "implementation": "alias",
+    "export_parts": [
+      "Carrier",
+      "Shutter"
+    ],
+    "nonprintable_proxies": [
+      "Magnet proxy"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Magnet proxy",
+      "Install Shutter"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G15-digital.json",
+    "aliases": [
+      "seat a disc magnet",
+      "magnet pocket"
+    ],
+    "study_asset": "G15-fasteners-and-hardware-integration.blend",
+    "study_scene": "G15-004 · Magnet recess",
+    "local_collection": "G15-004 SOURCE VIEW",
+    "canonical_evidence": "validation/G13-digital.json"
+  },
+  "G15-005": {
+    "id": "G15-005",
+    "name": "Removable pin seat",
+    "gallery": "G15",
+    "intent": "Align a removable external pin through two ears.",
+    "installation": "Feed the shank from the right until the head seats; pull the head to remove it.",
+    "release": "",
+    "retention": "The head stops travel in one direction. The reverse path is open.",
+    "print_considerations": "Print the ears upright. Inspect bore roofs, ear roots and axial access.",
+    "asset": "G15-fasteners-and-hardware-integration.blend",
+    "collection": "G15-005 MASTER",
+    "source": "scripts/phase2_hardware.py",
+    "dependencies": [
+      "G02-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Aligned ears"
+    ],
+    "nonprintable_proxies": [
+      "Headed pin envelope"
+    ],
+    "dimensions": {
+      "illustrative_pin_OD_mm": 3.2,
+      "ear_thickness_mm": 3,
+      "hardware_basis": "Generic headed pin envelope"
+    },
+    "fit_status": "radial_pin_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Headed pin envelope"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G15-digital.json",
+    "aliases": [
+      "alignment ears",
+      "metal pin seat"
+    ],
+    "study_asset": "G15-fasteners-and-hardware-integration.blend",
+    "study_scene": "G15-005 · Removable pin seat",
+    "local_collection": "G15-005 MASTER"
+  },
+  "G15-006": {
+    "id": "G15-006",
+    "name": "Bearing seat and shoulder",
+    "gallery": "G15",
+    "intent": "Support the stationary outer ring on an annular shoulder with rear removal access.",
+    "installation": "Lower the bearing into the face recess. Press the outer ring evenly through the two rear openings for removal.",
+    "release": "",
+    "retention": "The shoulder stops inward travel. Outward retention and housing fit require the actual application.",
+    "print_considerations": "Print opening up. Check shoulder flatness, bore roundness and access behind the outer ring.",
+    "asset": "G15-fasteners-and-hardware-integration.blend",
+    "collection": "G15-006 MASTER",
+    "source": "scripts/phase2_hardware.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Bearing block"
+    ],
+    "nonprintable_proxies": [
+      "608-2RSH envelope"
+    ],
+    "dimensions": {
+      "component": "SKF 608-2RSH",
+      "ID_OD_width_mm": [
+        8,
+        22,
+        7
+      ],
+      "shoulder_opening_mm": 20,
+      "source": "https://static.chipdip.ru/lib/982/DOC028982614.pdf"
+    },
+    "fit_status": "housing_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install 608-2RSH envelope"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G15-digital.json",
+    "aliases": [
+      "seat a bearing",
+      "outer ring abutment"
+    ],
+    "study_asset": "G15-fasteners-and-hardware-integration.blend",
+    "study_scene": "G15-006 · Bearing seat and shoulder",
+    "local_collection": "G15-006 MASTER"
+  }
+}

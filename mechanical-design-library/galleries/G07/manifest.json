@@ -1,0 +1,336 @@
+{
+  "G07-001": {
+    "id": "G07-001",
+    "name": "Linear ratchet and pawl",
+    "gallery": "G07",
+    "intent": "Advance a toothed strip and block reverse travel with an engaged pawl.",
+    "installation": "Slide the pawl onto the stand pin along Y. Lift its tip by hand, advance the rack one pitch, then lower it.",
+    "release": "",
+    "retention": "The steep flank blocks reverse travel while the pawl is held down. The exposed pin permits axial removal.",
+    "print_considerations": "Print the toothed strip and pawl on their broad sides. Inspect the tooth corner and pivot bore.",
+    "asset": "G07-ratchets-detents-and-indexing.blend",
+    "collection": "G07-001 MASTER",
+    "source": "scripts/phase2_indexing.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Rack",
+      "Pivoted pawl",
+      "Pivot stand"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "pitch_mm": 6,
+      "tooth_rise_mm": 3,
+      "pivot_radius_mm": 1
+    },
+    "fit_status": "pivot_fit_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Pivoted pawl",
+      "Lift, advance, engage",
+      "Follow tooth under manual bias"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G07-digital.json",
+    "aliases": [
+      "only let a slider go one way",
+      "sawtooth rack"
+    ],
+    "study_asset": "G07-ratchets-detents-and-indexing.blend",
+    "study_scene": "G07-001 · Linear ratchet and pawl",
+    "local_collection": "G07-001 MASTER"
+  },
+  "G07-002": {
+    "id": "G07-002",
+    "name": "Rotary ratchet and pawl",
+    "gallery": "G07",
+    "intent": "Advance a wheel one tooth and block reverse rotation at the steep flank.",
+    "installation": "Drop the wheel and pawl onto their posts. Swing the pawl clear, turn the wheel one pitch and return the pawl.",
+    "release": "",
+    "retention": "The pawl must be engaged manually. The open top permits lift-off; no return spring is fitted.",
+    "print_considerations": "Print broad faces down. Inspect the tip, tooth flanks and post roots.",
+    "asset": "G07-ratchets-detents-and-indexing.blend",
+    "collection": "G07-002 MASTER",
+    "source": "scripts/phase2_indexing.py",
+    "dependencies": [
+      "G02-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Pivot plate",
+      "Ratchet wheel",
+      "Pawl"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "teeth": 12,
+      "pitch_degrees": 30,
+      "wheel_thickness_mm": 3
+    },
+    "fit_status": "pivot_fit_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Ratchet wheel",
+      "Install Pawl",
+      "Lift, index, engage",
+      "Follow tooth under manual bias"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 3
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G07-digital.json",
+    "aliases": [
+      "one-way wheel",
+      "manual indexing pawl"
+    ],
+    "study_asset": "G07-ratchets-detents-and-indexing.blend",
+    "study_scene": "G07-002 · Rotary ratchet and pawl",
+    "local_collection": "G07-002 MASTER"
+  },
+  "G07-003": {
+    "id": "G07-003",
+    "name": "Linear bump detent",
+    "gallery": "G07",
+    "intent": "Locate a moving member at successive rounded pockets.",
+    "installation": "Guide the follower by hand. Lift it clear, move one position, then reseat the rounded tip.",
+    "release": "",
+    "retention": "Rounded contact resists movement under bias. The exposed follower can withdraw freely.",
+    "print_considerations": "Print on the broad faces. Inspect rounding and repeatability at both seats.",
+    "asset": "G07-ratchets-detents-and-indexing.blend",
+    "collection": "G07-003 MASTER",
+    "source": "scripts/phase2_indexing.py",
+    "dependencies": [
+      "J09"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Pocket strip",
+      "Manual follower"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "positions": 4,
+      "pitch_mm": 6
+    },
+    "fit_status": "follower_clearance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Manual follower",
+      "Withdraw and index"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 2
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G07-digital.json",
+    "aliases": [
+      "click positions",
+      "rounded follower"
+    ],
+    "study_asset": "G07-ratchets-detents-and-indexing.blend",
+    "study_scene": "G07-003 · Linear bump detent",
+    "local_collection": "G07-003 MASTER"
+  },
+  "G07-004": {
+    "id": "G07-004",
+    "name": "Rotary indexing detent",
+    "gallery": "G07",
+    "intent": "Locate a moving member at successive rounded pockets.",
+    "installation": "Guide the follower by hand. Lift it clear, move one position, then reseat the rounded tip.",
+    "release": "",
+    "retention": "Rounded contact resists movement under bias. The exposed follower can withdraw freely.",
+    "print_considerations": "Print on the broad faces. Inspect rounding and repeatability at both seats.",
+    "asset": "G07-ratchets-detents-and-indexing.blend",
+    "collection": "G07-004 MASTER",
+    "source": "scripts/phase2_indexing.py",
+    "dependencies": [
+      "G02-008",
+      "J09"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Index disk",
+      "Manual follower"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "positions": 8,
+      "pitch_degrees": 45
+    },
+    "fit_status": "follower_clearance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Manual follower",
+      "Withdraw and index"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 2
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G07-digital.json",
+    "aliases": [
+      "click positions",
+      "rounded follower"
+    ],
+    "study_asset": "G07-ratchets-detents-and-indexing.blend",
+    "study_scene": "G07-004 · Rotary indexing detent",
+    "local_collection": "G07-004 MASTER"
+  },
+  "G07-005": {
+    "id": "G07-005",
+    "name": "Index pin and hole array",
+    "gallery": "G07",
+    "intent": "Hold a carriage at a hole position until a removable pin is withdrawn.",
+    "installation": "Lower the carriage between the rails, align its bore and insert the pin. Lift the pin above the base before sliding.",
+    "release": "",
+    "retention": "The pin bridges two parts and blocks translation. Its head permits withdrawal.",
+    "print_considerations": "Print the base flat. Inspect hole alignment, pin diameter and the layers across its shear plane.",
+    "asset": "G07-ratchets-detents-and-indexing.blend",
+    "collection": "G07-005 MASTER",
+    "source": "scripts/phase2_indexing.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Guide and holes",
+      "Carriage",
+      "Index pin"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "hole_pitch_mm": 8,
+      "pin_diameter_mm": 3
+    },
+    "fit_status": "pin_fit_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Carriage",
+      "Install Index pin",
+      "Pull pin and reposition"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G07-digital.json",
+    "aliases": [
+      "hold until I remove a pin",
+      "hole array"
+    ],
+    "study_asset": "G07-ratchets-detents-and-indexing.blend",
+    "study_scene": "G07-005 · Index pin and hole array",
+    "local_collection": "G07-005 MASTER"
+  },
+  "G07-006": {
+    "id": "G07-006",
+    "name": "Notched positioning rack",
+    "gallery": "G07",
+    "intent": "Seat a removable locator at discrete positions along a symmetric rack.",
+    "installation": "Lift the locator, move one pitch and lower it into the next V.",
+    "release": "",
+    "retention": "Inclined faces locate in both directions while held down. Upward travel remains free.",
+    "print_considerations": "Print on the rack side and check notch corners.",
+    "asset": "G07-ratchets-detents-and-indexing.blend",
+    "collection": "G07-006 MASTER",
+    "source": "scripts/phase2_indexing.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Rack",
+      "Locator"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "pitch_mm": 6,
+      "notch_depth_mm": 1.8
+    },
+    "fit_status": "locator_fit_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Locator",
+      "Lift and reseat"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G07-digital.json",
+    "aliases": [
+      "positioning comb",
+      "V-notch locator"
+    ],
+    "study_asset": "G07-ratchets-detents-and-indexing.blend",
+    "study_scene": "G07-006 · Notched positioning rack",
+    "local_collection": "G07-006 MASTER"
+  }
+}

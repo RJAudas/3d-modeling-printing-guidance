@@ -1,0 +1,27 @@
+{
+  "scene": "Source",
+  "object": "Plain chest solid",
+  "rows": 1,
+  "columns": 2,
+  "default_cards": 100,
+  "overrides": {
+    "1,2": 60
+  },
+  "spacing_mm": {
+    "columns": 4,
+    "rows": 24
+  },
+  "sizing": {
+    "name": "Sleeved 67 x 92, example 72 mm stack of 100",
+    "cards": 100,
+    "stack_mm": 72,
+    "sleeve_width_mm": 67,
+    "sleeve_height_mm": 92,
+    "reserve_mm": 2
+  },
+  "max_finished_mm": [
+    245,
+    215,
+    225
+  ]
+}

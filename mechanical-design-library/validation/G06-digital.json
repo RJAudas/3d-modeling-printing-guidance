@@ -1,0 +1,194 @@
+{
+  "G06-001": {
+    "travel": [
+      {
+        "stage": "Schematic deflection",
+        "type": "operation",
+        "samples": 5,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Clamped leaf": {
+        "triangles": 80,
+        "mesh_sha256": "8af4037ea927e8ef513d1b46d4d0ffd897eeb5069364b67c24179a8ebdeba896",
+        "min_face_mm2": 0.32482207710336297,
+        "volume_mm3": 496.46596,
+        "bounds_mm": [
+          -6.0,
+          -3.0,
+          0.0,
+          22.0,
+          3.0,
+          7.599999904632568
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G06-002": {
+    "travel": [
+      {
+        "stage": "Schematic deflection",
+        "type": "operation",
+        "samples": 5,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Double-ended leaf": {
+        "triangles": 340,
+        "mesh_sha256": "8e78e149c561cf5c1be560da03b264e6b88a005950c67cf11740116e00c34d28",
+        "min_face_mm2": 0.012653434130243113,
+        "volume_mm3": 593.99999,
+        "bounds_mm": [
+          -16.0,
+          -3.0,
+          0.0,
+          16.0,
+          3.0,
+          8.5
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G06-003": {
+    "travel": [
+      {
+        "stage": "Schematic deflection",
+        "type": "operation",
+        "samples": 5,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Folded spring": {
+        "triangles": 548,
+        "mesh_sha256": "2c3e0614b37881f73a0789101139567b624004265ea67a3b059ebda63cced41d",
+        "min_face_mm2": 0.14591463945976102,
+        "volume_mm3": 312.21986,
+        "bounds_mm": [
+          -15.0,
+          -2.0,
+          0.0,
+          9.75,
+          14.0,
+          2.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G06-004": {
+    "travel": [
+      {
+        "stage": "Schematic deflection",
+        "type": "operation",
+        "samples": 5,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "U spring": {
+        "triangles": 372,
+        "mesh_sha256": "614c0117668a4e6ae086b18289855ce6b077b1373490e7294d297c694e07df88",
+        "min_face_mm2": 0.008819006109661132,
+        "volume_mm3": 313.62946,
+        "bounds_mm": [
+          -6.0,
+          -3.9915409088134766,
+          0.0,
+          6.0,
+          14.0,
+          4.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G06-005": {
+    "travel": [
+      {
+        "stage": "Schematic deflection",
+        "type": "operation",
+        "samples": 5,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Spiral and anchors": {
+        "triangles": 1886,
+        "mesh_sha256": "74d28c44eb6647c055b72d2e3baf9907b01414525e000584ff0826760f219ccd",
+        "min_face_mm2": 1.383128918064358e-06,
+        "volume_mm3": 270.69952,
+        "bounds_mm": [
+          -11.547571182250977,
+          -13.026237487792969,
+          0.0,
+          9.129743576049805,
+          10.334993362426758,
+          2.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G06-006": {
+    "travel": [
+      {
+        "stage": "Illustrative web curvature",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Web and leaves": {
+        "triangles": 44,
+        "mesh_sha256": "4ef26a6ab9bcdded304e2a7a20f6566c0c3cf8d36841b1617badd71d328cba4d",
+        "min_face_mm2": 0.6999999284744263,
+        "volume_mm3": 1015.99999,
+        "bounds_mm": [
+          -20.0,
+          -5.0,
+          0.0,
+          20.0,
+          5.0,
+          3.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

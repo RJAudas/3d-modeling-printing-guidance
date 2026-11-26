@@ -1,0 +1,773 @@
+{
+  "A02": {
+    "travel": [
+      {
+        "stage": "Lower first side",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Feed bottom from right",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Lower final side over base",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Seat collar and clips",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Collar",
+              "Front"
+            ],
+            "peak_mm3": 27.88571,
+            "at_fraction": 0.875,
+            "intentional_elastic": true
+          },
+          {
+            "pair": [
+              "Back",
+              "Collar"
+            ],
+            "peak_mm3": 27.88571,
+            "at_fraction": 0.875,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "Seat hinge and front catch",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Collar",
+              "Lid"
+            ],
+            "peak_mm3": 43.61018,
+            "at_fraction": 0.875,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "Button release",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Button open and close",
+        "type": "operation",
+        "samples": 51,
+        "contacts": []
+      },
+      {
+        "stage": "Manual hook release",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Manual hook open and close",
+        "type": "operation",
+        "samples": 51,
+        "contacts": []
+      },
+      {
+        "stage": "Remove structural collar after lid",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Floor retained by Right",
+        "intersection_mm3": 232.0,
+        "blocked": true
+      },
+      {
+        "test": "Floor retained by Left",
+        "intersection_mm3": 232.0,
+        "blocked": true
+      },
+      {
+        "test": "Floor retained by Back",
+        "intersection_mm3": 161.509091,
+        "blocked": true
+      },
+      {
+        "test": "Floor retained by Front",
+        "intersection_mm3": 161.509091,
+        "blocked": true
+      },
+      {
+        "test": "Left retained by Collar",
+        "intersection_mm3": 327.2,
+        "blocked": true
+      },
+      {
+        "test": "Right retained by Collar",
+        "intersection_mm3": 327.2,
+        "blocked": true
+      },
+      {
+        "test": "Right retained by Back",
+        "intersection_mm3": 22.947727,
+        "blocked": true
+      },
+      {
+        "test": "Collar retained by Back",
+        "intersection_mm3": 11.92125,
+        "blocked": true
+      },
+      {
+        "test": "Collar retained by Front",
+        "intersection_mm3": 11.92125,
+        "blocked": true
+      },
+      {
+        "test": "Opening stop beyond 100 degrees",
+        "intersection_mm3": 3.769824,
+        "blocked": true
+      },
+      {
+        "test": "Closed lid held against opening",
+        "intersection_mm3": 22.648238,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {},
+      "Manual hook on common interface": {}
+    },
+    "master_meshes": {
+      "Front": {
+        "triangles": 130,
+        "mesh_sha256": "184c2e12194613a2090dd5e2357fb6d024656d449fa27a1cd12cc8080cfd0332",
+        "min_face_mm2": 0.12278338379562727,
+        "volume_mm3": 19344.01236,
+        "bounds_mm": [
+          -48.0,
+          -34.0,
+          0.0,
+          48.0,
+          -27.0,
+          32.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Back": {
+        "triangles": 130,
+        "mesh_sha256": "97911e064800e3a7a72d5e5e979b993be64e84c52ad6d8e6c71514db6bcc07ef",
+        "min_face_mm2": 0.12278338379562727,
+        "volume_mm3": 19344.01236,
+        "bounds_mm": [
+          -48.0,
+          27.0,
+          0.0,
+          48.0,
+          34.0,
+          32.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Left": {
+        "triangles": 76,
+        "mesh_sha256": "ceaf509ace14c2f918ae922f69e266711fe0906a5741f43650e17bad3d502837",
+        "min_face_mm2": 1.3500022888183594,
+        "volume_mm3": 11855.01803,
+        "bounds_mm": [
+          -47.400001525878906,
+          -31.399999618530273,
+          0.0,
+          -38.599998474121094,
+          31.399999618530273,
+          32.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Floor": {
+        "triangles": 12,
+        "mesh_sha256": "c0b3c2d79aa444c2ad5836353157d154a1454de047eb56f852145aaae987f000",
+        "min_face_mm2": 58.0,
+        "volume_mm3": 9744.0,
+        "bounds_mm": [
+          -42.0,
+          -29.0,
+          5.0,
+          42.0,
+          29.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Right": {
+        "triangles": 70,
+        "mesh_sha256": "72d0e140d3935059312532243c4a2d3b719f3a4802cdea3a0a57750d149eeb2c",
+        "min_face_mm2": 1.8677271522174124,
+        "volume_mm3": 11271.47713,
+        "bounds_mm": [
+          38.599998474121094,
+          -31.399999618530273,
+          0.0,
+          47.400001525878906,
+          31.399999618530273,
+          32.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Collar": {
+        "triangles": 1914,
+        "mesh_sha256": "bb19edf34cae506a02c5a21f3c103f55477824dffdf3ff9f2318069e6ecef851",
+        "min_face_mm2": 0.002524237490433734,
+        "volume_mm3": 7989.25396,
+        "bounds_mm": [
+          -48.0,
+          -38.29999923706055,
+          19.0,
+          50.0,
+          48.99998092651367,
+          48.52627944946289
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Lid": {
+        "triangles": 2328,
+        "mesh_sha256": "9c3fa27c270513f4b3628f8075c1cb911e50407ad09d57a398258b4add9c0765",
+        "min_face_mm2": 0.004247953009326011,
+        "volume_mm3": 23473.89254,
+        "bounds_mm": [
+          -46.0,
+          -49.0,
+          35.0,
+          50.0,
+          41.0,
+          52.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "A03": {
+    "travel": [
+      {
+        "stage": "Install Output witness",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Indicator clip",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Indicator clip",
+              "Output witness"
+            ],
+            "peak_mm3": 1.5015,
+            "at_fraction": 0.8125,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "Install Module frame",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Service yoke",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Yoke clip",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Service yoke",
+              "Yoke clip"
+            ],
+            "peak_mm3": 0.2447,
+            "at_fraction": 0.875,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "Plain plunger drives flag",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      },
+      {
+        "stage": "Coil-return plunger drives flag",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      },
+      {
+        "stage": "Pivot lever drives flag",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      },
+      {
+        "stage": "Right-angle input drives flag",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Yoke captures cartridge flange",
+        "intersection_mm3": 98.53781,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {},
+      "Plain plunger": {},
+      "Coil-return plunger": {},
+      "Pivot lever": {},
+      "Right-angle input": {}
+    },
+    "master_meshes": {
+      "Receiver": {
+        "triangles": 1188,
+        "mesh_sha256": "a054021fd12663f9bf45ba3c2a4bb91adb50e3b79e0c813bba2683f7881805c4",
+        "min_face_mm2": 0.002045672881649807,
+        "volume_mm3": 7502.27058,
+        "bounds_mm": [
+          -42.0,
+          -22.0,
+          -24.0,
+          42.0,
+          22.0,
+          -12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Module frame": {
+        "triangles": 1128,
+        "mesh_sha256": "e969c72466b4020d5fedc1d46ae5c6c5bd4883e86db9badf6491444f68717d01",
+        "min_face_mm2": 0.01179952941930651,
+        "volume_mm3": 10814.89781,
+        "bounds_mm": [
+          -40.0,
+          -19.0,
+          -16.0,
+          40.0,
+          19.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Service yoke": {
+        "triangles": 1548,
+        "mesh_sha256": "5c41fc8d28094205d3cc65d042f16db0e99f4b25cae1a37168d3317d559389ac",
+        "min_face_mm2": 0.00047186708252411336,
+        "volume_mm3": 1004.02148,
+        "bounds_mm": [
+          -40.0,
+          -25.0,
+          -16.0,
+          40.0,
+          23.799999237060547,
+          -13.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Yoke clip": {
+        "triangles": 436,
+        "mesh_sha256": "b3f794974d88fad332918390f9fe7f064b920bbb0d485676f41104aef0e47e40",
+        "min_face_mm2": 6.914504410815425e-05,
+        "volume_mm3": 7.00827,
+        "bounds_mm": [
+          36.54999923706055,
+          22.0,
+          -16.25,
+          39.97665023803711,
+          23.0,
+          -12.75
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Output witness": {
+        "triangles": 60,
+        "mesh_sha256": "29e17add951e038dec32a9c5ad4e802ef57fd4299b11c75f1d54970832f592a2",
+        "min_face_mm2": 0.8774999833106989,
+        "volume_mm3": 532.67699,
+        "bounds_mm": [
+          -6.0,
+          -5.0,
+          -30.0,
+          6.0,
+          5.0,
+          -9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Indicator clip": {
+        "triangles": 44,
+        "mesh_sha256": "8f09a9f743e3cf506b872aba775bc325703ed6f5b206f5bc353ae33835dce3a9",
+        "min_face_mm2": 0.22750021576882773,
+        "volume_mm3": 33.03303,
+        "bounds_mm": [
+          -3.0,
+          -3.0,
+          -28.700000762939453,
+          3.0,
+          3.0,
+          -27.399999618530273
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Plunger": {
+        "triangles": 1020,
+        "mesh_sha256": "1d3e98f3e92dde20f3fef50d48f8da46bcaec56c9ce4adc628a0f6c675ad130b",
+        "min_face_mm2": 0.0014419517659689518,
+        "volume_mm3": 1290.18571,
+        "bounds_mm": [
+          -8.800000190734863,
+          -8.800000190734863,
+          -9.0,
+          8.800000190734863,
+          8.800000190734863,
+          15.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Clip": {
+        "triangles": 420,
+        "mesh_sha256": "3aeb7a76cf6151460c458493548cc5d5f9dc1df55dfdbbbc4c1d759e5634ef5c",
+        "min_face_mm2": 0.0012286873077300697,
+        "volume_mm3": 71.1078,
+        "bounds_mm": [
+          -4.199999809265137,
+          -4.199999809265137,
+          -2.0,
+          3.9007856845855713,
+          4.199999809265137,
+          0.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "A04": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Round roof - Sample": {
+        "triangles": 272,
+        "mesh_sha256": "0feb97671c163275685654af5ea7dad14ff7d5c223f52ef42942f0249c6fda8f",
+        "min_face_mm2": 0.16669735468622093,
+        "volume_mm3": 3818.15221,
+        "bounds_mm": [
+          -66.0,
+          -25.0,
+          0.0,
+          -42.0,
+          -15.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Round roof - Shaft gauge": {
+        "triangles": 252,
+        "mesh_sha256": "7860c13f129f5e26737ee77dde58ccdc76a1ef196449eab666f4a1b6ee183636",
+        "min_face_mm2": 0.0075514010814003996,
+        "volume_mm3": 702.58691,
+        "bounds_mm": [
+          -58.0,
+          -27.0,
+          4.0,
+          -50.0,
+          -13.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Peaked roof - Sample": {
+        "triangles": 224,
+        "mesh_sha256": "39b72bb7fc7320aa24740bf55f6c52f028e0e17d8088fd66a28f63bf58171731",
+        "min_face_mm2": 0.061358645122869156,
+        "volume_mm3": 3783.63828,
+        "bounds_mm": [
+          -30.0,
+          -25.0,
+          0.0,
+          -6.0,
+          -15.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Peaked roof - Shaft gauge": {
+        "triangles": 252,
+        "mesh_sha256": "fd31c472042115079c2cdf3c781882d5d402ad27aac93fb1185922f0fc01dc8e",
+        "min_face_mm2": 0.0075514010814003996,
+        "volume_mm3": 702.58686,
+        "bounds_mm": [
+          -22.0,
+          -27.0,
+          4.0,
+          -14.0,
+          -13.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Flat seat - Sample": {
+        "triangles": 528,
+        "mesh_sha256": "948915aa4e34903b123340a4b38178f85393e4494d2d119e5f6d9db33677af9b",
+        "min_face_mm2": 0.00913737750670407,
+        "volume_mm3": 4374.37473,
+        "bounds_mm": [
+          5.0,
+          -30.0,
+          0.0,
+          31.0,
+          -10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Flat seat - Flat-head shoulder proxy": {
+        "triangles": 508,
+        "mesh_sha256": "50aaf48b04eaf223163683c28cc4b5069320d71fd2edff78ea100ae07af6c15a",
+        "min_face_mm2": 0.0018878422342822887,
+        "volume_mm3": 325.04677,
+        "bounds_mm": [
+          13.600000381469727,
+          -24.399999618530273,
+          -3.0,
+          22.399999618530273,
+          -15.600000381469727,
+          8.699999809265137
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Conical seat - Sample": {
+        "triangles": 400,
+        "mesh_sha256": "b9809e0bd88856797aa338e6e06d49106f3c0a82b07aace8c5cc922bd2f387df",
+        "min_face_mm2": 0.010278172499965876,
+        "volume_mm3": 4482.39742,
+        "bounds_mm": [
+          41.0,
+          -30.0,
+          0.0,
+          67.0,
+          -10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Conical seat - Conical head proxy": {
+        "triangles": 380,
+        "mesh_sha256": "66ebf86a19344abeed7d0f85387c75156f4985ca73c596523057052eec2f7777",
+        "min_face_mm2": 0.001888216138468124,
+        "volume_mm3": 222.69498,
+        "bounds_mm": [
+          49.0,
+          -25.0,
+          -2.0,
+          59.0,
+          -15.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Blind floor - Sample": {
+        "triangles": 268,
+        "mesh_sha256": "9f177626c872575b6c4bbef3edec00bb2f08c8cc99ea99497c33b8e2270d7aee",
+        "min_face_mm2": 0.004247953009326011,
+        "volume_mm3": 4510.62642,
+        "bounds_mm": [
+          -67.0,
+          10.0,
+          0.0,
+          -41.0,
+          30.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Blind floor - Depth pin": {
+        "triangles": 252,
+        "mesh_sha256": "ac750d79ae844d3624f75bb8812623d82fdcd1600440529796fa059d638bfd65",
+        "min_face_mm2": 0.004247953009326011,
+        "volume_mm3": 282.28929,
+        "bounds_mm": [
+          -57.0,
+          17.0,
+          3.0,
+          -51.0,
+          23.0,
+          13.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Trapped nut - Sample": {
+        "triangles": 562,
+        "mesh_sha256": "c27369f6a9264304504caa4a5e0e273f68e36b41990baccdbcc0d7c4a187f568",
+        "min_face_mm2": 7.650543557247147e-05,
+        "volume_mm3": 4374.08297,
+        "bounds_mm": [
+          -31.0,
+          10.0,
+          0.0,
+          -5.0,
+          30.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Trapped nut - Hex nut proxy": {
+        "triangles": 280,
+        "mesh_sha256": "20c31ec400f582f362e596a58866fedc99fe7764240c43637ae22a26be133f8a",
+        "min_face_mm2": 0.0074312810829724185,
+        "volume_mm3": 74.30764,
+        "bounds_mm": [
+          -21.5,
+          16.968910217285156,
+          3.0,
+          -14.5,
+          23.031089782714844,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Shielded button - Sample": {
+        "triangles": 974,
+        "mesh_sha256": "d3e31524c70d991cef870dca308f6557e54f3bbcb2f1ae410c1d3fd95fc20c80",
+        "min_face_mm2": 0.01179952726670308,
+        "volume_mm3": 8556.3303,
+        "bounds_mm": [
+          4.0,
+          6.0,
+          0.0,
+          32.0,
+          34.0,
+          17.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Shielded button - Stroke gauge": {
+        "triangles": 1020,
+        "mesh_sha256": "06562a51c21ba2c52f6dfbb0ebc7843ed0152dc1915adf2b2567c2fc2a2a8c8c",
+        "min_face_mm2": 0.0014404926987481304,
+        "volume_mm3": 1290.18567,
+        "bounds_mm": [
+          9.199999809265137,
+          11.199999809265137,
+          -9.0,
+          26.799999237060547,
+          28.799999237060547,
+          15.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Captured disc - Carrier": {
+        "triangles": 160,
+        "mesh_sha256": "5c0f0f46d4f1cdc243a43d8c28d0a9872e70e8916fae8fdb33741416d3db3005",
+        "min_face_mm2": 0.00020868060892098583,
+        "volume_mm3": 1972.72283,
+        "bounds_mm": [
+          44.0,
+          12.0,
+          0.0,
+          64.0,
+          28.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Captured disc - Shutter": {
+        "triangles": 28,
+        "mesh_sha256": "a1e1441946e63a2d85336d41556cd79c3a9693e8ed181cc5f4d0528e1bebe641",
+        "min_face_mm2": 1.5,
+        "volume_mm3": 172.0,
+        "bounds_mm": [
+          49.0,
+          10.0,
+          1.0,
+          59.0,
+          15.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Captured disc - Magnet proxy": {
+        "triangles": 252,
+        "mesh_sha256": "65a13c0ec8a69f96e65ae74f36ae1b2ffc8e2f0404f7b2ab1140bbe121eac91f",
+        "min_face_mm2": 0.007551405673439149,
+        "volume_mm3": 150.55433,
+        "bounds_mm": [
+          50.0,
+          16.0,
+          2.0,
+          58.0,
+          24.0,
+          5.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

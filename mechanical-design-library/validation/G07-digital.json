@@ -1,0 +1,422 @@
+{
+  "G07-001": {
+    "travel": [
+      {
+        "stage": "Install Pivoted pawl",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Lift, advance, engage",
+        "type": "operation",
+        "samples": 37,
+        "contacts": []
+      },
+      {
+        "stage": "Follow tooth under manual bias",
+        "type": "operation",
+        "samples": 37,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Reverse flank with pawl engaged",
+        "intersection_mm3": 4.8087,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Rack": {
+        "triangles": 52,
+        "mesh_sha256": "81ac308ca755402fb2b2587f739475d18f375b5d12d3ab447996f618c39a143b",
+        "min_face_mm2": 9.0,
+        "volume_mm3": 972.0,
+        "bounds_mm": [
+          -18.0,
+          -3.0,
+          0.0,
+          18.0,
+          3.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Pivoted pawl": {
+        "triangles": 524,
+        "mesh_sha256": "0bad6188f09565580f4728dad7eb17ebc3065a559e313e2b05d3744ccc7e1a6c",
+        "min_face_mm2": 0.0002476172494425555,
+        "volume_mm3": 76.15112,
+        "bounds_mm": [
+          -6.800000190734863,
+          -2.0,
+          3.0,
+          1.25,
+          2.0,
+          11.800000190734863
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Pivot stand": {
+        "triangles": 272,
+        "mesh_sha256": "87caf361ae5ec7647b6ec87223c210ac5d0413581cb0bd27b85257d472371c3e",
+        "min_face_mm2": 0.0004719605585705722,
+        "volume_mm3": 101.79901,
+        "bounds_mm": [
+          -7.0,
+          -2.4000000953674316,
+          0.0,
+          -3.0,
+          5.599999904632568,
+          11.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G07-002": {
+    "travel": [
+      {
+        "stage": "Install Ratchet wheel",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Pawl",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Lift, index, engage",
+        "type": "operation",
+        "samples": 49,
+        "contacts": []
+      },
+      {
+        "stage": "Follow tooth under manual bias",
+        "type": "operation",
+        "samples": 49,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Blocked reverse rotation",
+        "intersection_mm3": 3.805475,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Pivot plate": {
+        "triangles": 772,
+        "mesh_sha256": "f5669a8bccdf6707085a6a7803c0eb6e88c28e17f5c787616bb1d2e5c2a69f5d",
+        "min_face_mm2": 0.0006796478428441333,
+        "volume_mm3": 291.79538,
+        "bounds_mm": [
+          -3.0,
+          -8.0,
+          0.0,
+          16.0,
+          3.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Ratchet wheel": {
+        "triangles": 688,
+        "mesh_sha256": "135bb1345f1013fd09a79033f2cf5930b40325bdcd4011e2bbc16e7ba3d15335",
+        "min_face_mm2": 0.01932748044005983,
+        "volume_mm3": 818.87172,
+        "bounds_mm": [
+          -11.0,
+          -11.0,
+          2.0,
+          11.0,
+          11.0,
+          5.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Pawl": {
+        "triangles": 522,
+        "mesh_sha256": "3cc345d32eca0afde889478141f2017e382d7b57a50958084da46e4961db44f5",
+        "min_face_mm2": 0.00026000944785664615,
+        "volume_mm3": 61.85247,
+        "bounds_mm": [
+          8.0,
+          -7.199999809265137,
+          2.0,
+          15.199999809265137,
+          1.399999976158142,
+          5.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G07-003": {
+    "travel": [
+      {
+        "stage": "Install Manual follower",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Withdraw and index",
+        "type": "operation",
+        "samples": 31,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Pocket strip": {
+        "triangles": 1070,
+        "mesh_sha256": "1199fa6c0f8f70ca628855f422e33a927080a894f42e538b807a110ed5639643",
+        "min_face_mm2": 0.0016199567716626007,
+        "volume_mm3": 964.24049,
+        "bounds_mm": [
+          -15.0,
+          -6.0,
+          0.0,
+          15.0,
+          5.0,
+          4.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Manual follower": {
+        "triangles": 246,
+        "mesh_sha256": "16d474b2fcd34829ea5ff53f8e518bf1b35bcee0f516394d9604ae37deb67b40",
+        "min_face_mm2": 0.0013640033583612876,
+        "volume_mm3": 47.14692,
+        "bounds_mm": [
+          -4.699999809265137,
+          -0.10000000149011612,
+          1.0,
+          -1.2999999523162842,
+          8.0,
+          4.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G07-004": {
+    "travel": [
+      {
+        "stage": "Install Manual follower",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Withdraw and index",
+        "type": "operation",
+        "samples": 31,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Index disk": {
+        "triangles": 1212,
+        "mesh_sha256": "b48c58438ac847b5d19889b2a6bd1652adfcac25f3add2051e7c38169796ed6b",
+        "min_face_mm2": 0.0030578701889680815,
+        "volume_mm3": 1614.30499,
+        "bounds_mm": [
+          -11.821320533752441,
+          -11.821320533752441,
+          0.0,
+          11.821320533752441,
+          11.821320533752441,
+          4.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Manual follower": {
+        "triangles": 242,
+        "mesh_sha256": "8c42d17c0b2400c6d0ef1705e777372f42db076b43fe4b5579a22b483145f845",
+        "min_face_mm2": 0.00017046161102030055,
+        "volume_mm3": 59.30045,
+        "bounds_mm": [
+          10.0,
+          -1.600000023841858,
+          0.0,
+          18.0,
+          1.600000023841858,
+          4.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G07-005": {
+    "travel": [
+      {
+        "stage": "Install Carriage",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Index pin",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Pull pin and reposition",
+        "type": "operation",
+        "samples": 37,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Pin blocks carriage translation",
+        "intersection_mm3": 3.563201,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Guide and holes": {
+        "triangles": 834,
+        "mesh_sha256": "048b099ac71a42c2a6f066a94ffd77f8fbaad677690d0c625f791db50cee91de",
+        "min_face_mm2": 0.0028559681823789873,
+        "volume_mm3": 1472.3316,
+        "bounds_mm": [
+          -16.0,
+          -6.0,
+          0.0,
+          16.0,
+          6.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Carriage": {
+        "triangles": 272,
+        "mesh_sha256": "63262fbf11f83112c84edf2896f1f1f22e73a2a3dad571b4f841b3897d29e86a",
+        "min_face_mm2": 0.032289268191124876,
+        "volume_mm3": 122.7772,
+        "bounds_mm": [
+          -3.0,
+          -4.0,
+          3.0,
+          3.0,
+          4.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Index pin": {
+        "triangles": 508,
+        "mesh_sha256": "b349c7247bd75526025eef3106ca9e07d4021e114ef6785e9cc69cc38a7d5201",
+        "min_face_mm2": 0.0010619506154796454,
+        "volume_mm3": 85.07888,
+        "bounds_mm": [
+          -2.5,
+          -2.5,
+          0.0,
+          2.5,
+          2.5,
+          8.5
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G07-006": {
+    "travel": [
+      {
+        "stage": "Install Locator",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Lift and reseat",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Seated flank",
+        "intersection_mm3": 3.325345,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Rack": {
+        "triangles": 72,
+        "mesh_sha256": "9b32bb871633db2608ed522f4e75e48af86d31bb8d132dcdab916b67cfe19064",
+        "min_face_mm2": 1.5,
+        "volume_mm3": 432.0,
+        "bounds_mm": [
+          -15.0,
+          -3.0,
+          0.0,
+          15.0,
+          3.0,
+          3.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Locator": {
+        "triangles": 20,
+        "mesh_sha256": "793c92075860c384c8e3e217179bc25bdf2ef784571122b92030a210aeaa5a30",
+        "min_face_mm2": 0.36000010490417367,
+        "volume_mm3": 76.64,
+        "bounds_mm": [
+          -2.0,
+          -2.0,
+          1.2000000476837158,
+          2.0,
+          2.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "file": "G16-mounting-and-attachment-systems.blend",
+  "sha256": "d95db1c3e99a353cd2a3b4fa510a7b56425a69eb8270d5ff3d8b147a813fc775",
+  "opening_scene": "00 \u00b7 Mounting and attachment systems",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G16-001": {
+      "Wall cleat": {
+        "faces": 20,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1727.0
+      },
+      "Hanging plate": {
+        "faces": 20,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2007.0
+      }
+    },
+    "G16-002": {
+      "Stud": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 355.10052
+      },
+      "Plate": {
+        "faces": 368,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 907.33854
+      }
+    },
+    "G16-003": {
+      "Mating edge": {
+        "faces": 12,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1008.0
+      },
+      "Edge hook": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 662.0
+      }
+    },
+    "G16-004": {
+      "Track": {
+        "faces": 44,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3438.0
+      },
+      "Carriage plate": {
+        "faces": 54,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 725.0
+      }
+    },
+    "G16-005": {
+      "Perforated panel": {
+        "faces": 32,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1422.0
+      },
+      "Hook": {
+        "faces": 44,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 277.6
+      }
+    },
+    "G16-006": {
+      "Carrier": {
+        "faces": 160,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1972.72284
+      },
+      "Shutter": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 172.0
+      },
+      "Target plate": {
+        "faces": 268,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 692.3316
+      }
+    }
+  },
+  "clean_append": {
+    "G16-001 MASTER": 2,
+    "G16-003 MASTER": 2,
+    "G16-005 MASTER": 2,
+    "G16-006 MASTER": 3,
+    "G13-006 MASTER": 2,
+    "G05-003 MASTER": 2
+  }
+}

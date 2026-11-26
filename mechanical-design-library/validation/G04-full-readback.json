@@ -1,0 +1,279 @@
+{
+  "file": "G04-buttons-and-actuators.blend",
+  "sha256": "5a581c30503e3d422ef3e929c96835b815a82f84ab6ca1a7ac2b40516ae05be9",
+  "opening_scene": "00 \u00b7 Buttons and actuators",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G04-001": {
+      "Guide": {
+        "faces": 528,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 964.65078
+      },
+      "Plunger": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1290.18571
+      },
+      "Clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 71.1078
+      }
+    },
+    "G04-002": {
+      "Guide": {
+        "faces": 528,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 964.65078
+      },
+      "Plunger": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1290.18571
+      },
+      "Clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 71.1078
+      }
+    },
+    "G04-003": {
+      "Flexure frame": {
+        "faces": 88,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2488.0
+      }
+    },
+    "G04-004": {
+      "Fixed leaf": {
+        "faces": 1208,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2483.09381
+      },
+      "Moving leaf": {
+        "faces": 628,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1775.6382
+      },
+      "Headed pin": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 514.03954
+      },
+      "Removable clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 30.43998
+      }
+    },
+    "G04-005": {
+      "Rail": {
+        "faces": 76,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1629.0
+      },
+      "Receiver": {
+        "faces": 316,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3614.28726
+      },
+      "End cheek": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 648.0
+      }
+    },
+    "G04-006": {
+      "Fixed leaf": {
+        "faces": 1158,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2528.23286
+      },
+      "Moving leaf": {
+        "faces": 608,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1709.74463
+      },
+      "Headed pin": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 514.03954
+      },
+      "Removable clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 30.43998
+      }
+    },
+    "G04-007": {
+      "Bearing plate": {
+        "faces": 498,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 855.47376
+      },
+      "Selector": {
+        "faces": 1276,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1208.81016
+      },
+      "Snap ring": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 29.45727
+      }
+    },
+    "G04-008": {
+      "Cam housing": {
+        "faces": 2100,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3494.02879
+      },
+      "Entry cap": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 89.83084
+      },
+      "Axial carriage": {
+        "faces": 72,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 91.29201
+      },
+      "Cross shoe": {
+        "faces": 464,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 48.55779
+      },
+      "Sprung follower": {
+        "faces": 508,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 14.56535
+      }
+    },
+    "G04-009": {
+      "Guide": {
+        "faces": 770,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1624.07888
+      },
+      "Plunger": {
+        "faces": 936,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1240.62491
+      },
+      "Clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 71.1078
+      },
+      "Wedge shoe": {
+        "faces": 72,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 97.08001
+      },
+      "Output follower": {
+        "faces": 268,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 145.5115
+      }
+    },
+    "G04-010": {
+      "Guide": {
+        "faces": 974,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 8556.33025
+      },
+      "Plunger": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1290.18571
+      },
+      "Clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 71.1078
+      }
+    }
+  },
+  "clean_append": {
+    "G04-001 MASTER": 3,
+    "G04-002 MASTER": 3,
+    "G04-003 MASTER": 1,
+    "G04-004 MASTER": 4,
+    "G04-005 MASTER": 3,
+    "G04-006 MASTER": 4,
+    "G04-007 MASTER": 3,
+    "G04-008 MASTER": 5,
+    "G04-009 MASTER": 5,
+    "G04-010 MASTER": 3
+  }
+}

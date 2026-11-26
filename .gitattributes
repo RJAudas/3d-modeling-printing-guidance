@@ -1,0 +1,7 @@
+# The validation baselines hash the original bytes of these source files.
+/joint-reference/*.md -text
+/joint-reference/*.json -text
+/joint-reference/scripts/*.py -text
+/joint-reference/tests/*.md -text
+/joint-reference/tests/*.json -text
+/mechanical-design-library/galleries/**/manifest.json -text

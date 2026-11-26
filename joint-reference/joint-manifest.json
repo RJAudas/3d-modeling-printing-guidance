@@ -1,0 +1,2792 @@
+{
+  "J01": {
+    "name": "Sliding dovetail",
+    "aliases": "straight dovetail, captive corner rail",
+    "use": "Join structural panels with an open end.",
+    "access": "Slide the rail down −Z. Lift +Z to remove. The corner variant seats against a floor.",
+    "retention": "Angled flanks block pulling the panels apart across the seam. The through channel leaves axial travel free.",
+    "limitation": "A stop sets depth. Add J07 or J21 when reverse travel must be blocked.",
+    "print_note": "Inspect groove backing, rail neck, entry, and both ends of a representative long rail.",
+    "family": "Sliding and captive",
+    "collection": "J01_SLIDING_DOVETAIL",
+    "master_collection": "J01 MASTER",
+    "objects": [
+      "J01 MASTER Rail",
+      "J01 MASTER Receiver"
+    ],
+    "variants": [
+      "Stopped rail",
+      "Right angle corner"
+    ],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": "J01-matched-pilot.3mf",
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Rail",
+        "start": [
+          0,
+          0,
+          28
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Rail": [
+        -8.0,
+        -4.0,
+        0.0,
+        8.0,
+        4.400000095367432,
+        24.0
+      ],
+      "Receiver": [
+        -9.0,
+        0.0,
+        0.0,
+        9.0,
+        9.0,
+        24.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.rail",
+      "mating_datum": "Y=0 seam, profile in XY",
+      "nominal_parameters": {
+        "slide_length": 24,
+        "head_depth": 4.4
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Rail",
+        "feature": "rail neck",
+        "ray_start_mm": [
+          -12,
+          0.1,
+          12
+        ],
+        "ray_end_mm": [
+          12,
+          0.1,
+          12
+        ],
+        "material_intervals_mm": [
+          4.30455
+        ]
+      }
+    }
+  },
+  "J02": {
+    "name": "Tapered sliding dovetail",
+    "aliases": "wedge-lock, tapered rail",
+    "use": "Remove seated play where insertion depth is bounded.",
+    "access": "Lower the narrower end first along −Z. The floor limits wedge depth. Lift from the same end.",
+    "retention": "The undercut captures the seam. The longitudinal taper seats progressively.",
+    "limitation": "Extraction force depends on material, finish and friction. Use a latch for specified pull-out retention.",
+    "print_note": "Print both mating tapers in their intended orientations and check binding along the full run.",
+    "family": "Sliding and captive",
+    "collection": "J02_TAPERED_SLIDING_DOVETAIL",
+    "master_collection": "J02 MASTER",
+    "objects": [
+      "J02 MASTER Rail",
+      "J02 MASTER Receiver"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Rail",
+        "start": [
+          0,
+          0,
+          28
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Rail": [
+        -8.0,
+        -4.0,
+        0.0,
+        8.0,
+        4.400000095367432,
+        24.0
+      ],
+      "Receiver": [
+        -9.0,
+        0.0,
+        -3.0,
+        9.0,
+        9.0,
+        24.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.rail",
+      "mating_datum": "Y=0 seam, narrow end at Z=0",
+      "nominal_parameters": {
+        "slide_length": 24,
+        "wide_to_narrow_ratio_x": 1.34
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Rail",
+        "feature": "narrow-end neck",
+        "ray_start_mm": [
+          -12,
+          0.1,
+          1
+        ],
+        "ray_end_mm": [
+          12,
+          0.1,
+          1
+        ],
+        "material_intervals_mm": [
+          4.38182
+        ]
+      }
+    }
+  },
+  "J03": {
+    "name": "T-slot rail",
+    "aliases": "T-rail, captive tee",
+    "use": "Carry a transverse pull on broad shoulders.",
+    "access": "Enter the open end along −Z and back out along +Z.",
+    "retention": "The head is captive across the channel. Either open end permits escape.",
+    "limitation": "Allow end access and add an axial retainer when needed.",
+    "print_note": "Inspect the rectangular channel roof and internal corner relief. J01 offers sloping flanks.",
+    "family": "Sliding and captive",
+    "collection": "J03_T_SLOT_RAIL",
+    "master_collection": "J03 MASTER",
+    "objects": [
+      "J03 MASTER Rail",
+      "J03 MASTER Receiver"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Rail",
+        "start": [
+          0,
+          0,
+          28
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Rail": [
+        -8.0,
+        -4.0,
+        0.0,
+        8.0,
+        4.5,
+        24.0
+      ],
+      "Receiver": [
+        -9.0,
+        0.0,
+        0.0,
+        9.0,
+        9.0,
+        24.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.vertical_profile",
+      "mating_datum": "Y=0 seam, roof shoulders at Y=2",
+      "nominal_parameters": {
+        "stem_width": 4,
+        "head_width": 9
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Rail",
+        "feature": "T stem",
+        "ray_start_mm": [
+          -12,
+          1,
+          12
+        ],
+        "ray_end_mm": [
+          12,
+          1,
+          12
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    }
+  },
+  "J04": {
+    "name": "Tongue and groove",
+    "aliases": "panel tongue, alignment groove",
+    "use": "Align panel edges or support a bottom along two edges.",
+    "access": "Enter from the end or bring the tongue into the open face. See the captive-bottom variant and J20.",
+    "retention": "Flats align the edges. A bottom becomes captive when the surrounding walls block withdrawal.",
+    "limitation": "A straight tongue can leave through the mouth. Use J01 when the seam itself must resist opening.",
+    "print_note": "Inspect groove lips and the layers backing the floor.",
+    "family": "Sliding and captive",
+    "collection": "J04_TONGUE_AND_GROOVE",
+    "master_collection": "J04 MASTER",
+    "objects": [
+      "J04 MASTER Rail",
+      "J04 MASTER Receiver"
+    ],
+    "variants": [
+      "Captive bottom"
+    ],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Rail",
+        "start": [
+          0,
+          0,
+          28
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Rail": [
+        -8.0,
+        -4.0,
+        0.0,
+        8.0,
+        4.0,
+        24.0
+      ],
+      "Receiver": [
+        -9.0,
+        0.0,
+        0.0,
+        9.0,
+        9.0,
+        24.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.vertical_profile",
+      "mating_datum": "Y=0 panel seam",
+      "nominal_parameters": {
+        "tongue_width": 6,
+        "tongue_depth": 4
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Receiver",
+        "feature": "groove backing",
+        "ray_start_mm": [
+          0,
+          3,
+          12
+        ],
+        "ray_end_mm": [
+          0,
+          11,
+          12
+        ],
+        "material_intervals_mm": [
+          5.0
+        ]
+      }
+    }
+  },
+  "J05": {
+    "name": "Bulb rail",
+    "aliases": "bulb and groove, keyhole rail",
+    "use": "Guide an end-loaded rounded insert.",
+    "access": "Enter the open rail end along −Z. Withdraw along +Z.",
+    "retention": "The rounded head is wider than the throat. The axial path stays open.",
+    "limitation": "Do not force the head sideways through a rigid throat. J06 accepts a stud through a discrete entry.",
+    "print_note": "Check neck strength and the curved internal roof for rough or unsupported paths.",
+    "family": "Sliding and captive",
+    "collection": "J05_BULB_RAIL",
+    "master_collection": "J05 MASTER",
+    "objects": [
+      "J05 MASTER Rail",
+      "J05 MASTER Receiver"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Rail",
+        "start": [
+          0,
+          0,
+          28
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Rail": [
+        -8.0,
+        -4.0,
+        0.0,
+        8.0,
+        7.0,
+        24.0
+      ],
+      "Receiver": [
+        -9.0,
+        0.0,
+        0.0,
+        9.0,
+        9.0,
+        24.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.vertical_profile",
+      "mating_datum": "Y=0 seam, bulb axis along Z",
+      "nominal_parameters": {
+        "head_radius": 3.2,
+        "head_center_y": 3.8
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Rail",
+        "feature": "bulb neck",
+        "ray_start_mm": [
+          -10,
+          0.1,
+          10
+        ],
+        "ray_end_mm": [
+          10,
+          0.1,
+          10
+        ],
+        "material_intervals_mm": [
+          3.38
+        ]
+      }
+    }
+  },
+  "J06": {
+    "name": "Headed-stud keyhole",
+    "aliases": "keyhole mount, push and slide",
+    "use": "Mount removable badges with short lateral travel.",
+    "access": "Pass the head through the round entry along +Z, then slide +X to the closed slot end. Reverse in order.",
+    "retention": "The head blocks face-normal withdrawal in the narrow slot. The end stops forward travel.",
+    "limitation": "A backward slide unlocks it. Add a deliberately retained detent or catch for transport.",
+    "print_note": "Inspect head-to-stem transition, bearing area behind the plate, and finger purchase.",
+    "family": "Sliding and captive",
+    "collection": "J06_HEADED_STUD_KEYHOLE",
+    "master_collection": "J06 MASTER",
+    "objects": [
+      "J06 MASTER Stud",
+      "J06 MASTER Plate"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Stud",
+        "start": [
+          -10,
+          0,
+          -9
+        ],
+        "end": [
+          -10,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Pass head through entry"
+      },
+      {
+        "part": "Stud",
+        "start": [
+          -10,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Slide to closed slot end"
+      }
+    ],
+    "bounds_mm": {
+      "Stud": [
+        -4.0,
+        -4.0,
+        -3.0,
+        4.0,
+        4.0,
+        7.0
+      ],
+      "Plate": [
+        -16.0,
+        -7.0,
+        1.0,
+        6.0,
+        7.0,
+        5.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.keyed_stud",
+      "mating_datum": "XY plate faces at Z=1 and 5",
+      "nominal_parameters": {
+        "head_radius": 4,
+        "stem_radius": 2,
+        "slide_travel": 10
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Stud",
+        "feature": "stud stem",
+        "ray_start_mm": [
+          -6,
+          0,
+          3
+        ],
+        "ray_end_mm": [
+          6,
+          0,
+          3
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    }
+  },
+  "J07": {
+    "name": "Snap-lock dovetail",
+    "aliases": "latched rail, locking slide",
+    "use": "Hold a sliding structural seam against reverse travel.",
+    "access": "Slide −Z to the floor. Relieve the external hook before lifting. The shielded variant limits access.",
+    "retention": "Rail flanks carry transverse load, the floor stops insertion, and the hook arrests retreat.",
+    "limitation": "Requires end access, space for flex, and an intentional release strategy.",
+    "print_note": "Inspect the rail and latch separately, especially the beam root and keeper lip.",
+    "family": "Sliding and captive",
+    "collection": "J07_SNAP_LOCK_DOVETAIL",
+    "master_collection": "J07 MASTER",
+    "objects": [
+      "J07 MASTER Rail",
+      "J07 MASTER Receiver"
+    ],
+    "variants": [
+      "Shielded catch"
+    ],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Rail",
+        "start": [
+          0,
+          0,
+          28
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [
+          "Receiver"
+        ],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Rail": [
+        -8.0,
+        -9.5,
+        0.0,
+        18.5,
+        4.400000095367432,
+        24.0
+      ],
+      "Receiver": [
+        -9.0,
+        0.0,
+        -3.0,
+        18.5,
+        9.0,
+        24.0
+      ]
+    },
+    "interface": {
+      "source_function": "examples.snaprail",
+      "mating_datum": "Y=0 rail seam and Z=0 floor stop",
+      "nominal_parameters": {
+        "slide_length": 24,
+        "hook_anchor_z": 19
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Rail",
+        "feature": "latch shank",
+        "ray_start_mm": [
+          13.5,
+          -6,
+          14
+        ],
+        "ray_end_mm": [
+          13.5,
+          6,
+          14
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    }
+  },
+  "J08": {
+    "name": "Cantilever snap",
+    "aliases": "snap hook, snap-fit clip",
+    "use": "Join by straight insertion with local elastic engagement.",
+    "access": "Push the clip +Z. Press the nose towards −X before withdrawal. The separate flex pose illustrates travel.",
+    "retention": "The hook shoulder catches behind the ledge. The relieved beam supplies travel.",
+    "limitation": "A shielded pocket limits service access. Strain and cycle life require material-specific testing.",
+    "print_note": "Print the beam with continuous paths through its root and test at intended span and orientation.",
+    "family": "Snaps and motion",
+    "collection": "J08_CANTILEVER_SNAP",
+    "master_collection": "J08 MASTER",
+    "objects": [
+      "J08 MASTER Clip",
+      "J08 MASTER Keeper"
+    ],
+    "variants": [
+      "Release travel illustration",
+      "Shielded catch"
+    ],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": "J08-matched-pilot.3mf",
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Clip",
+        "start": [
+          0,
+          0,
+          -18
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [
+          "Keeper"
+        ],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Clip": [
+        -8.0,
+        -5.0,
+        -3.0,
+        3.5,
+        5.0,
+        13.0
+      ],
+      "Keeper": [
+        1.5,
+        -5.0,
+        0.0,
+        6.0,
+        5.0,
+        14.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.latch",
+      "mating_datum": "Z=0 carrier face; hook shoulder at Z=9",
+      "nominal_parameters": {
+        "beam_width": 6,
+        "nose_top_z": 13
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Clip",
+        "feature": "beam shank",
+        "ray_start_mm": [
+          -6,
+          0,
+          5
+        ],
+        "ray_end_mm": [
+          6,
+          0,
+          5
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    }
+  },
+  "J09": {
+    "name": "Integral detent",
+    "aliases": "bump and pocket, tactile seat",
+    "use": "Index a slider to a repeatable resting position.",
+    "access": "Slide +X into the recess and reverse to cam out. The beam can deflect into the open slot behind it.",
+    "retention": "The bump resists initial movement. It permits intentional cam-out in either direction.",
+    "limitation": "For a structural reverse-slide lock use J07 or a separate positive stop.",
+    "print_note": "Inspect flexure clearance and test force, wear, and permanent set.",
+    "family": "Snaps and motion",
+    "collection": "J09_INTEGRAL_DETENT",
+    "master_collection": "J09 MASTER",
+    "objects": [
+      "J09 MASTER Spring slider",
+      "J09 MASTER Track"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Spring slider",
+        "start": [
+          -30,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [
+          "Track"
+        ],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Spring slider": [
+        -14.0,
+        -9.0,
+        -0.20000000298023224,
+        11.0,
+        1.2000000476837158,
+        4.199999809265137
+      ],
+      "Track": [
+        -14.0,
+        0.0,
+        -1.0,
+        14.0,
+        5.0,
+        6.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.detent",
+      "mating_datum": "Y=0 sliding faces",
+      "nominal_parameters": {
+        "bump_radius": 2.2,
+        "beam_height": 4
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Spring slider",
+        "feature": "compliant strip",
+        "ray_start_mm": [
+          3,
+          -5,
+          2
+        ],
+        "ray_end_mm": [
+          3,
+          3,
+          2
+        ],
+        "material_intervals_mm": [
+          3.0
+        ]
+      }
+    }
+  },
+  "J10": {
+    "name": "Bayonet lock",
+    "aliases": "short-turn lock, quarter-turn family",
+    "use": "Attach a round component with limited rotational travel.",
+    "access": "Align the two tabs with the axial slots, descend −Z, then turn +60° about Z. Reverse the turn before lifting.",
+    "retention": "The track roof retains the lugs and the closed track end stops further rotation.",
+    "limitation": "Reverse rotation unlocks this version. Specify an independent rotational catch where needed.",
+    "print_note": "Inspect lug roots and the underside of each circumferential track.",
+    "family": "Snaps and motion",
+    "collection": "J10_BAYONET_LOCK",
+    "master_collection": "J10 MASTER",
+    "objects": [
+      "J10 MASTER Plug",
+      "J10 MASTER Socket"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Plug",
+        "start": [
+          0,
+          0,
+          16
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          -60,
+          -60
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Insert lugs"
+      },
+      {
+        "part": "Plug",
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          -60,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Turn 60 degrees to stop"
+      }
+    ],
+    "bounds_mm": {
+      "Plug": [
+        -11.0,
+        -10.399999618530273,
+        -4.0,
+        11.0,
+        10.399999618530273,
+        16.0
+      ],
+      "Socket": [
+        -13.0,
+        -13.0,
+        0.0,
+        13.0,
+        13.0,
+        13.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.bayonet",
+      "mating_datum": "Z axis; lug between Z=3 and 5",
+      "nominal_parameters": {
+        "lug_sector_deg": 12,
+        "locking_turn_deg": 60
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Plug",
+        "feature": "lug height",
+        "ray_start_mm": [
+          9.4,
+          0.9,
+          1
+        ],
+        "ray_end_mm": [
+          9.4,
+          0.9,
+          7
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    }
+  },
+  "J11": {
+    "name": "Annular snap",
+    "aliases": "bead and groove, ring snap",
+    "use": "Seat a round press-on cap.",
+    "access": "Press −Z as the skirt expands over the bead. Pull +Z to cam the bead back out.",
+    "retention": "A circumferential ridge seats in the internal groove. The cap remains free to rotate.",
+    "limitation": "Opening force depends on skirt stiffness. A relieved-skirt variant divides the compliant length.",
+    "print_note": "Inspect bead and groove in section and test ring expansion without cracking.",
+    "family": "Snaps and motion",
+    "collection": "J11_ANNULAR_SNAP",
+    "master_collection": "J11 MASTER",
+    "objects": [
+      "J11 MASTER Cap",
+      "J11 MASTER Body"
+    ],
+    "variants": [
+      "Relieved skirt"
+    ],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Cap",
+        "start": [
+          0,
+          0,
+          15
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [
+          "Body"
+        ],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Cap": [
+        -11.199999809265137,
+        -11.199999809265137,
+        3.0,
+        11.199999809265137,
+        11.199999809265137,
+        14.0
+      ],
+      "Body": [
+        -9.800000190734863,
+        -9.800000190734863,
+        0.0,
+        9.800000190734863,
+        9.800000190734863,
+        12.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.annular",
+      "mating_datum": "Z axis; bead between Z=6 and 8.7",
+      "nominal_parameters": {
+        "body_radius": 9,
+        "skirt_outer_radius": 11.2
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Cap",
+        "feature": "skirt at bead",
+        "ray_start_mm": [
+          0,
+          -12,
+          7
+        ],
+        "ray_end_mm": [
+          0,
+          -8,
+          7
+        ],
+        "material_intervals_mm": [
+          1.4
+        ]
+      }
+    }
+  },
+  "J12": {
+    "name": "Rectangular perimeter snaps",
+    "aliases": "segmented lid snaps, four-hook rim",
+    "use": "Retain a rectangular lid at several edges.",
+    "access": "Lower −Z over the four independent hooks. Release each required shoulder before lifting the rim.",
+    "retention": "Separate hook roots carry each engagement. A rigid rim connects the keepers.",
+    "limitation": "Catch spacing and rim bending affect release. A single hook cannot establish full-rim retention.",
+    "print_note": "Test both complete bands at actual hook spacing and inspect each shank and ledge.",
+    "family": "Snaps and motion",
+    "collection": "J12_RECTANGULAR_PERIMETER_SNAPS",
+    "master_collection": "J12 MASTER",
+    "objects": [
+      "J12 MASTER Wall rim",
+      "J12 MASTER Lid rim"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": "J12-matched-pilot.3mf",
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Lid rim",
+        "start": [
+          0,
+          0,
+          18
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [
+          "Wall rim"
+        ],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Wall rim": [
+        -16.5,
+        -13.5,
+        -3.0,
+        16.5,
+        13.5,
+        13.0
+      ],
+      "Lid rim": [
+        -19.0,
+        -16.0,
+        6.800000190734863,
+        19.0,
+        16.0,
+        10.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.perimeter",
+      "mating_datum": "Z=0 wall top; XY rim",
+      "nominal_parameters": {
+        "wall_outer_size": [
+          30,
+          24
+        ],
+        "beam_width": 6
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Wall rim",
+        "feature": "right hook shank",
+        "ray_start_mm": [
+          9,
+          0,
+          5
+        ],
+        "ray_end_mm": [
+          18,
+          0,
+          5
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    }
+  },
+  "J13": {
+    "name": "Pinless snap hinge",
+    "aliases": "C-socket hinge, snap pivot",
+    "use": "Give a removable lid one rotational degree of freedom.",
+    "access": "Press the pivot down through the open throat. Swing about Y. Open the throat to separate.",
+    "retention": "End cheeks limit axial walkout and the narrower throat retains the pin radially.",
+    "limitation": "Throat expansion at insertion and fatigue during removal require a bench test.",
+    "print_note": "Inspect the socket arms, pivot shoulders and the full opening envelope.",
+    "family": "Snaps and motion",
+    "collection": "J13_PINLESS_SNAP_HINGE",
+    "master_collection": "J13 MASTER",
+    "objects": [
+      "J13 MASTER Pivot leaf",
+      "J13 MASTER Socket leaf"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Pivot leaf",
+        "start": [
+          0,
+          0,
+          14
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [
+          "Socket leaf"
+        ],
+        "label": "Press into throat"
+      },
+      {
+        "part": "Pivot leaf",
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          -90
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Open"
+      }
+    ],
+    "bounds_mm": {
+      "Pivot leaf": [
+        -3.0,
+        -8.0,
+        -3.0,
+        14.0,
+        8.0,
+        3.0
+      ],
+      "Socket leaf": [
+        -12.0,
+        -5.0,
+        -4.5,
+        4.5,
+        5.0,
+        3.8015904426574707
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.hinge_parts",
+      "mating_datum": "Y pivot axis through (0,0,0)",
+      "nominal_parameters": {
+        "pivot_diameter": 6,
+        "throat_width": 4.8
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Socket leaf",
+        "feature": "barrel backing",
+        "ray_start_mm": [
+          0,
+          0,
+          -6
+        ],
+        "ray_end_mm": [
+          0,
+          0,
+          -1
+        ],
+        "material_intervals_mm": [
+          1.49638
+        ]
+      }
+    }
+  },
+  "J14": {
+    "name": "Releasable hook latch",
+    "aliases": "front latch, release tab",
+    "use": "Keep a hinged or removable lid intentionally closed.",
+    "access": "Lower keeper −Z onto the clip, press the exposed control behind the hook, then lift.",
+    "retention": "The keeper bears on the hook shoulder. The broad base establishes a separate closed stop.",
+    "limitation": "Use a hinge or guides to carry lateral load on a lid.",
+    "print_note": "Inspect the nose, finger access, root and actual release effort over repeated cycles.",
+    "family": "Snaps and motion",
+    "collection": "J14_RELEASABLE_HOOK_LATCH",
+    "master_collection": "J14 MASTER",
+    "objects": [
+      "J14 MASTER Clip",
+      "J14 MASTER Keeper"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Keeper",
+        "start": [
+          0,
+          0,
+          17
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [
+          "Clip"
+        ],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Clip": [
+        -8.0,
+        -5.0,
+        -3.0,
+        6.0,
+        5.0,
+        13.0
+      ],
+      "Keeper": [
+        1.5,
+        -5.0,
+        0.0,
+        7.0,
+        5.0,
+        14.0
+      ]
+    },
+    "interface": {
+      "source_function": "examples.build / geometry.latch",
+      "mating_datum": "Z=0 closed stop; shoulder at Z=9",
+      "nominal_parameters": {
+        "beam_width": 6,
+        "nose_top_z": 13
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Clip",
+        "feature": "release beam",
+        "ray_start_mm": [
+          -5,
+          0,
+          5
+        ],
+        "ray_end_mm": [
+          5,
+          0,
+          5
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    }
+  },
+  "J15": {
+    "name": "Mortise and tenon",
+    "aliases": "tab and pocket, blind mortise",
+    "use": "Locate a right-angle partition.",
+    "access": "Insert +X through the open pocket mouth. Reverse −X for removal.",
+    "retention": "Pocket faces locate the tab and constrain rotation. Straight withdrawal remains free.",
+    "limitation": "Add deliberate retention if it must survive separation loads.",
+    "print_note": "Inspect wall stock behind the blind pocket and the tab root.",
+    "family": "Panel assemblies",
+    "collection": "J15_MORTISE_AND_TENON",
+    "master_collection": "J15 MASTER",
+    "objects": [
+      "J15 MASTER Tenon",
+      "J15 MASTER Mortise"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Tenon",
+        "start": [
+          -14,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Tenon": [
+        -12.0,
+        -4.0,
+        0.0,
+        5.0,
+        4.0,
+        14.0
+      ],
+      "Mortise": [
+        0.0,
+        -10.0,
+        0.0,
+        8.0,
+        10.0,
+        14.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.conventional",
+      "mating_datum": "X=0 tenon shoulder; blind end at X=5",
+      "nominal_parameters": {
+        "tenon_reach": 5,
+        "pocket_wall_depth": 8
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Tenon",
+        "feature": "tab width",
+        "ray_start_mm": [
+          3,
+          -6,
+          7
+        ],
+        "ray_end_mm": [
+          3,
+          6,
+          7
+        ],
+        "material_intervals_mm": [
+          5.6
+        ]
+      }
+    }
+  },
+  "J16": {
+    "name": "Finger joint",
+    "aliases": "box joint, comb joint",
+    "use": "Register a square box corner with alternating contact faces.",
+    "access": "Bring the end panel +X into the complementary fingers. Reverse to separate.",
+    "retention": "Finger faces register the corner and transfer shear across alternating levels.",
+    "limitation": "A plain comb needs an independent retainer for a removable glueless box.",
+    "print_note": "Check the first and last fingers and avoid forcing layer-sensitive teeth.",
+    "family": "Panel assemblies",
+    "collection": "J16_FINGER_JOINT",
+    "master_collection": "J16 MASTER",
+    "objects": [
+      "J16 MASTER End",
+      "J16 MASTER Side"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "End",
+        "start": [
+          -14,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "End": [
+        -12.0,
+        -4.0,
+        0.0,
+        0.0,
+        0.0,
+        20.0
+      ],
+      "Side": [
+        -4.0,
+        -4.0,
+        0.0,
+        0.0,
+        12.0,
+        20.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.conventional",
+      "mating_datum": "X=-4..0 corner overlap, fingers repeat along Z",
+      "nominal_parameters": {
+        "finger_pitch": 4,
+        "finger_count": 5
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "End",
+        "feature": "finger thickness along Y",
+        "ray_start_mm": [
+          -2,
+          -5,
+          2
+        ],
+        "ray_end_mm": [
+          -2,
+          1,
+          2
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    }
+  },
+  "J17": {
+    "name": "Puzzle interlock",
+    "aliases": "jigsaw, planar interlock",
+    "use": "Split a broad flat panel with access to its face.",
+    "access": "Lower the lobed panel along −Z through the thickness. Lift to separate.",
+    "retention": "The lobe inhibits in-plane separation. Out-of-plane travel remains free.",
+    "limitation": "Use backing or surrounding capture if the panel must resist peeling.",
+    "print_note": "Review the neck in plane and check first-layer expansion at the cut edge.",
+    "family": "Panel assemblies",
+    "collection": "J17_PUZZLE_INTERLOCK",
+    "master_collection": "J17 MASTER",
+    "objects": [
+      "J17 MASTER Lobed panel",
+      "J17 MASTER Pocket panel"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Lobed panel",
+        "start": [
+          0,
+          0,
+          9
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Lobed panel": [
+        -13.0,
+        -8.0,
+        0.0,
+        7.800000190734863,
+        8.0,
+        5.0
+      ],
+      "Pocket panel": [
+        0.0,
+        -8.0,
+        0.0,
+        14.0,
+        8.0,
+        5.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.conventional",
+      "mating_datum": "XY panel plane; seam centred at X=0",
+      "nominal_parameters": {
+        "thickness": 5,
+        "lobe_radius": 3.8
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Lobed panel",
+        "feature": "puzzle neck",
+        "ray_start_mm": [
+          0.1,
+          -7,
+          2
+        ],
+        "ray_end_mm": [
+          0.1,
+          7,
+          2
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    }
+  },
+  "J18": {
+    "name": "Half-lap joint",
+    "aliases": "flush overlap, rebate joint",
+    "use": "Align overlapping blocks with flush outer surfaces.",
+    "access": "Lower upper lap −Z onto the shoulder. Lift to separate.",
+    "retention": "The overlap supplies contact area and a locating shoulder. It has no positive lift restraint.",
+    "limitation": "Choose additional retention for lifting or peel loads.",
+    "print_note": "Inspect the reduced section at the step and support the broad contact face.",
+    "family": "Panel assemblies",
+    "collection": "J18_HALF_LAP_JOINT",
+    "master_collection": "J18 MASTER",
+    "objects": [
+      "J18 MASTER Upper lap",
+      "J18 MASTER Lower lap"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Upper lap",
+        "start": [
+          0,
+          0,
+          10
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Upper lap": [
+        0.0,
+        -5.0,
+        0.0,
+        15.0,
+        5.0,
+        8.0
+      ],
+      "Lower lap": [
+        -14.0,
+        -5.0,
+        0.0,
+        7.0,
+        5.0,
+        8.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.conventional",
+      "mating_datum": "Z=4 lap bearing plane",
+      "nominal_parameters": {
+        "total_thickness": 8,
+        "overlap_length": 7
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Lower lap",
+        "feature": "lower lap stock",
+        "ray_start_mm": [
+          3,
+          0,
+          -1
+        ],
+        "ray_end_mm": [
+          3,
+          0,
+          10
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    }
+  },
+  "J19": {
+    "name": "Butterfly key",
+    "aliases": "bowtie, double-dovetail key",
+    "use": "Bridge a seam that permits access from the exposed face.",
+    "access": "Bring blocks together first. Lower the separate key −Z into both pockets. Lift it before separating blocks.",
+    "retention": "Flared lobes resist opening the seam. The key can leave along +Z.",
+    "limitation": "Uses a third piece. Avoid it where every connector must be integral.",
+    "print_note": "Test both recesses together and check key-neck strength.",
+    "family": "Panel assemblies",
+    "collection": "J19_BUTTERFLY_KEY",
+    "master_collection": "J19 MASTER",
+    "objects": [
+      "J19 MASTER Key",
+      "J19 MASTER Left",
+      "J19 MASTER Right"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Key",
+        "start": [
+          0,
+          0,
+          9
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [],
+        "flex": [],
+        "label": "Seat"
+      }
+    ],
+    "bounds_mm": {
+      "Key": [
+        -7.0,
+        -4.0,
+        2.0,
+        7.0,
+        4.0,
+        6.0
+      ],
+      "Left": [
+        -14.0,
+        -7.0,
+        0.0,
+        0.0,
+        7.0,
+        6.0
+      ],
+      "Right": [
+        0.0,
+        -7.0,
+        0.0,
+        14.0,
+        7.0,
+        6.0
+      ]
+    },
+    "interface": {
+      "source_function": "geometry.conventional",
+      "mating_datum": "X=0 block seam; key pocket floor Z=2",
+      "nominal_parameters": {
+        "key_half_length": 7,
+        "key_thickness": 4
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Key",
+        "feature": "bowtie waist",
+        "ray_start_mm": [
+          0,
+          -6,
+          4
+        ],
+        "ray_end_mm": [
+          0,
+          6,
+          4
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    }
+  },
+  "J20": {
+    "name": "Captive bottom",
+    "aliases": "captive panel, trapped floor",
+    "use": "Capture a floor without glue or fasteners.",
+    "access": "Seat the first side, feed the floor from +X, then lower the last side over its edge.",
+    "retention": "End-wall grooves carry vertical load. The two side walls close the horizontal escape paths.",
+    "limitation": "Before installing J21 the last wall can still rise. A closed last-wall groove would obstruct assembly.",
+    "print_note": "Test the final wall at full travel and check groove lips and panel warp.",
+    "family": "Panel assemblies",
+    "collection": "J20_CAPTIVE_BOTTOM",
+    "master_collection": "J20 MASTER",
+    "objects": [
+      "J20 MASTER Front",
+      "J20 MASTER Back",
+      "J20 MASTER Left",
+      "J20 MASTER Floor",
+      "J20 MASTER Right"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Left",
+        "start": [
+          0,
+          0,
+          35
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back"
+        ],
+        "flex": [],
+        "label": "Lower first side"
+      },
+      {
+        "part": "Floor",
+        "start": [
+          95,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back",
+          "Left"
+        ],
+        "flex": [],
+        "label": "Feed bottom from right"
+      },
+      {
+        "part": "Right",
+        "start": [
+          0,
+          0,
+          35
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back",
+          "Left",
+          "Floor"
+        ],
+        "flex": [],
+        "label": "Lower final side over base"
+      }
+    ],
+    "bounds_mm": {
+      "Front": [
+        -48.0,
+        -34.0,
+        0.0,
+        48.0,
+        -27.0,
+        32.0
+      ],
+      "Back": [
+        -48.0,
+        27.0,
+        0.0,
+        48.0,
+        34.0,
+        32.0
+      ],
+      "Left": [
+        -47.400001525878906,
+        -31.399999618530273,
+        0.0,
+        -38.599998474121094,
+        31.399999618530273,
+        32.0
+      ],
+      "Floor": [
+        -42.0,
+        -29.0,
+        5.0,
+        42.0,
+        29.0,
+        7.0
+      ],
+      "Right": [
+        38.599998474121094,
+        -31.399999618530273,
+        0.0,
+        47.400001525878906,
+        31.399999618530273,
+        32.0
+      ]
+    },
+    "interface": {
+      "source_function": "examples.chest",
+      "mating_datum": "Floor from Z=5 to 7; feed from +X",
+      "nominal_parameters": {
+        "floor_size": [
+          84,
+          58,
+          2
+        ],
+        "wall_height": 32
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Floor",
+        "feature": "floor stock",
+        "ray_start_mm": [
+          0,
+          0,
+          0
+        ],
+        "ray_end_mm": [
+          0,
+          0,
+          12
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    }
+  },
+  "J21": {
+    "name": "Snap-on retaining collar",
+    "aliases": "locking frame, retaining rim",
+    "use": "Keep a wall assembly together while its lid is open.",
+    "access": "Lower the collar −Z. Pull the two exposed external clips outwards to release, then lift.",
+    "retention": "The rim caps both side rails. Snap shoulders retain it on the two end walls.",
+    "limitation": "Requires access to both releases. Collar retention must be checked independently of the lid.",
+    "print_note": "Test the paired clips and the frame stiffness with all four wall tops present.",
+    "family": "Panel assemblies",
+    "collection": "J21_SNAP_ON_RETAINING_COLLAR",
+    "master_collection": "J21 MASTER",
+    "objects": [
+      "J21 MASTER Front",
+      "J21 MASTER Back",
+      "J21 MASTER Left",
+      "J21 MASTER Floor",
+      "J21 MASTER Right",
+      "J21 MASTER Collar"
+    ],
+    "variants": [],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Collar",
+        "start": [
+          0,
+          0,
+          40
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back",
+          "Left",
+          "Floor",
+          "Right"
+        ],
+        "flex": [
+          "Front",
+          "Back"
+        ],
+        "label": "Seat collar and clips"
+      }
+    ],
+    "bounds_mm": {
+      "Front": [
+        -48.0,
+        -34.0,
+        0.0,
+        48.0,
+        -27.0,
+        32.0
+      ],
+      "Back": [
+        -48.0,
+        27.0,
+        0.0,
+        48.0,
+        34.0,
+        32.0
+      ],
+      "Left": [
+        -47.400001525878906,
+        -31.399999618530273,
+        0.0,
+        -38.599998474121094,
+        31.399999618530273,
+        32.0
+      ],
+      "Floor": [
+        -42.0,
+        -29.0,
+        5.0,
+        42.0,
+        29.0,
+        7.0
+      ],
+      "Right": [
+        38.599998474121094,
+        -31.399999618530273,
+        0.0,
+        47.400001525878906,
+        31.399999618530273,
+        32.0
+      ],
+      "Collar": [
+        -48.0,
+        -38.29999923706055,
+        19.0,
+        48.0,
+        42.5,
+        48.0
+      ]
+    },
+    "interface": {
+      "source_function": "examples.chest_hardware",
+      "mating_datum": "Z=32 top seat; end-wall clips at X=0",
+      "nominal_parameters": {
+        "rim_outer_size": [
+          96,
+          68
+        ],
+        "rim_height": 3
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Collar",
+        "feature": "back rim with clip bridge",
+        "ray_start_mm": [
+          0,
+          24,
+          34
+        ],
+        "ray_end_mm": [
+          0,
+          43,
+          34
+        ],
+        "material_intervals_mm": [
+          12.0
+        ]
+      }
+    }
+  },
+  "A01": {
+    "name": "Interlocking panel enclosure",
+    "aliases": "four-wall enclosure, swappable panels",
+    "use": "Combine independently printed walls, floor and curved lid with integral retention.",
+    "access": "Follow the six marked assembly stages. Release the front latch to open. For panel changes remove the lid, release both collar clips and reverse the wall sequence.",
+    "retention": "Four corner dovetails, captured base and latched collar retain the walls. A separate pinless hinge and front latch operate the lid.",
+    "limitation": "Demonstration envelope only. The interchangeable relief set reuses the same mechanical faces. Size the internal clearance for the components the enclosure will house.",
+    "print_note": "Check full-length wall travel, simultaneous engagement, corner backing, clip flex, and lid sweep with the real decoration.",
+    "family": "Integrated assembly",
+    "collection": "A01_INTERLOCKING_PANEL_ENCLOSURE",
+    "master_collection": "A01 MASTER",
+    "objects": [
+      "A01 MASTER Front",
+      "A01 MASTER Back",
+      "A01 MASTER Left",
+      "A01 MASTER Floor",
+      "A01 MASTER Right",
+      "A01 MASTER Collar",
+      "A01 MASTER Lid"
+    ],
+    "variants": [
+      "Interchangeable relief",
+      "Collar clips held open",
+      "Lid latch held open"
+    ],
+    "construction": "scripts/examples.py and scripts/geometry.py",
+    "fit_source": [
+      "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+      "Etsy Modeling/guides/ai_blender_printing.md#add-pegs-holes-and-dovetail-connectors"
+    ],
+    "fit_status": "nominal_geometry_only",
+    "physical_status": "physical_test_pending",
+    "digital_status": "digital_geometry_checked",
+    "slice_evidence": null,
+    "digital_evidence": "tests/digital-results.json",
+    "assembly_steps": [
+      {
+        "part": "Left",
+        "start": [
+          0,
+          0,
+          35
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back"
+        ],
+        "flex": [],
+        "label": "Lower first side"
+      },
+      {
+        "part": "Floor",
+        "start": [
+          95,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back",
+          "Left"
+        ],
+        "flex": [],
+        "label": "Feed bottom from right"
+      },
+      {
+        "part": "Right",
+        "start": [
+          0,
+          0,
+          35
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back",
+          "Left",
+          "Floor"
+        ],
+        "flex": [],
+        "label": "Lower final side over base"
+      },
+      {
+        "part": "Collar",
+        "start": [
+          0,
+          0,
+          40
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back",
+          "Left",
+          "Floor",
+          "Right"
+        ],
+        "flex": [
+          "Front",
+          "Back"
+        ],
+        "label": "Seat collar and clips"
+      },
+      {
+        "part": "Lid",
+        "start": [
+          0,
+          0,
+          20
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "against": [
+          "Front",
+          "Back",
+          "Left",
+          "Floor",
+          "Right",
+          "Collar"
+        ],
+        "flex": [
+          "Collar"
+        ],
+        "label": "Seat hinge and front catch"
+      },
+      {
+        "part": "Lid",
+        "start": [
+          0,
+          0,
+          0
+        ],
+        "end": [
+          0,
+          0,
+          0
+        ],
+        "angles": [
+          0,
+          -100
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "pivot": [
+          0,
+          38,
+          39
+        ],
+        "against": [
+          "Front",
+          "Back",
+          "Left",
+          "Floor",
+          "Right",
+          "Collar"
+        ],
+        "flex": [
+          "Collar"
+        ],
+        "label": "Release front catch and open"
+      }
+    ],
+    "bounds_mm": {
+      "Front": [
+        -48.0,
+        -34.0,
+        0.0,
+        48.0,
+        -27.0,
+        32.0
+      ],
+      "Back": [
+        -48.0,
+        27.0,
+        0.0,
+        48.0,
+        34.0,
+        32.0
+      ],
+      "Left": [
+        -47.400001525878906,
+        -31.399999618530273,
+        0.0,
+        -38.599998474121094,
+        31.399999618530273,
+        32.0
+      ],
+      "Floor": [
+        -42.0,
+        -29.0,
+        5.0,
+        42.0,
+        29.0,
+        7.0
+      ],
+      "Right": [
+        38.599998474121094,
+        -31.399999618530273,
+        0.0,
+        47.400001525878906,
+        31.399999618530273,
+        32.0
+      ],
+      "Collar": [
+        -48.0,
+        -38.29999923706055,
+        19.0,
+        48.0,
+        42.5,
+        48.0
+      ],
+      "Lid": [
+        -46.0,
+        -40.0,
+        35.0,
+        46.0,
+        41.0,
+        52.0
+      ]
+    },
+    "interface": {
+      "source_function": "examples.chest",
+      "mating_datum": "Base centre at Z=0; lid axis X through (0,38,39)",
+      "nominal_parameters": {
+        "wall_height": 32,
+        "rail_center_x": 43,
+        "seam_y": 27,
+        "keepout": [
+          72,
+          48,
+          23
+        ]
+      },
+      "parameter_units": "mm except named degrees, count and ratio",
+      "section_sample": {
+        "component": "Lid",
+        "feature": "arched roof crown",
+        "ray_start_mm": [
+          0,
+          0,
+          45
+        ],
+        "ray_end_mm": [
+          0,
+          0,
+          55
+        ],
+        "material_intervals_mm": [
+          3.0
+        ]
+      }
+    }
+  }
+}

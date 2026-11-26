@@ -1,0 +1,58 @@
+{
+  "A02": {
+    "Button release": {
+      "samples": 51,
+      "storage_intrusion_mm3": 0,
+      "structural_zone_difference_mm3": 0,
+      "lid_wall_overlap_mm3": 0
+    },
+    "Button open and close": {
+      "samples": 51,
+      "storage_intrusion_mm3": 0,
+      "structural_zone_difference_mm3": 0,
+      "lid_wall_overlap_mm3": 0
+    },
+    "Manual hook release": {
+      "samples": 51,
+      "storage_intrusion_mm3": 0,
+      "structural_zone_difference_mm3": 0,
+      "lid_wall_overlap_mm3": 0
+    },
+    "Manual hook open and close": {
+      "samples": 51,
+      "storage_intrusion_mm3": 0,
+      "structural_zone_difference_mm3": 0,
+      "lid_wall_overlap_mm3": 0
+    }
+  },
+  "A03": {
+    "Plain plunger drives flag": {
+      "samples": 25,
+      "driver": "Plunger",
+      "witness_stroke_mm": 4.0,
+      "minimum_engagement_in_0_1mm_test_displacement_mm3": 2.822894,
+      "returns_to_start": true
+    },
+    "Coil-return plunger drives flag": {
+      "samples": 25,
+      "driver": "Plunger",
+      "witness_stroke_mm": 4.0,
+      "minimum_engagement_in_0_1mm_test_displacement_mm3": 2.822894,
+      "returns_to_start": true
+    },
+    "Pivot lever drives flag": {
+      "samples": 25,
+      "driver": "Moving leaf",
+      "witness_stroke_mm": 4.0533,
+      "minimum_engagement_in_0_1mm_test_displacement_mm3": 0.213005,
+      "returns_to_start": true
+    },
+    "Right-angle input drives flag": {
+      "samples": 25,
+      "driver": "Output follower",
+      "witness_stroke_mm": 4.0,
+      "minimum_engagement_in_0_1mm_test_displacement_mm3": 0.530077,
+      "returns_to_start": true
+    }
+  }
+}

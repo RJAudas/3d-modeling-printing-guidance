@@ -1,0 +1,113 @@
+{
+  "file": "G05-slides-and-linear-guides.blend",
+  "sha256": "2b8c4e33f5c68cb7834810cd73a0e86051a846da4ddb5bda198ee6c2bda0a099",
+  "opening_scene": "00 \u00b7 Slides and linear guides",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G05-001": {
+      "Channel": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1584.0
+      },
+      "Slider": {
+        "faces": 12,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 480.0
+      }
+    },
+    "G05-002": {
+      "Track": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3506.40001
+      },
+      "Carriage plate": {
+        "faces": 34,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 706.0
+      }
+    },
+    "G05-003": {
+      "Track": {
+        "faces": 44,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3438.0
+      },
+      "Carriage plate": {
+        "faces": 54,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 725.0
+      }
+    },
+    "G05-004": {
+      "Rod": {
+        "faces": 252,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1016.24171
+      },
+      "Sleeve": {
+        "faces": 512,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 501.16646
+      }
+    },
+    "G05-005": {
+      "Outer sleeve": {
+        "faces": 32,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2400.0
+      },
+      "Inner sleeve": {
+        "faces": 32,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1053.0
+      }
+    },
+    "G05-006": {
+      "Channel": {
+        "faces": 56,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1704.0
+      },
+      "Slider": {
+        "faces": 12,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 480.0
+      }
+    }
+  },
+  "clean_append": {
+    "G05-001 MASTER": 2,
+    "G05-002 MASTER": 2,
+    "G05-003 MASTER": 2,
+    "G05-004 MASTER": 2,
+    "G05-005 MASTER": 2,
+    "G05-006 MASTER": 2
+  }
+}

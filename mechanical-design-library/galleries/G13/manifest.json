@@ -1,0 +1,706 @@
+{
+  "G13-001": {
+    "id": "G13-001",
+    "name": "Through-hole",
+    "gallery": "G13",
+    "intent": "Pass a shaft through both faces.",
+    "installation": "Feed along Z through the open passage.",
+    "release": "Withdraw from either face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Inspect the cylindrical wall and the exit surface. Gauge the actual printed bore.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-001 MASTER",
+    "source": "scripts/pilots.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Gauge pin"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Gauge pin"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-002": {
+    "id": "G13-002",
+    "name": "Blind hole",
+    "gallery": "G13",
+    "intent": "Seat a locating pin on an intact floor.",
+    "installation": "Insert from the top onto the floor at Z=3.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Check floor thickness, trapped debris and bottoming.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-002 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Depth pin"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Depth pin"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-003": {
+    "id": "G13-003",
+    "name": "Counterbore",
+    "gallery": "G13",
+    "intent": "Seat a cylindrical screw head below a flat surface.",
+    "installation": "Insert along −Z until the flat shoulder seats.",
+    "release": "Allow axial tool and fastener withdrawal.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Check the remaining shelf and tool access. Bind the head and shank to the selected fastener.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-003 MASTER",
+    "source": "scripts/pilots.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Flat-head shoulder proxy"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Flat-head shoulder proxy"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-004": {
+    "id": "G13-004",
+    "name": "Countersink",
+    "gallery": "G13",
+    "intent": "Seat a 90-degree conical head flush.",
+    "installation": "Lower the matching taper onto the conical seat.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Inspect the seating cone and remaining edge. Match the actual hardware's included angle.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-004 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Conical head proxy"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Conical head proxy"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-005": {
+    "id": "G13-005",
+    "name": "Obround adjustment slot",
+    "gallery": "G13",
+    "intent": "Adjust the position of a located pin.",
+    "installation": "Drop the shank into the closed-ended slot.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Check end-bearing material. An independent clamp is needed to fix an intermediate position.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-005 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Shouldered pin"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Shouldered pin",
+      "Move between slot ends"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-006": {
+    "id": "G13-006",
+    "name": "Keyhole mounting slot",
+    "gallery": "G13",
+    "intent": "Mount removable badges with short lateral travel.",
+    "installation": "Pass the head through the round entry along +Z, then slide +X to the closed slot end. Reverse in order.",
+    "release": "Pass the head through the round entry along +Z, then slide +X to the closed slot end. Reverse in order.",
+    "retention": "The head blocks face-normal withdrawal in the narrow slot. The end stops forward travel.",
+    "print_considerations": "Inspect head-to-stem transition, bearing area behind the plate, and finger purchase.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-006 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [
+      "J06"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Stud",
+      "Plate"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Pass head through entry",
+      "Slide to closed slot end"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-007": {
+    "id": "G13-007",
+    "name": "Side-loading captive hex nut",
+    "gallery": "G13",
+    "intent": "Trap a nut axially and resist rotation.",
+    "installation": "Feed the nut through the side before installing the screw. The housing must cover the feed edge.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Inspect pocket roof and the flat backing each nut face.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-007 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Hex nut proxy"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Hex nut proxy"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-008": {
+    "id": "G13-008",
+    "name": "Heat-set insert seat",
+    "gallery": "G13",
+    "intent": "Seat a specified brass insert in a backed boss.",
+    "installation": "Approach axially with the pilot. The entry view shows the insert before heat displacement.",
+    "release": "Service the attached fastener from above. Removing the embedded insert can damage the boss.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Seat geometry follows CNC Kitchen TC-M3x5.7. Verify polymer displacement, pull-out and thread alignment on a boss coupon.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-008 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "TC-M3x5.7 proxy"
+    ],
+    "dimensions": {
+      "component": "TC-M3x5.7",
+      "insert_length_mm": 5.7,
+      "outer_diameter_mm": 4.6,
+      "specified_bore_mm": 4.0,
+      "source": "https://cdn.shopify.com/s/files/1/0654/4821/4767/files/Poster_Dimensions-Guidlines.pdf?v=1751444185"
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Manufacturer-specific bore defined. Polymer flow and installed retention require the actual insert and material.",
+    "variants": [
+      "Installed envelope after displacement"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "static feature",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-009": {
+    "id": "G13-009",
+    "name": "Captured magnet pocket",
+    "gallery": "G13",
+    "intent": "Retain an 8 × 3 mm disc magnet mechanically.",
+    "installation": "Slide the disc from −Y below the pocket roof. Fit the shutter from the same edge and trap its flange with the mating housing.",
+    "release": "Expose the flange, remove the shutter and slide out the disc.",
+    "retention": "The roof blocks normal withdrawal and the shutter blocks the feed channel. Capture the shutter in the final housing.",
+    "print_considerations": "Label the outward pole during assembly. Check roof bridging and the actual disc dimensions.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-009 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Carrier",
+      "Shutter"
+    ],
+    "nonprintable_proxies": [
+      "Magnet proxy"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Magnet proxy",
+      "Install Shutter"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-010": {
+    "id": "G13-010",
+    "name": "Teardrop horizontal bore",
+    "gallery": "G13",
+    "intent": "Pass a shaft through a sideways bore with a peaked roof.",
+    "installation": "Feed along Y under the peak.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Print standing on the flat foot. Inspect the top of the round control and the peaked roof.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-010 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Shaft gauge"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Round horizontal control"
+    ],
+    "stages": [
+      "Install Shaft gauge"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-011": {
+    "id": "G13-011",
+    "name": "Chamfered rectangular passage",
+    "gallery": "G13",
+    "intent": "Retain a rectangular passage with a shorter roof bridge.",
+    "installation": "Insert the gauge horizontally through the required opening.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Compare bridge starts and the central span with the flat roof.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-011 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Passage gauge"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Flat roof control"
+    ],
+    "stages": [
+      "Install Passage gauge"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-012": {
+    "id": "G13-012",
+    "name": "Thumb scoop",
+    "gallery": "G13",
+    "intent": "Reach a panel or lift edge by fingertip.",
+    "installation": "Reach through the open upper edge before lifting the panel.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Preserve the stock under the scoop and the storage keep-out.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-012 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Finger envelope"
+    ],
+    "dimensions": {},
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Finger envelope"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-013": {
+    "id": "G13-013",
+    "name": "Recessed button pocket and guide",
+    "gallery": "G13",
+    "intent": "Shield a moving button behind a raised rim.",
+    "installation": "Lower the stem through the central guide, leaving its collar accessible underneath.",
+    "release": "Recover the stem after releasing its retainer.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Measure finger access through the side notch and full cap stroke.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-013 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Stroke gauge"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Stroke gauge",
+      "Full button stroke"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-014": {
+    "id": "G13-014",
+    "name": "Stepped locating rebate",
+    "gallery": "G13",
+    "intent": "Locate a removable faceplate flush to the rim.",
+    "installation": "Seat the plate onto the planar shoulder.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Inspect the corners and remaining floor. A separate latch can retain the panel.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-014 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Faceplate"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Faceplate"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-015": {
+    "id": "G13-015",
+    "name": "Connector service pass-through",
+    "gallery": "G13",
+    "intent": "Pass an assembled plug and its trailing cable.",
+    "installation": "Feed the connector end through the full rounded-corner passage.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Check the largest plug section, cable rub and bend access.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-015 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Plug and cable envelope"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Plug and cable envelope"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  },
+  "G13-016": {
+    "id": "G13-016",
+    "name": "Component and service keep-out",
+    "gallery": "G13",
+    "intent": "Reserve space to install and remove a component.",
+    "installation": "Lower the component from above. Reach the right-hand extraction edge through the service scallop.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Inspect the wall behind the access scallop and verify the entire installation sweep.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-016 MASTER",
+    "source": "scripts/cutouts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Component envelope"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Component envelope"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G13-digital.json"
+  }
+}

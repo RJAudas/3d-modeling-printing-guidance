@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "scene": "00 · Springs and compliant mechanisms",
+    "path": "scene-previews/G06/overview.webp",
+    "sha256": "c1f47a4043ab13f346fec8977cc26dc50f6bf8c651a1022493ddf18cc3ee5a29",
+    "source_blend_sha256": "edb3d05f33958581fe17dfb99d01b288296a6ba220ab5fdd6cab8dbb3cf217ef"
+  },
+  "G06-001": {
+    "scene": "G06-001 · Cantilever leaf spring",
+    "path": "scene-previews/G06/G06-001.webp",
+    "sha256": "6ef8baf7be4bc2f1dc5d83126f21bc65eefa2fe919cad898c2415f7d72ff0e14",
+    "source_blend_sha256": "edb3d05f33958581fe17dfb99d01b288296a6ba220ab5fdd6cab8dbb3cf217ef"
+  },
+  "G06-002": {
+    "scene": "G06-002 · Supported leaf spring",
+    "path": "scene-previews/G06/G06-002.webp",
+    "sha256": "5d128ea9edb61bdd49eb96da79723bd751049cee8b4e43e399c7b5214344f25f",
+    "source_blend_sha256": "edb3d05f33958581fe17dfb99d01b288296a6ba220ab5fdd6cab8dbb3cf217ef"
+  },
+  "G06-003": {
+    "scene": "G06-003 · Serpentine flexure",
+    "path": "scene-previews/G06/G06-003.webp",
+    "sha256": "80662c89c7c1d270e012a944b834e2e69129abc464e4dd61017528fb46fd9a61",
+    "source_blend_sha256": "edb3d05f33958581fe17dfb99d01b288296a6ba220ab5fdd6cab8dbb3cf217ef"
+  },
+  "G06-004": {
+    "scene": "G06-004 · U-shaped spring clip",
+    "path": "scene-previews/G06/G06-004.webp",
+    "sha256": "5c9dba50b88355463583b93d26a0a3461d923d5f772f11487912888f47b4e683",
+    "source_blend_sha256": "edb3d05f33958581fe17dfb99d01b288296a6ba220ab5fdd6cab8dbb3cf217ef"
+  },
+  "G06-005": {
+    "scene": "G06-005 · Spiral planar spring",
+    "path": "scene-previews/G06/G06-005.webp",
+    "sha256": "3f5ac4e88375a842800ee370a06d3a9150d662dcafb7f85c4804fd2e1376d156",
+    "source_blend_sha256": "edb3d05f33958581fe17dfb99d01b288296a6ba220ab5fdd6cab8dbb3cf217ef"
+  },
+  "G06-006": {
+    "scene": "G06-006 · Living hinge / thin-web flexure",
+    "path": "scene-previews/G06/G06-006.webp",
+    "sha256": "84235eef3a11b3234c89d6bb2be88d31b6b872404a53712747904157df0af88e",
+    "source_blend_sha256": "edb3d05f33958581fe17dfb99d01b288296a6ba220ab5fdd6cab8dbb3cf217ef"
+  }
+}

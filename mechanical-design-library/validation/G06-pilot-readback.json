@@ -1,0 +1,21 @@
+{
+  "file": "G06-springs-and-compliant-mechanisms.blend",
+  "sha256": "5f4d5ba18a7736579965a30ebfae6213c5a417ee0821ae2be9ac441ade7e7361",
+  "opening_scene": "00 \u00b7 Springs and compliant mechanisms",
+  "phase": "pilot",
+  "self_contained": true,
+  "patterns": {
+    "G06-001": {
+      "Clamped leaf": {
+        "faces": 80,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 496.46596
+      }
+    }
+  },
+  "clean_append": {
+    "G06-001 MASTER": 1
+  }
+}

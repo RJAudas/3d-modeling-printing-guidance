@@ -1,0 +1,30 @@
+[
+  {
+    "path": "${CODEX_SKILLS_DIR}/design-durable-fdm-parts/SKILL.md",
+    "before_sha256": "f5a605c721149481c91671d505e6a3500efa272c27212f1dc57eb3afd8148a68",
+    "after_sha256": "0612d2b4dcb15f7aedb2686d3724cf8564bdaf08da37b7818ca2c4569db41276",
+    "original_bytes_recovered": true,
+    "insertion_diff": "--- \n+++ \n@@ -8,0 +9,4 @@\n+\r\n+## Choose a joint for the required motion\r\n+\r\n+For a joint recommendation or a functional split, use the [joint selection catalog](${REPO_ROOT}/joint-reference/joint-catalog.md). Identify the load to resist, available insertion space and required release access. For advice, give the stable joint ID and explain the deciding tradeoff. For an edit, inspect the target and append the ID's master collection or rebuild its shared profile at the target dimensions. Use the applicable project fit guidance, check the complete assembly path, and report geometry, slice and physical evidence separately.\r\n"
+  },
+  {
+    "path": "${GUIDE_PROJECT_ROOT}/skill_packages/design-durable-fdm-parts/SKILL.md",
+    "before_sha256": "f5a605c721149481c91671d505e6a3500efa272c27212f1dc57eb3afd8148a68",
+    "after_sha256": "0612d2b4dcb15f7aedb2686d3724cf8564bdaf08da37b7818ca2c4569db41276",
+    "original_bytes_recovered": true,
+    "insertion_diff": "--- \n+++ \n@@ -8,0 +9,4 @@\n+\r\n+## Choose a joint for the required motion\r\n+\r\n+For a joint recommendation or a functional split, use the [joint selection catalog](${REPO_ROOT}/joint-reference/joint-catalog.md). Identify the load to resist, available insertion space and required release access. For advice, give the stable joint ID and explain the deciding tradeoff. For an edit, inspect the target and append the ID's master collection or rebuild its shared profile at the target dimensions. Use the applicable project fit guidance, check the complete assembly path, and report geometry, slice and physical evidence separately.\r\n"
+  },
+  {
+    "path": "${GUIDE_PROJECT_ROOT}/.agents/skills/prepare-ai-deck-boxes/SKILL.md",
+    "before_sha256": "3787da04c8e4fc4e08a6e2312e169e5ac342e571ff0a8f42ebde9a5f03f50a64",
+    "after_sha256": "c5e358220853c4d518e5c4d8954041de84f53fc90962db034b13b93b4b452c06",
+    "original_bytes_recovered": true,
+    "insertion_diff": "--- \n+++ \n@@ -17,0 +18 @@\n+| Choose an interface for separate walls, a captive base, removable decoration, or a locking collar | [Joint selection catalog](${REPO_ROOT}/joint-reference/joint-catalog.md). Recommend the joint ID for advice. For a model edit, use its master and verify the target assembly path. |\r\n"
+  },
+  {
+    "path": "${GUIDE_PROJECT_ROOT}/guides/README.md",
+    "before_sha256": "fb1168e1e7dab1ac295fc289b06c9e3855292b5b80c8ae4367d31297fb762367",
+    "after_sha256": "9be047831a0f4d3bf58efea12ebcf99f243bf5ceb9015ae70fae2c57262db51d",
+    "original_bytes_recovered": true,
+    "insertion_diff": "--- \n+++ \n@@ -11,0 +12 @@\n+| Choose a joint or adapt an editable Blender example | [Joint selection catalog](${REPO_ROOT}/joint-reference/joint-catalog.md) | wall seam, captive panel, keyhole badge, sliding joint, snap, bayonet, locking collar, modular chest |\r\n"
+  }
+]

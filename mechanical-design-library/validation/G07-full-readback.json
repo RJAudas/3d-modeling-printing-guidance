@@ -1,0 +1,134 @@
+{
+  "file": "G07-ratchets-detents-and-indexing.blend",
+  "sha256": "95e70c8c4c9e8b720791a4d11cf0ea7785947dcc18e5e593cd1e245a684461e7",
+  "opening_scene": "00 \u00b7 Ratchets, detents and indexing",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G07-001": {
+      "Rack": {
+        "faces": 52,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 972.0
+      },
+      "Pivoted pawl": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 76.15112
+      },
+      "Pivot stand": {
+        "faces": 272,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 101.79901
+      }
+    },
+    "G07-002": {
+      "Pivot plate": {
+        "faces": 772,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 291.79538
+      },
+      "Ratchet wheel": {
+        "faces": 688,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 818.87172
+      },
+      "Pawl": {
+        "faces": 522,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 61.85247
+      }
+    },
+    "G07-003": {
+      "Pocket strip": {
+        "faces": 1070,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 964.24049
+      },
+      "Manual follower": {
+        "faces": 246,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 47.14692
+      }
+    },
+    "G07-004": {
+      "Index disk": {
+        "faces": 1212,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1614.30499
+      },
+      "Manual follower": {
+        "faces": 242,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 59.30045
+      }
+    },
+    "G07-005": {
+      "Guide and holes": {
+        "faces": 834,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1472.3316
+      },
+      "Carriage": {
+        "faces": 272,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 122.7772
+      },
+      "Index pin": {
+        "faces": 508,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 85.07888
+      }
+    },
+    "G07-006": {
+      "Rack": {
+        "faces": 72,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 432.0
+      },
+      "Locator": {
+        "faces": 20,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 76.64
+      }
+    }
+  },
+  "clean_append": {
+    "G07-001 MASTER": 3,
+    "G07-002 MASTER": 3,
+    "G07-003 MASTER": 2,
+    "G07-004 MASTER": 2,
+    "G07-005 MASTER": 3,
+    "G07-006 MASTER": 2
+  }
+}

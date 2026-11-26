@@ -1,0 +1,403 @@
+{
+  "G16-001": {
+    "travel": [
+      {
+        "stage": "Install Hanging plate",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Outward pull when seated",
+        "intersection_mm3": 47.52,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Wall cleat": {
+        "triangles": 20,
+        "mesh_sha256": "0c719dce06b3b1aa6a21c43fd7c335cb0cb819e16e8ef4d070894f63168bb898",
+        "min_face_mm2": 12.0,
+        "volume_mm3": 1727.0,
+        "bounds_mm": [
+          -5.0,
+          -11.0,
+          0.0,
+          2.0,
+          11.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Hanging plate": {
+        "triangles": 20,
+        "mesh_sha256": "56ffcacb747c70fedb01a729ea7114eaa47bbfce13f26006640a2a72a059e835",
+        "min_face_mm2": 13.5,
+        "volume_mm3": 2007.0,
+        "bounds_mm": [
+          -3.0,
+          -9.0,
+          2.0,
+          5.0,
+          9.0,
+          20.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G16-002": {
+    "travel": [
+      {
+        "stage": "Pass head through entry",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Slide to closed slot end",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Stud against Plate",
+        "intersection_mm3": 28.61917,
+        "blocked": true
+      },
+      {
+        "test": "Stud against Plate",
+        "intersection_mm3": 15.818559,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Stud": {
+        "triangles": 524,
+        "mesh_sha256": "f0a974dbf9c771dee1d9ffe82f3396083c15cf23115d7256fbc37cf7e7cdadfa",
+        "min_face_mm2": 0.005772309016215615,
+        "volume_mm3": 355.10052,
+        "bounds_mm": [
+          -4.0,
+          -4.0,
+          -3.0,
+          4.0,
+          4.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Plate": {
+        "triangles": 368,
+        "mesh_sha256": "8f72606a40c934afa07714d4b6b9f3d03236fec41b426a4cdf25fdd7b9c34ae0",
+        "min_face_mm2": 0.024365584729082457,
+        "volume_mm3": 907.33854,
+        "bounds_mm": [
+          -16.0,
+          -7.0,
+          1.0,
+          6.0,
+          7.0,
+          5.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G16-003": {
+    "travel": [
+      {
+        "stage": "Install Edge hook",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Return leg blocks pull",
+        "intersection_mm3": 24.0,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Mating edge": {
+        "triangles": 12,
+        "mesh_sha256": "73199c4f08b5a382d0d6b7193a2a6dc8dc8800c1bc7ed8581c5f30ff17a09427",
+        "min_face_mm2": 21.0,
+        "volume_mm3": 1008.0,
+        "bounds_mm": [
+          -3.0,
+          -12.0,
+          0.0,
+          0.0,
+          12.0,
+          14.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Edge hook": {
+        "triangles": 28,
+        "mesh_sha256": "f91920884f9d6857b8b443bb8b306127151e9de6002d5b5ab1a928fdb593501e",
+        "min_face_mm2": 3.75,
+        "volume_mm3": 662.0,
+        "bounds_mm": [
+          -5.5,
+          -4.0,
+          3.0,
+          4.0,
+          4.0,
+          16.5
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G16-004": {
+    "travel": [
+      {
+        "stage": "Install Carriage plate",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Travel",
+        "type": "operation",
+        "samples": 25,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Lift against track lips",
+        "intersection_mm3": 25.0,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Track": {
+        "triangles": 44,
+        "mesh_sha256": "ece2d1aa535edd5e28803b9fa18e3f227a445164bd4659b113219b014a7e0695",
+        "min_face_mm2": 2.5,
+        "volume_mm3": 3438.0,
+        "bounds_mm": [
+          -18.0,
+          -9.0,
+          -1.0,
+          18.0,
+          9.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Carriage plate": {
+        "triangles": 54,
+        "mesh_sha256": "226ebbdd97778ae5f5bee18bcb5dff2102754e505529c5775969faaba6ab870f",
+        "min_face_mm2": 1.2977869676302376,
+        "volume_mm3": 725.0,
+        "bounds_mm": [
+          -12.0,
+          -7.0,
+          1.5,
+          -2.0,
+          7.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G16-005": {
+    "travel": [
+      {
+        "stage": "Feed tilted tang and rotate home",
+        "type": "assembly",
+        "samples": 61,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Tang overlaps back face",
+        "intersection_mm3": 2.4,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Perforated panel": {
+        "triangles": 32,
+        "mesh_sha256": "5fba6eac8b7665dd8f03a55e07d665a4cbcba422702b5abec03bb32535c8c324",
+        "min_face_mm2": 9.0,
+        "volume_mm3": 1422.0,
+        "bounds_mm": [
+          -3.0,
+          -11.0,
+          0.0,
+          0.0,
+          11.0,
+          24.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Hook": {
+        "triangles": 44,
+        "mesh_sha256": "f7eb3688e2e72f668ce2c8d9413f334f3a9c6d0d6b77c348dd5937327c169a0d",
+        "min_face_mm2": 0.7000000476837158,
+        "volume_mm3": 277.6,
+        "bounds_mm": [
+          -6.0,
+          -2.0,
+          0.0,
+          9.0,
+          2.0,
+          19.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G16-006": {
+    "travel": [
+      {
+        "stage": "Install Magnet proxy",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Shutter",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Steel target envelope",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Bring mating faces together",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Carrier": {
+        "triangles": 160,
+        "mesh_sha256": "4ede564b453a71770be9ce15caaa677f634bc5c7b4de0c77a167c57a86dea17d",
+        "min_face_mm2": 0.00020868202627188914,
+        "volume_mm3": 1972.72284,
+        "bounds_mm": [
+          -10.0,
+          -8.0,
+          0.0,
+          10.0,
+          8.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Shutter": {
+        "triangles": 28,
+        "mesh_sha256": "1b61fec36bbb1694a3e1fa463b62240f730e61c2e71f014a447e6e23c2ae0c13",
+        "min_face_mm2": 1.5,
+        "volume_mm3": 172.0,
+        "bounds_mm": [
+          -5.0,
+          -10.0,
+          1.0,
+          5.0,
+          -5.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Magnet proxy": {
+        "triangles": 252,
+        "mesh_sha256": "a66b8a5460dd3d01ed29f208b0004bd8fcc591ffd280e2e365ba7e790a582d1d",
+        "min_face_mm2": 0.007551680362681168,
+        "volume_mm3": 150.55433,
+        "bounds_mm": [
+          -4.0,
+          -4.0,
+          2.0,
+          4.0,
+          4.0,
+          5.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Target plate": {
+        "triangles": 268,
+        "mesh_sha256": "e5c46aae1477438f308b9495f5a7a581f3752d13e75a662c93e2187acee32d51",
+        "min_face_mm2": 0.009580558379369108,
+        "volume_mm3": 692.3316,
+        "bounds_mm": [
+          -9.0,
+          -7.0,
+          7.0,
+          9.0,
+          7.0,
+          10.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Steel target envelope": {
+        "triangles": 252,
+        "mesh_sha256": "12efa297f07c50bc6489b8e42d2d8bceacc931494dda0ea087fd8415f6afd4f7",
+        "min_face_mm2": 0.009557661346079271,
+        "volume_mm3": 63.51511,
+        "bounds_mm": [
+          -4.5,
+          -4.5,
+          7.0,
+          4.5,
+          4.5,
+          8.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

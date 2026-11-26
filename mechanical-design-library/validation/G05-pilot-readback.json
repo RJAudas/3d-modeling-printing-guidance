@@ -1,0 +1,28 @@
+{
+  "file": "G05-slides-and-linear-guides.blend",
+  "sha256": "eb265bdaf79d9935e7565ef47a435c1e94db549a74dcffaef2242941655346f6",
+  "opening_scene": "00 \u00b7 Slides and linear guides",
+  "phase": "pilot",
+  "self_contained": true,
+  "patterns": {
+    "G05-001": {
+      "Channel": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1584.0
+      },
+      "Slider": {
+        "faces": 12,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 480.0
+      }
+    }
+  },
+  "clean_append": {
+    "G05-001 MASTER": 2
+  }
+}

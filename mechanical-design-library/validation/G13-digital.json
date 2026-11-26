@@ -1,0 +1,829 @@
+{
+  "G13-001": {
+    "travel": [
+      {
+        "stage": "Install Gauge pin",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 272,
+        "mesh_sha256": "cf04ee5fc594c889d64856505af37bc0120d83f387d81ee34f35b1c910cf6e54",
+        "min_face_mm2": 0.07143635635598855,
+        "volume_mm3": 4425.93957,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Gauge pin": {
+        "triangles": 252,
+        "mesh_sha256": "154ff625a377411df3e7d2d464696df6dec7d606963321096b564f659a852683",
+        "min_face_mm2": 0.004247802461918582,
+        "volume_mm3": 423.43405,
+        "bounds_mm": [
+          -3.0,
+          -3.0,
+          -3.0,
+          3.0,
+          3.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-002": {
+    "travel": [
+      {
+        "stage": "Install Depth pin",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 268,
+        "mesh_sha256": "6b4ad27837e7e5bacae1f21cb47237dc5a89fd1118c80056aa47fd9d0681fd6a",
+        "min_face_mm2": 0.004247802461918582,
+        "volume_mm3": 4510.62638,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Depth pin": {
+        "triangles": 252,
+        "mesh_sha256": "f678e867ef6d42cfb3fce51d19c7c9779121f5c3aa647eed7b2e0a82dfb2544d",
+        "min_face_mm2": 0.004247802461918582,
+        "volume_mm3": 282.28937,
+        "bounds_mm": [
+          -3.0,
+          -3.0,
+          3.0,
+          3.0,
+          3.0,
+          13.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-003": {
+    "travel": [
+      {
+        "stage": "Install Flat-head shoulder proxy",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Head stops on flat seat",
+        "intersection_mm3": 19.270954,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 528,
+        "mesh_sha256": "55cd97f4adde867fc636fb8ed20a2652e6b99b5202cd5bbbb6b554611617b086",
+        "min_face_mm2": 0.009137564212352345,
+        "volume_mm3": 4374.37471,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Flat-head shoulder proxy": {
+        "triangles": 508,
+        "mesh_sha256": "c59a686c445948826114a91353dba978f0dd79184ac8a72318161810309b9d2b",
+        "min_face_mm2": 0.001887920090670292,
+        "volume_mm3": 325.04679,
+        "bounds_mm": [
+          -4.400000095367432,
+          -4.400000095367432,
+          -3.0,
+          4.400000095367432,
+          4.400000095367432,
+          8.699999809265137
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-004": {
+    "travel": [
+      {
+        "stage": "Install Conical head proxy",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 400,
+        "mesh_sha256": "27b2cf17d7cdd638a19ce023984d38c34f0fa15bff866d4ab5adb109d45440ad",
+        "min_face_mm2": 0.010277369785768542,
+        "volume_mm3": 4482.39745,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Conical head proxy": {
+        "triangles": 380,
+        "mesh_sha256": "e511f9a0c8854c70a00fdc6744d2b4b63c3c7efe535097ca59888d68dbfcbb96",
+        "min_face_mm2": 0.001887920090670292,
+        "volume_mm3": 222.69494,
+        "bounds_mm": [
+          -5.0,
+          -5.0,
+          -2.0,
+          5.0,
+          5.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-005": {
+    "travel": [
+      {
+        "stage": "Install Shouldered pin",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Move between slot ends",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 280,
+        "mesh_sha256": "294a3633a21fc04613dda023a6e85e76872596c34c23f853b96d548dfcd30bb2",
+        "min_face_mm2": 0.1105996005000236,
+        "volume_mm3": 4068.17195,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Shouldered pin": {
+        "triangles": 508,
+        "mesh_sha256": "37171f1ba9561c9d7456cf92c00a32391f12f3fa1cb4af3f746611c2be76ee30",
+        "min_face_mm2": 0.002284391053088086,
+        "volume_mm3": 267.3594,
+        "bounds_mm": [
+          -4.0,
+          -4.0,
+          -2.0,
+          4.0,
+          4.0,
+          11.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-006": {
+    "travel": [
+      {
+        "stage": "Pass head through entry",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Slide to closed slot end",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Stud against Plate",
+        "intersection_mm3": 28.61917,
+        "blocked": true
+      },
+      {
+        "test": "Stud against Plate",
+        "intersection_mm3": 15.818559,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Stud": {
+        "triangles": 524,
+        "mesh_sha256": "f0a974dbf9c771dee1d9ffe82f3396083c15cf23115d7256fbc37cf7e7cdadfa",
+        "min_face_mm2": 0.005772309016215615,
+        "volume_mm3": 355.10052,
+        "bounds_mm": [
+          -4.0,
+          -4.0,
+          -3.0,
+          4.0,
+          4.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Plate": {
+        "triangles": 368,
+        "mesh_sha256": "8f72606a40c934afa07714d4b6b9f3d03236fec41b426a4cdf25fdd7b9c34ae0",
+        "min_face_mm2": 0.024365584729082457,
+        "volume_mm3": 907.33854,
+        "bounds_mm": [
+          -16.0,
+          -7.0,
+          1.0,
+          6.0,
+          7.0,
+          5.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-007": {
+    "travel": [
+      {
+        "stage": "Install Hex nut proxy",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 562,
+        "mesh_sha256": "cc8994978539967f3cf2b227b54e4deae6ebc257ea479545d17be03fd4aae6ba",
+        "min_face_mm2": 7.81910317915191e-05,
+        "volume_mm3": 4374.08297,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Hex nut proxy": {
+        "triangles": 280,
+        "mesh_sha256": "40fd8fb359b6763752c0ada64deeb25ab37a1232436c39dad1de48846927cf9f",
+        "min_face_mm2": 0.007431601157691148,
+        "volume_mm3": 74.3076,
+        "bounds_mm": [
+          -3.5,
+          -3.0310888290405273,
+          3.0,
+          3.5,
+          3.0310888290405273,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-008": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Installed envelope after displacement": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 524,
+        "mesh_sha256": "6e0a3a7c3f037d37fde5612ec5577a98a9c49a3e41f79be4752a30c7aa5d1da9",
+        "min_face_mm2": 0.001887920090670292,
+        "volume_mm3": 1407.2502,
+        "bounds_mm": [
+          -9.0,
+          -8.0,
+          0.0,
+          9.0,
+          8.0,
+          11.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "TC-M3x5.7 proxy": {
+        "triangles": 512,
+        "mesh_sha256": "d8ba2d88a6b0cc3f4004375935a1ca6cffcd9df1ff3ff454a3687edf5d26456d",
+        "min_face_mm2": 0.002496746151223306,
+        "volume_mm3": 59.45027,
+        "bounds_mm": [
+          -2.299999952316284,
+          -2.299999952316284,
+          11.5,
+          2.299999952316284,
+          2.299999952316284,
+          17.200000762939453
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-009": {
+    "travel": [
+      {
+        "stage": "Install Magnet proxy",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Shutter",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Roof arrests disc",
+        "intersection_mm3": 50.184776,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Carrier": {
+        "triangles": 160,
+        "mesh_sha256": "4ede564b453a71770be9ce15caaa677f634bc5c7b4de0c77a167c57a86dea17d",
+        "min_face_mm2": 0.00020868202627188914,
+        "volume_mm3": 1972.72284,
+        "bounds_mm": [
+          -10.0,
+          -8.0,
+          0.0,
+          10.0,
+          8.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Shutter": {
+        "triangles": 28,
+        "mesh_sha256": "1b61fec36bbb1694a3e1fa463b62240f730e61c2e71f014a447e6e23c2ae0c13",
+        "min_face_mm2": 1.5,
+        "volume_mm3": 172.0,
+        "bounds_mm": [
+          -5.0,
+          -10.0,
+          1.0,
+          5.0,
+          -5.0,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Magnet proxy": {
+        "triangles": 252,
+        "mesh_sha256": "a66b8a5460dd3d01ed29f208b0004bd8fcc591ffd280e2e365ba7e790a582d1d",
+        "min_face_mm2": 0.007551680362681168,
+        "volume_mm3": 150.55433,
+        "bounds_mm": [
+          -4.0,
+          -4.0,
+          2.0,
+          4.0,
+          4.0,
+          5.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-010": {
+    "travel": [
+      {
+        "stage": "Install Shaft gauge",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Round horizontal control": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 224,
+        "mesh_sha256": "34e4f22d54c975cfff5b006a3dfdbda067fd6ec33038f6aad4370e9313cba0d5",
+        "min_face_mm2": 0.06136306146206161,
+        "volume_mm3": 3783.63829,
+        "bounds_mm": [
+          -12.0,
+          -5.0,
+          0.0,
+          12.0,
+          5.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Shaft gauge": {
+        "triangles": 252,
+        "mesh_sha256": "afdec14cb33fe2b73a5b031c1bf54d12a7ad4ec7cf3bcfcd16b5b712d36acd88",
+        "min_face_mm2": 0.007551681510733488,
+        "volume_mm3": 702.58686,
+        "bounds_mm": [
+          -4.0,
+          -7.0,
+          4.0,
+          4.0,
+          7.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-011": {
+    "travel": [
+      {
+        "stage": "Install Passage gauge",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Flat roof control": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 40,
+        "mesh_sha256": "cabae1ecd41d7a48c8b8211e03ea9c958ca7b0ea3ed631cb382cc7669ec4b2be",
+        "min_face_mm2": 12.0,
+        "volume_mm3": 2940.0,
+        "bounds_mm": [
+          -12.0,
+          -5.0,
+          0.0,
+          12.0,
+          5.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Passage gauge": {
+        "triangles": 12,
+        "mesh_sha256": "fa8b46bbabe610e20827d644c61121de78b998d6d28cbb00fa986bbb5f7c32fe",
+        "min_face_mm2": 49.0,
+        "volume_mm3": 1372.0,
+        "bounds_mm": [
+          -7.0,
+          -7.0,
+          3.0,
+          7.0,
+          7.0,
+          10.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-012": {
+    "travel": [
+      {
+        "stage": "Install Finger envelope",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 168,
+        "mesh_sha256": "2bac1488908015ddc26d00f2184268cb433fdfaa9eb88c4a268e3e4aab00c66f",
+        "min_face_mm2": 1.574857527815766,
+        "volume_mm3": 3275.63441,
+        "bounds_mm": [
+          -12.0,
+          -5.0,
+          0.0,
+          12.0,
+          5.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Finger envelope": {
+        "triangles": 252,
+        "mesh_sha256": "d244b88b090c05360d31eeba4ae3d2c6f0f499ce60ecdf231dcad1901b3ac4cc",
+        "min_face_mm2": 0.016991209847674327,
+        "volume_mm3": 1354.98895,
+        "bounds_mm": [
+          -6.0,
+          -6.0,
+          10.0,
+          6.0,
+          6.0,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-013": {
+    "travel": [
+      {
+        "stage": "Install Stroke gauge",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Full button stroke",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 974,
+        "mesh_sha256": "81edae9497761782c08e10524f5bcf121f684f65d80c4774bb0b20f6c57d588d",
+        "min_face_mm2": 0.01179952941930651,
+        "volume_mm3": 8556.33025,
+        "bounds_mm": [
+          -14.0,
+          -14.0,
+          0.0,
+          14.0,
+          14.0,
+          17.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Stroke gauge": {
+        "triangles": 1020,
+        "mesh_sha256": "1d3e98f3e92dde20f3fef50d48f8da46bcaec56c9ce4adc628a0f6c675ad130b",
+        "min_face_mm2": 0.0014419517659689518,
+        "volume_mm3": 1290.18571,
+        "bounds_mm": [
+          -8.800000190734863,
+          -8.800000190734863,
+          -9.0,
+          8.800000190734863,
+          8.800000190734863,
+          15.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-014": {
+    "travel": [
+      {
+        "stage": "Install Faceplate",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 28,
+        "mesh_sha256": "6720376b91463b99f1e64d8e8d3a0a5fd33d27f17a4afbfa078db257e8c8bc55",
+        "min_face_mm2": 18.0,
+        "volume_mm3": 4032.0,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Faceplate": {
+        "triangles": 12,
+        "mesh_sha256": "62028cc6dafa7e26a7e35c9e40930653368ee75c4a767d4659829177927e7934",
+        "min_face_mm2": 18.0,
+        "volume_mm3": 648.0,
+        "bounds_mm": [
+          -9.0,
+          -6.0,
+          6.0,
+          9.0,
+          6.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-015": {
+    "travel": [
+      {
+        "stage": "Install Plug and cable envelope",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 48,
+        "mesh_sha256": "6d11a1d2aae8efb0ff71af588c418edf88fa1843467c40c1e0ebd6036164b0e7",
+        "min_face_mm2": 6.363961030678928,
+        "volume_mm3": 4068.0,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Plug and cable envelope": {
+        "triangles": 284,
+        "mesh_sha256": "6128ade4622d8e6f68a84c10e56436356b04357468b0b954527baa4d0f1db39c",
+        "min_face_mm2": 0.001887920090670292,
+        "volume_mm3": 508.36955,
+        "bounds_mm": [
+          -7.0,
+          -2.0,
+          -7.0,
+          7.0,
+          3.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G13-016": {
+    "travel": [
+      {
+        "stage": "Install Component envelope",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 160,
+        "mesh_sha256": "4aa0ff69a82b392d252a83eb98061de73c9dc530ea8737d3bad09685ab96bacb",
+        "min_face_mm2": 0.00755177383911132,
+        "volume_mm3": 3459.63045,
+        "bounds_mm": [
+          -13.0,
+          -10.0,
+          0.0,
+          13.0,
+          10.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Component envelope": {
+        "triangles": 12,
+        "mesh_sha256": "6d85bdde5b40b627b8f2191a3c80b9019c47f2606658fce302cb9534bbf17ac5",
+        "min_face_mm2": 30.0,
+        "volume_mm3": 960.0,
+        "bounds_mm": [
+          -8.0,
+          -5.0,
+          2.0,
+          8.0,
+          5.0,
+          8.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

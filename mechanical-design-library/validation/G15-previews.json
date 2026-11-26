@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "scene": "00 · Fasteners and hardware integration",
+    "path": "scene-previews/G15/overview.webp",
+    "sha256": "4a0928a5571fb4abaee6b04856f2a239508a3abdb6ef06d31c827d600af1f376",
+    "source_blend_sha256": "7c65f602838fed25451a808d7207a66c538de6a0391c34973f426e1eb10933b3"
+  },
+  "G15-001": {
+    "scene": "G15-001 · Heat-set insert seat",
+    "path": "scene-previews/G15/G15-001.webp",
+    "sha256": "648ee35f93800828bc1bc47d97dd587f8acd779e099b1ad396d4011ce6b2ceff",
+    "source_blend_sha256": "7c65f602838fed25451a808d7207a66c538de6a0391c34973f426e1eb10933b3"
+  },
+  "G15-002": {
+    "scene": "G15-002 · Captive hex nut pocket",
+    "path": "scene-previews/G15/G15-002.webp",
+    "sha256": "c8f498a01feb4d0718b2d960ae6428d57233ae7da974d9a06c617c00db077212",
+    "source_blend_sha256": "7c65f602838fed25451a808d7207a66c538de6a0391c34973f426e1eb10933b3"
+  },
+  "G15-003": {
+    "scene": "G15-003 · Through-bolt and washer seat",
+    "path": "scene-previews/G15/G15-003.webp",
+    "sha256": "1b27d7e2ded5cd0a5e7b35dbad3980cea32129ecf94c849107c0a0db183e6e76",
+    "source_blend_sha256": "7c65f602838fed25451a808d7207a66c538de6a0391c34973f426e1eb10933b3"
+  },
+  "G15-004": {
+    "scene": "G15-004 · Magnet recess",
+    "path": "scene-previews/G15/G15-004.webp",
+    "sha256": "129e9fdfd5ad75bdeaa7a2e3c95eb17000bd640ae4c9a24510d8b553dd8ab92a",
+    "source_blend_sha256": "7c65f602838fed25451a808d7207a66c538de6a0391c34973f426e1eb10933b3"
+  },
+  "G15-005": {
+    "scene": "G15-005 · Removable pin seat",
+    "path": "scene-previews/G15/G15-005.webp",
+    "sha256": "198ce86d2c5b6f5e723fbd496040b48298a9201b9fde1c8469bfcce0d6b4624f",
+    "source_blend_sha256": "7c65f602838fed25451a808d7207a66c538de6a0391c34973f426e1eb10933b3"
+  },
+  "G15-006": {
+    "scene": "G15-006 · Bearing seat and shoulder",
+    "path": "scene-previews/G15/G15-006.webp",
+    "sha256": "5cbaf37bcf17127175a91b4045c5fa23d466098b840a155d92d2d394eb6815c2",
+    "source_blend_sha256": "7c65f602838fed25451a808d7207a66c538de6a0391c34973f426e1eb10933b3"
+  }
+}

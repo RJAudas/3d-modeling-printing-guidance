@@ -1,0 +1,177 @@
+{
+  "G17-001": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Smooth reference": {}
+    },
+    "master_meshes": {
+      "Grip": {
+        "triangles": 896,
+        "mesh_sha256": "ab0244432862b8f72bf745324c497696fae1b86f382a7512588d17059913309d",
+        "min_face_mm2": 0.2774686569185398,
+        "volume_mm3": 3309.84415,
+        "bounds_mm": [
+          -10.850000381469727,
+          -10.577967643737793,
+          0.0,
+          10.850000381469727,
+          10.577967643737793,
+          10.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G17-002": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Smooth reference": {}
+    },
+    "master_meshes": {
+      "Grip": {
+        "triangles": 5320,
+        "mesh_sha256": "4632b776ca84f39079da921edf5bd34f912949eacf1c958bfc4a6868c98a986b",
+        "min_face_mm2": 0.08999180109897358,
+        "volume_mm3": 2821.75879,
+        "bounds_mm": [
+          -12.899917602539062,
+          -12.899979591369629,
+          0.0,
+          12.899917602539062,
+          12.899979591369629,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G17-003": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Grip": {
+        "triangles": 564,
+        "mesh_sha256": "9197c3edbc1c112b1f8774ad7f24aa7b7ffc6bd9ee283ea71f39dc91177e4f9a",
+        "min_face_mm2": 0.0003542225870205584,
+        "volume_mm3": 915.6353,
+        "bounds_mm": [
+          -12.800000190734863,
+          -5.199999809265137,
+          0.0,
+          12.800000190734863,
+          5.199999809265137,
+          6.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G17-004": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Grip": {
+        "triangles": 540,
+        "mesh_sha256": "4043e0a57f85ef723a32552b4531473ee48cddf637a7ff71a4ed7949a582d8e8",
+        "min_face_mm2": 0.0011952747454415658,
+        "volume_mm3": 704.88212,
+        "bounds_mm": [
+          -20.0,
+          -11.0,
+          0.0,
+          15.0,
+          11.0,
+          3.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G17-005": {
+    "travel": [
+      {
+        "stage": "Install Finger envelope",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Sample": {
+        "triangles": 168,
+        "mesh_sha256": "2bac1488908015ddc26d00f2184268cb433fdfaa9eb88c4a268e3e4aab00c66f",
+        "min_face_mm2": 1.574857527815766,
+        "volume_mm3": 3275.63441,
+        "bounds_mm": [
+          -12.0,
+          -5.0,
+          0.0,
+          12.0,
+          5.0,
+          18.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Finger envelope": {
+        "triangles": 252,
+        "mesh_sha256": "d244b88b090c05360d31eeba4ae3d2c6f0f499ce60ecdf231dcad1901b3ac4cc",
+        "min_face_mm2": 0.016991209847674327,
+        "volume_mm3": 1354.98895,
+        "bounds_mm": [
+          -6.0,
+          -6.0,
+          10.0,
+          6.0,
+          6.0,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G17-006": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Grip": {
+        "triangles": 198,
+        "mesh_sha256": "7e7c6405351acf3153cc5348689db446af6eb2d8f65326e5e91a4ead338e5f8d",
+        "min_face_mm2": 0.08721721679242983,
+        "volume_mm3": 616.74182,
+        "bounds_mm": [
+          -11.0,
+          -6.0,
+          0.0,
+          11.0,
+          6.0,
+          4.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

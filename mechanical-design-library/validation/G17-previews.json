@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "scene": "00 · Ergonomics and user interaction",
+    "path": "scene-previews/G17/overview.webp",
+    "sha256": "35f3ba0f368a8845939a20176dac73d92775c2f4465ec23008cc61258a093134",
+    "source_blend_sha256": "888c2e16f8af98733c1ecda7800312bed60740d4ea58b9f50834ce29ecd2d261"
+  },
+  "G17-001": {
+    "scene": "G17-001 · Ribbed rotary knob",
+    "path": "scene-previews/G17/G17-001.webp",
+    "sha256": "88076b1264be784901280d5f0daede461d41021f0293ebbbe9f7d3bda4c4ab7f",
+    "source_blend_sha256": "888c2e16f8af98733c1ecda7800312bed60740d4ea58b9f50834ce29ecd2d261"
+  },
+  "G17-002": {
+    "scene": "G17-002 · Textured thumbwheel",
+    "path": "scene-previews/G17/G17-002.webp",
+    "sha256": "f3360b1e7819d411ed9e268ef34e338e97f7e36a56f327bf1f2059c476af2958",
+    "source_blend_sha256": "888c2e16f8af98733c1ecda7800312bed60740d4ea58b9f50834ce29ecd2d261"
+  },
+  "G17-003": {
+    "scene": "G17-003 · Winged thumb grip",
+    "path": "scene-previews/G17/G17-003.webp",
+    "sha256": "b5e8cfc1a17e4756528b87dd6b5762605d169b05334c4985d62fcc226c6742fb",
+    "source_blend_sha256": "888c2e16f8af98733c1ecda7800312bed60740d4ea58b9f50834ce29ecd2d261"
+  },
+  "G17-004": {
+    "scene": "G17-004 · Pull tab and finger loop",
+    "path": "scene-previews/G17/G17-004.webp",
+    "sha256": "fa1222ff3377fa865ecf5a9d38ba262b49d0e0808b700107aaf3819041da5386",
+    "source_blend_sha256": "888c2e16f8af98733c1ecda7800312bed60740d4ea58b9f50834ce29ecd2d261"
+  },
+  "G17-005": {
+    "scene": "G17-005 · Recessed finger grip",
+    "path": "scene-previews/G17/G17-005.webp",
+    "sha256": "be3a5ee2988aa4c3b3539a06206e01303a438c4de9b11d7279fb072265686733",
+    "source_blend_sha256": "888c2e16f8af98733c1ecda7800312bed60740d4ea58b9f50834ce29ecd2d261"
+  },
+  "G17-006": {
+    "scene": "G17-006 · Tactile locator and thumb ramp",
+    "path": "scene-previews/G17/G17-006.webp",
+    "sha256": "4bc2dff9f896d4d967c2b42432b04f84fa788019444a46b59395033dd736f571",
+    "source_blend_sha256": "888c2e16f8af98733c1ecda7800312bed60740d4ea58b9f50834ce29ecd2d261"
+  }
+}

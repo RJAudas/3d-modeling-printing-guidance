@@ -1,0 +1,113 @@
+{
+  "J01": {
+    "units": "mm",
+    "quantity": "Deposited wall centerline crossings at named model sections",
+    "samples": {
+      "Front / flank / Z10.2": [
+        42.0502
+      ],
+      "Front / flank / Z26": [
+        42.1504
+      ],
+      "Front / flank / Z40": [
+        42.1504
+      ],
+      "Right / flank / Z10.2": [
+        41.5481
+      ],
+      "Right / flank / Z26": [
+        41.5481
+      ],
+      "Right / flank / Z40": [
+        41.6439
+      ]
+    }
+  },
+  "J08": {
+    "units": "mm",
+    "quantity": "Deposited wall centerline crossings at named model sections",
+    "samples": {
+      "Lid ring / front / local Z5.4": [
+        0.6699,
+        1.0839,
+        1.4909,
+        1.8744,
+        2.2334,
+        2.6169,
+        3.0239,
+        3.4374
+      ],
+      "Wall ring / front / local Z5.4": [
+        -0.9496,
+        -0.4596,
+        0.0304
+      ]
+    }
+  },
+  "J12": {
+    "units": "mm",
+    "quantity": "Deposited wall centerline crossings at named model sections",
+    "samples": {
+      "Lid ring / back / local Z5.4": [
+        0.67,
+        1.084,
+        1.491,
+        1.875,
+        2.235,
+        2.619,
+        3.026,
+        3.44
+      ],
+      "Lid ring / front / local Z5.4": [
+        0.67,
+        1.084,
+        1.491,
+        1.874,
+        2.2335,
+        2.617,
+        3.024,
+        3.4375
+      ],
+      "Lid ring / left / local Z5.4": [
+        0.67,
+        1.084,
+        1.491,
+        1.875,
+        2.235,
+        2.619,
+        3.026,
+        3.44
+      ],
+      "Lid ring / right / local Z5.4": [
+        0.67,
+        1.084,
+        1.491,
+        1.875,
+        2.235,
+        2.619,
+        3.026,
+        3.44
+      ],
+      "Wall ring / back / local Z5.4": [
+        -0.95,
+        -0.46,
+        0.03
+      ],
+      "Wall ring / front / local Z5.4": [
+        -0.95,
+        -0.46,
+        0.03
+      ],
+      "Wall ring / left / local Z5.4": [
+        -0.95,
+        -0.46,
+        0.03
+      ],
+      "Wall ring / right / local Z5.4": [
+        -0.95,
+        -0.46,
+        0.03
+      ]
+    }
+  }
+}

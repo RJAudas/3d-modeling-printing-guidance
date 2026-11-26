@@ -1,0 +1,71 @@
+{
+  "file": "G06-springs-and-compliant-mechanisms.blend",
+  "sha256": "edb3d05f33958581fe17dfb99d01b288296a6ba220ab5fdd6cab8dbb3cf217ef",
+  "opening_scene": "00 \u00b7 Springs and compliant mechanisms",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G06-001": {
+      "Clamped leaf": {
+        "faces": 80,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 496.46596
+      }
+    },
+    "G06-002": {
+      "Double-ended leaf": {
+        "faces": 340,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 593.99999
+      }
+    },
+    "G06-003": {
+      "Folded spring": {
+        "faces": 548,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 312.21986
+      }
+    },
+    "G06-004": {
+      "U spring": {
+        "faces": 372,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 313.62946
+      }
+    },
+    "G06-005": {
+      "Spiral and anchors": {
+        "faces": 1886,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 270.69952
+      }
+    },
+    "G06-006": {
+      "Web and leaves": {
+        "faces": 44,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1015.99999
+      }
+    }
+  },
+  "clean_append": {
+    "G06-001 MASTER": 1,
+    "G06-002 MASTER": 1,
+    "G06-003 MASTER": 1,
+    "G06-004 MASTER": 1,
+    "G06-005 MASTER": 1,
+    "G02-006 MASTER": 1
+  }
+}

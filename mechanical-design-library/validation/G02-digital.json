@@ -1,0 +1,926 @@
+{
+  "G02-001": {
+    "travel": [
+      {
+        "stage": "Install Headed pin",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Removable clip",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Headed pin",
+              "Removable clip"
+            ],
+            "peak_mm3": 1.13888,
+            "at_fraction": 0.75,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "Swing and return",
+        "type": "operation",
+        "samples": 41,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Head prevents downward escape",
+        "intersection_mm3": 24.017282,
+        "blocked": true
+      },
+      {
+        "test": "Groove shoulder meets clip",
+        "intersection_mm3": 6.641288,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Fixed leaf": {
+        "triangles": 1028,
+        "mesh_sha256": "4a3ec21faeceecdcc253ad410b4476b7d4760af33277ca55b84033a6bc621fa8",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 1770.40582,
+        "bounds_mm": [
+          -17.0,
+          -4.5,
+          0.0,
+          4.5,
+          4.5,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Moving leaf": {
+        "triangles": 526,
+        "mesh_sha256": "d3fc5308c407f92e653f89c236a032410a7e544f8c48aabd34e718ee581ec907",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 1395.60292,
+        "bounds_mm": [
+          -4.5,
+          -4.5,
+          0.0,
+          17.0,
+          4.5,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Headed pin": {
+        "triangles": 1020,
+        "mesh_sha256": "ec0d94709223878cbde991ebc06e66cfaff8e5e87af41ea3a9e3aea69275c8db",
+        "min_face_mm2": 0.002496746151223306,
+        "volume_mm3": 514.03954,
+        "bounds_mm": [
+          -3.5999999046325684,
+          -3.5999999046325684,
+          -4.699999809265137,
+          3.5999999046325684,
+          3.5999999046325684,
+          24.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Removable clip": {
+        "triangles": 420,
+        "mesh_sha256": "01ab8884aa1fd0bc83cc6199d794243ac1b3371ee385c8030ae1abcd27b85cb5",
+        "min_face_mm2": 0.0015982015584938836,
+        "volume_mm3": 30.43998,
+        "bounds_mm": [
+          -3.5,
+          -3.5,
+          -3.5999999046325684,
+          3.2655632495880127,
+          3.5,
+          -2.4000000953674316
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-002": {
+    "travel": [
+      {
+        "stage": "Press into throat",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Pivot leaf",
+              "Socket leaf"
+            ],
+            "peak_mm3": 22.54039,
+            "at_fraction": 0.8125,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "Open",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Pivot leaf against Socket leaf",
+        "intersection_mm3": 5.627781,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Pivot leaf": {
+        "triangles": 412,
+        "mesh_sha256": "0c77fef195448a2ae7071000245fc4494ac73014216784c5124a405a615303f2",
+        "min_face_mm2": 0.004247802461918582,
+        "volume_mm3": 857.33088,
+        "bounds_mm": [
+          -3.0,
+          -8.0,
+          -3.0,
+          14.0,
+          8.0,
+          3.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Socket leaf": {
+        "triangles": 412,
+        "mesh_sha256": "fd617cb819dad8dde34c5eaa7a8671a728759a9c9ceca83d2907a2b47de6e750",
+        "min_face_mm2": 0.0032445174927744347,
+        "volume_mm3": 455.00623,
+        "bounds_mm": [
+          -12.0,
+          -5.0,
+          -4.5,
+          4.5,
+          5.0,
+          3.8015904426574707
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-003": {
+    "travel": [
+      {
+        "stage": "Install Socket leaf",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Rotate on seated shoulder",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Shoulder stops descent",
+        "intersection_mm3": 37.111323,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Post leaf": {
+        "triangles": 472,
+        "mesh_sha256": "6def80141361e4e8f057a2074b6efc3da3f76f28ebe3f0c0003e864044de0ca4",
+        "min_face_mm2": 0.0021457664775539342,
+        "volume_mm3": 592.94606,
+        "bounds_mm": [
+          -14.0,
+          -4.0,
+          -3.0,
+          4.0,
+          4.0,
+          13.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Socket leaf": {
+        "triangles": 504,
+        "mesh_sha256": "a35be354ede0c9d50590712df356f36d9ce2f82d287b3a48bc7dcdf597a3ed49",
+        "min_face_mm2": 0.008660125502753857,
+        "volume_mm3": 1180.58653,
+        "bounds_mm": [
+          -5.0,
+          -5.0,
+          0.0,
+          17.0,
+          5.0,
+          11.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-004": {
+    "travel": [
+      {
+        "stage": "Install Headed pin",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Install Removable clip",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Headed pin",
+              "Removable clip"
+            ],
+            "peak_mm3": 1.13888,
+            "at_fraction": 0.75,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "Swing and return",
+        "type": "operation",
+        "samples": 41,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Head prevents downward escape",
+        "intersection_mm3": 24.017282,
+        "blocked": true
+      },
+      {
+        "test": "Groove shoulder meets clip",
+        "intersection_mm3": 6.641288,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Fixed leaf": {
+        "triangles": 2552,
+        "mesh_sha256": "58aef09af21471c5bb35813eba1c2a8982f7c1ebf8cb9361c2ed7771820075ae",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 5385.17953,
+        "bounds_mm": [
+          -17.0,
+          -4.5,
+          0.0,
+          4.5,
+          4.5,
+          72.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Moving leaf": {
+        "triangles": 2044,
+        "mesh_sha256": "b53942dca9600cd2b1e7ae9b9c677ad8070d2458f06f6805800ba11a761370b0",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 4976.30362,
+        "bounds_mm": [
+          -4.5,
+          -4.5,
+          0.0,
+          17.0,
+          4.5,
+          72.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Headed pin": {
+        "triangles": 1020,
+        "mesh_sha256": "2d8bf5094458824764e8ac276847f67c50fe0f6579308c11ae13522dc07ec3b6",
+        "min_face_mm2": 0.002496746151223306,
+        "volume_mm3": 1343.65664,
+        "bounds_mm": [
+          -3.5999999046325684,
+          -3.5999999046325684,
+          -4.699999809265137,
+          3.5999999046325684,
+          3.5999999046325684,
+          74.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Removable clip": {
+        "triangles": 420,
+        "mesh_sha256": "01ab8884aa1fd0bc83cc6199d794243ac1b3371ee385c8030ae1abcd27b85cb5",
+        "min_face_mm2": 0.0015982015584938836,
+        "volume_mm3": 30.43998,
+        "bounds_mm": [
+          -3.5,
+          -3.5,
+          -3.5999999046325684,
+          3.2655632495880127,
+          3.5,
+          -2.4000000953674316
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-005": {
+    "travel": [
+      {
+        "stage": "Install Arched lid",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Arched lid",
+              "Frame bracket"
+            ],
+            "peak_mm3": 22.89395,
+            "at_fraction": 0.875,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "Rear-edge sweep",
+        "type": "operation",
+        "samples": 49,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Frame bracket": {
+        "triangles": 448,
+        "mesh_sha256": "2daa328b09571fe67421988d915d384d8bf1bc25f66b3b77fd58ac71974aca01",
+        "min_face_mm2": 0.0032445174927744347,
+        "volume_mm3": 2755.00623,
+        "bounds_mm": [
+          -30.0,
+          -7.0,
+          -14.0,
+          14.0,
+          7.0,
+          3.8015904426574707
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Arched lid": {
+        "triangles": 444,
+        "mesh_sha256": "ce9644bf2937c713122b26d2aee466cc305f5a0653819ca13c4426207af9bb27",
+        "min_face_mm2": 0.004247802461918582,
+        "volume_mm3": 2801.09087,
+        "bounds_mm": [
+          -34.0,
+          -8.0,
+          -3.0,
+          3.0,
+          8.0,
+          3.799999952316284
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-006": {
+    "travel": [
+      {
+        "stage": "Illustrative web curvature",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Web and leaves": {
+        "triangles": 44,
+        "mesh_sha256": "4ef26a6ab9bcdded304e2a7a20f6566c0c3cf8d36841b1617badd71d328cba4d",
+        "min_face_mm2": 0.6999999284744263,
+        "volume_mm3": 1015.99999,
+        "bounds_mm": [
+          -20.0,
+          -5.0,
+          0.0,
+          20.0,
+          5.0,
+          3.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-007": {
+    "travel": [
+      {
+        "stage": "Install Clamp screw",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Swing clamped leaf",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Fixed leaf": {
+        "triangles": 1044,
+        "mesh_sha256": "edd62babdbde282421f61ba66c3a1b4c5af9fae78dd7152a0a6f2ff05a83f921",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 1606.43783,
+        "bounds_mm": [
+          -17.0,
+          -4.5,
+          0.0,
+          4.5,
+          4.5,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Moving leaf": {
+        "triangles": 1110,
+        "mesh_sha256": "b208cfa5f25b2cc4fd38a20e614ab11593ede59035f172b73a6cf135caaa1b6a",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 1471.80949,
+        "bounds_mm": [
+          -9.0,
+          -4.5,
+          0.0,
+          17.0,
+          4.5,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Headed pin": {
+        "triangles": 1020,
+        "mesh_sha256": "ec0d94709223878cbde991ebc06e66cfaff8e5e87af41ea3a9e3aea69275c8db",
+        "min_face_mm2": 0.002496746151223306,
+        "volume_mm3": 514.03954,
+        "bounds_mm": [
+          -3.5999999046325684,
+          -3.5999999046325684,
+          -4.699999809265137,
+          3.5999999046325684,
+          3.5999999046325684,
+          24.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Removable clip": {
+        "triangles": 420,
+        "mesh_sha256": "01ab8884aa1fd0bc83cc6199d794243ac1b3371ee385c8030ae1abcd27b85cb5",
+        "min_face_mm2": 0.0015982015584938836,
+        "volume_mm3": 30.43998,
+        "bounds_mm": [
+          -3.5,
+          -3.5,
+          -3.5999999046325684,
+          3.2655632495880127,
+          3.5,
+          -2.4000000953674316
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Clamp screw": {
+        "triangles": 508,
+        "mesh_sha256": "f38c25f6781026e0b024ac58c270f47d20136dd13fe992b995058b9edb5e30ef",
+        "min_face_mm2": 0.0010619882523315027,
+        "volume_mm3": 78.80578,
+        "bounds_mm": [
+          -9.0,
+          -4.0,
+          8.5,
+          -4.0,
+          4.5,
+          13.5
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Clamp nut": {
+        "triangles": 280,
+        "mesh_sha256": "4d5b3fcf6e8578d56ded170ccd7295d37fa4f50b4312804cccf1eaa965f9a323",
+        "min_face_mm2": 0.046798621901643855,
+        "volume_mm3": 26.58931,
+        "bounds_mm": [
+          -9.300000190734863,
+          -5.0,
+          8.575128555297852,
+          -3.700000047683716,
+          -3.0,
+          13.424871444702148
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-008": {
+    "travel": [
+      {
+        "stage": "Install Headed pin",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Index across three pockets",
+        "type": "operation",
+        "samples": 61,
+        "contacts": [
+          {
+            "pair": [
+              "Fixed leaf",
+              "Moving leaf"
+            ],
+            "peak_mm3": 5.99294,
+            "at_fraction": 0.25,
+            "intentional_elastic": true
+          }
+        ]
+      }
+    ],
+    "retention": [],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Fixed leaf": {
+        "triangles": 1304,
+        "mesh_sha256": "6dce74568ea25a2a7a72426753a963fcc5513b7613b796505027375db180f81e",
+        "min_face_mm2": 0.0011338970906251689,
+        "volume_mm3": 2075.70916,
+        "bounds_mm": [
+          -17.0,
+          -15.0,
+          -8.0,
+          13.0,
+          4.5,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Moving leaf": {
+        "triangles": 1516,
+        "mesh_sha256": "0052b831417225cd15cbd64ff5e5ba4930a32c291b8c166ad61245300f108c1e",
+        "min_face_mm2": 0.0010074531780333018,
+        "volume_mm3": 2056.45476,
+        "bounds_mm": [
+          -11.0,
+          -11.0,
+          -8.0,
+          17.0,
+          10.841118812561035,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Headed pin": {
+        "triangles": 1020,
+        "mesh_sha256": "ec0d94709223878cbde991ebc06e66cfaff8e5e87af41ea3a9e3aea69275c8db",
+        "min_face_mm2": 0.002496746151223306,
+        "volume_mm3": 514.03954,
+        "bounds_mm": [
+          -3.5999999046325684,
+          -3.5999999046325684,
+          -4.699999809265137,
+          3.5999999046325684,
+          3.5999999046325684,
+          24.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Removable clip": {
+        "triangles": 420,
+        "mesh_sha256": "01ab8884aa1fd0bc83cc6199d794243ac1b3371ee385c8030ae1abcd27b85cb5",
+        "min_face_mm2": 0.0015982015584938836,
+        "volume_mm3": 30.43998,
+        "bounds_mm": [
+          -3.5,
+          -3.5,
+          -3.5999999046325684,
+          3.2655632495880127,
+          3.5,
+          -2.4000000953674316
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-009": {
+    "travel": [
+      {
+        "stage": "Intended post-release swing",
+        "type": "operation",
+        "samples": 17,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Head captures pin -1",
+        "intersection_mm3": 33.55239,
+        "blocked": true
+      },
+      {
+        "test": "Head captures pin 1",
+        "intersection_mm3": 33.55239,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Fixed leaf": {
+        "triangles": 1028,
+        "mesh_sha256": "4a3ec21faeceecdcc253ad410b4476b7d4760af33277ca55b84033a6bc621fa8",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 1770.40582,
+        "bounds_mm": [
+          -17.0,
+          -4.5,
+          0.0,
+          4.5,
+          4.5,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Moving leaf": {
+        "triangles": 526,
+        "mesh_sha256": "d3fc5308c407f92e653f89c236a032410a7e544f8c48aabd34e718ee581ec907",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 1395.60292,
+        "bounds_mm": [
+          -4.5,
+          -4.5,
+          0.0,
+          17.0,
+          4.5,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Headed pin": {
+        "triangles": 764,
+        "mesh_sha256": "78c16bea85605c6c243ed599559bafd6d26b780f93b10ad91be3a88a3b767124",
+        "min_face_mm2": 0.007551680362681168,
+        "volume_mm3": 565.77063,
+        "bounds_mm": [
+          -4.0,
+          -4.0,
+          -2.0,
+          4.0,
+          4.0,
+          24.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-010": {
+    "travel": [
+      {
+        "stage": "Install Headed pin",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": []
+      },
+      {
+        "stage": "Between hard stops",
+        "type": "operation",
+        "samples": 39,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Stop at -2 degrees",
+        "intersection_mm3": 3.343616,
+        "blocked": true
+      },
+      {
+        "test": "Stop at 77 degrees",
+        "intersection_mm3": 3.343616,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Fixed leaf": {
+        "triangles": 1612,
+        "mesh_sha256": "2ecaf656f14a68e2052538e92b6421a572f45f3652c46b66a5cbb656fee5803f",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 2673.92001,
+        "bounds_mm": [
+          -17.0,
+          -12.0,
+          -8.0,
+          12.0,
+          12.0,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Moving leaf": {
+        "triangles": 558,
+        "mesh_sha256": "c0ba343a88a994272188cfb792277c140586b3b49a0aea7f6eb5eada3def9e1c",
+        "min_face_mm2": 0.0015209034910519392,
+        "volume_mm3": 1432.40292,
+        "bounds_mm": [
+          -4.5,
+          -4.5,
+          -5.0,
+          17.0,
+          4.5,
+          22.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Headed pin": {
+        "triangles": 1020,
+        "mesh_sha256": "ec0d94709223878cbde991ebc06e66cfaff8e5e87af41ea3a9e3aea69275c8db",
+        "min_face_mm2": 0.002496746151223306,
+        "volume_mm3": 514.03954,
+        "bounds_mm": [
+          -3.5999999046325684,
+          -3.5999999046325684,
+          -4.699999809265137,
+          3.5999999046325684,
+          3.5999999046325684,
+          24.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Removable clip": {
+        "triangles": 420,
+        "mesh_sha256": "01ab8884aa1fd0bc83cc6199d794243ac1b3371ee385c8030ae1abcd27b85cb5",
+        "min_face_mm2": 0.0015982015584938836,
+        "volume_mm3": 30.43998,
+        "bounds_mm": [
+          -3.5,
+          -3.5,
+          -3.5999999046325684,
+          3.2655632495880127,
+          3.5,
+          -2.4000000953674316
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G02-011": {
+    "travel": [
+      {
+        "stage": "Install Lid leaf",
+        "type": "assembly",
+        "samples": 17,
+        "contacts": [
+          {
+            "pair": [
+              "Intermediate link",
+              "Lid leaf"
+            ],
+            "peak_mm3": 13.29521,
+            "at_fraction": 0.8125,
+            "intentional_elastic": true
+          }
+        ]
+      },
+      {
+        "stage": "First axis then second axis",
+        "type": "operation",
+        "samples": 49,
+        "contacts": []
+      }
+    ],
+    "retention": [
+      {
+        "test": "Folding the lid first hits the rim",
+        "intersection_mm3": 81.764502,
+        "blocked": true
+      }
+    ],
+    "variants": {
+      "Master": {}
+    },
+    "master_meshes": {
+      "Frame": {
+        "triangles": 768,
+        "mesh_sha256": "c585bcbb2818cf043a4cc58102b02e0d3abba3727a3d75874dbe1e7ad8c642af",
+        "min_face_mm2": 0.0061168357518113226,
+        "volume_mm3": 1904.5556,
+        "bounds_mm": [
+          -17.0,
+          -4.0,
+          -6.0,
+          27.0,
+          12.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Intermediate link": {
+        "triangles": 940,
+        "mesh_sha256": "47fec75a0e87232d9eaaaabaed73050f6f123ad6150211512b387f0070810bed",
+        "min_face_mm2": 0.003949533430301244,
+        "volume_mm3": 1113.38671,
+        "bounds_mm": [
+          -3.6154611110687256,
+          -4.0,
+          -1.0,
+          20.0,
+          4.0,
+          13.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      },
+      "Lid leaf": {
+        "triangles": 402,
+        "mesh_sha256": "b950bdfe57e1d1cc377abc05d53b5e35d3522126f299426fd5b1855c3b2820da",
+        "min_face_mm2": 0.00046909103969028365,
+        "volume_mm3": 504.77827,
+        "bounds_mm": [
+          12.384538650512695,
+          -4.0,
+          5.0,
+          34.0,
+          4.0,
+          11.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

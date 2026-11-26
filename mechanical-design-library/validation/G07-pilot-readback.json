@@ -1,0 +1,35 @@
+{
+  "file": "G07-ratchets-detents-and-indexing.blend",
+  "sha256": "161ed4a9a069409a278225ec2f3b4d62e0797d7a5a3e7476228c71fe3690c4e9",
+  "opening_scene": "00 \u00b7 Ratchets, detents and indexing",
+  "phase": "pilot",
+  "self_contained": true,
+  "patterns": {
+    "G07-001": {
+      "Rack": {
+        "faces": 52,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 972.0
+      },
+      "Pivoted pawl": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 76.15112
+      },
+      "Pivot stand": {
+        "faces": 272,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 101.79901
+      }
+    }
+  },
+  "clean_append": {
+    "G07-001 MASTER": 3
+  }
+}

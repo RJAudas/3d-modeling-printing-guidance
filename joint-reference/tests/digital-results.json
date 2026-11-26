@@ -1,0 +1,3975 @@
+{
+  "intersection_reporting_mm3": 0.0001,
+  "examples": {
+    "J01": {
+      "motion": [
+        {
+          "part": "Rail",
+          "start": [
+            0,
+            0,
+            28
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Receiver": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            -1,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 82.717442
+        },
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": false,
+          "overlap_mm3": 0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Rail": {
+              "triangles": 28,
+              "mesh_sha256": "61706c436bf47757509e445dc83fececa9a816e75565b6004475808d8c236b0f",
+              "min_face_mm2": 8.399999618530273,
+              "volume_mm3": 2222.40001,
+              "bounds_mm": [
+                -8.0,
+                -4.0,
+                0.0,
+                8.0,
+                4.400000095367432,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 36,
+              "mesh_sha256": "155a2892ae790e31f84e1f0047093c0c9d58eae8440edd76ab03da976c4cc439",
+              "min_face_mm2": 5.026614695025149,
+              "volume_mm3": 3192.2802,
+              "bounds_mm": [
+                -9.0,
+                0.0,
+                0.0,
+                9.0,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        },
+        "Stopped rail": {
+          "meshes": {
+            "Rail": {
+              "triangles": 28,
+              "mesh_sha256": "61706c436bf47757509e445dc83fececa9a816e75565b6004475808d8c236b0f",
+              "min_face_mm2": 8.399999618530273,
+              "volume_mm3": 2222.40001,
+              "bounds_mm": [
+                -8.0,
+                -4.0,
+                0.0,
+                8.0,
+                4.400000095367432,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 36,
+              "mesh_sha256": "8870fdc8985aaf262f8e13bfbc30a6ac9ab6e707b00c9430c70620fdf293d72f",
+              "min_face_mm2": 5.026614695025149,
+              "volume_mm3": 3678.2802,
+              "bounds_mm": [
+                -9.0,
+                0.0,
+                -3.0,
+                9.0,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        },
+        "Right angle corner": {
+          "meshes": {
+            "Rail": {
+              "triangles": 28,
+              "mesh_sha256": "bc5010154d88f3aa1c54b4eb694865775e8251d2e4de7191e5e6f2580e5bb890",
+              "min_face_mm2": 9.239999780654898,
+              "volume_mm3": 3182.40001,
+              "bounds_mm": [
+                -4.400000095367432,
+                -13.0,
+                0.0,
+                4.400000095367432,
+                4.400000095367432,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 36,
+              "mesh_sha256": "8870fdc8985aaf262f8e13bfbc30a6ac9ab6e707b00c9430c70620fdf293d72f",
+              "min_face_mm2": 5.026614695025149,
+              "volume_mm3": 3678.2802,
+              "bounds_mm": [
+                -9.0,
+                0.0,
+                -3.0,
+                9.0,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Rail",
+        "feature": "rail neck",
+        "ray_start_mm": [
+          -12,
+          0.1,
+          12
+        ],
+        "ray_end_mm": [
+          12,
+          0.1,
+          12
+        ],
+        "material_intervals_mm": [
+          4.30455
+        ]
+      }
+    },
+    "J02": {
+      "motion": [
+        {
+          "part": "Rail",
+          "start": [
+            0,
+            0,
+            28
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Receiver": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            -1,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 95.720624
+        },
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": true,
+          "overlap_mm3": 37.71625
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Rail": {
+              "triangles": 28,
+              "mesh_sha256": "1959063295f2d91ebaa8ad734f98d9421b0caef64a19c6d48ae66e5e2641015c",
+              "min_face_mm2": 8.399999618530273,
+              "volume_mm3": 2339.08801,
+              "bounds_mm": [
+                -8.0,
+                -4.0,
+                0.0,
+                8.0,
+                4.400000095367432,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 48,
+              "mesh_sha256": "610cb7e0e001f000c2362039a6c6c8b3918e4aa082d65060dab0e5c9bdeb570c",
+              "min_face_mm2": 0.010908329723278598,
+              "volume_mm3": 3557.61314,
+              "bounds_mm": [
+                -9.0,
+                0.0,
+                -3.0,
+                9.0,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Rail",
+        "feature": "narrow-end neck",
+        "ray_start_mm": [
+          -12,
+          0.1,
+          1
+        ],
+        "ray_end_mm": [
+          12,
+          0.1,
+          1
+        ],
+        "material_intervals_mm": [
+          4.38182
+        ]
+      }
+    },
+    "J03": {
+      "motion": [
+        {
+          "part": "Rail",
+          "start": [
+            0,
+            0,
+            28
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Receiver": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            -1,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 119.32
+        },
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": false,
+          "overlap_mm3": 0.0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Rail": {
+              "triangles": 44,
+              "mesh_sha256": "b83173550d22be3c5eabc4ee1a1602c8213a4ea93f8e81827cda25cbb29e2baa",
+              "min_face_mm2": 3.125,
+              "volume_mm3": 2268.0,
+              "bounds_mm": [
+                -8.0,
+                -4.0,
+                0.0,
+                8.0,
+                4.5,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 318,
+              "mesh_sha256": "ad1a7e8fe7720bf02fe9dec6a21f598df0d58546a4d24b3edd87dc7e0a0f64b0",
+              "min_face_mm2": 0.0005821135215455797,
+              "volume_mm3": 3128.28726,
+              "bounds_mm": [
+                -9.0,
+                0.0,
+                0.0,
+                9.0,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Rail",
+        "feature": "T stem",
+        "ray_start_mm": [
+          -12,
+          1,
+          12
+        ],
+        "ray_end_mm": [
+          12,
+          1,
+          12
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    },
+    "J04": {
+      "motion": [
+        {
+          "part": "Rail",
+          "start": [
+            0,
+            0,
+            28
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Receiver": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            -1,
+            0
+          ],
+          "blocked": false,
+          "overlap_mm3": 0
+        },
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": false,
+          "overlap_mm3": 0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Rail": {
+              "triangles": 50,
+              "mesh_sha256": "ed741c18a22230b92dd4b991c2f1db52e4142ce4329f1eb42d1e9e4098fb68f8",
+              "min_face_mm2": 0.084153078683741,
+              "volume_mm3": 2108.16,
+              "bounds_mm": [
+                -8.0,
+                -4.0,
+                0.0,
+                8.0,
+                4.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 48,
+              "mesh_sha256": "00a2a3903d5320d73e99509f5f58d572b95b164299acd28120318207fa1d8424",
+              "min_face_mm2": 0.6001336011502204,
+              "volume_mm3": 3308.07134,
+              "bounds_mm": [
+                -9.0,
+                0.0,
+                0.0,
+                9.0,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        },
+        "Captive bottom": {
+          "meshes": {
+            "Panel edge": {
+              "triangles": 12,
+              "mesh_sha256": "c0b3c2d79aa444c2ad5836353157d154a1454de047eb56f852145aaae987f000",
+              "min_face_mm2": 58.0,
+              "volume_mm3": 9744.0,
+              "bounds_mm": [
+                -42.0,
+                -29.0,
+                5.0,
+                42.0,
+                29.0,
+                7.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Grooved back": {
+              "triangles": 130,
+              "mesh_sha256": "97911e064800e3a7a72d5e5e979b993be64e84c52ad6d8e6c71514db6bcc07ef",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19344.01236,
+              "bounds_mm": [
+                -48.0,
+                27.0,
+                0.0,
+                48.0,
+                34.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Receiver",
+        "feature": "groove backing",
+        "ray_start_mm": [
+          0,
+          3,
+          12
+        ],
+        "ray_end_mm": [
+          0,
+          11,
+          12
+        ],
+        "material_intervals_mm": [
+          5.0
+        ]
+      }
+    },
+    "J05": {
+      "motion": [
+        {
+          "part": "Rail",
+          "start": [
+            0,
+            0,
+            28
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Receiver": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            -1,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 69.447606
+        },
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": false,
+          "overlap_mm3": 0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Rail": {
+              "triangles": 240,
+              "mesh_sha256": "89e7b9e4bfb7b68ea68fa71704b3954ea6555891508ce5cb28fb0266ee8e1233",
+              "min_face_mm2": 0.004833077396824592,
+              "volume_mm3": 2369.38049,
+              "bounds_mm": [
+                -8.0,
+                -4.0,
+                0.0,
+                8.0,
+                7.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 358,
+              "mesh_sha256": "6bc30f02dbc2d183cfbebd6882155b1da51675e825ea0897a1a726efa7561c30",
+              "min_face_mm2": 0.05179541283740983,
+              "volume_mm3": 3043.304,
+              "bounds_mm": [
+                -9.0,
+                0.0,
+                0.0,
+                9.0,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Rail",
+        "feature": "bulb neck",
+        "ray_start_mm": [
+          -10,
+          0.1,
+          10
+        ],
+        "ray_end_mm": [
+          10,
+          0.1,
+          10
+        ],
+        "material_intervals_mm": [
+          3.38
+        ]
+      }
+    },
+    "J06": {
+      "motion": [
+        {
+          "part": "Stud",
+          "start": [
+            -10,
+            0,
+            -9
+          ],
+          "end": [
+            -10,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Pass head through entry",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Plate": 0.0
+          }
+        },
+        {
+          "part": "Stud",
+          "start": [
+            -10,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Slide to closed slot end",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Plate": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Stud",
+          "against": "Plate",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": true,
+          "overlap_mm3": 28.61917
+        },
+        {
+          "part": "Stud",
+          "against": "Plate",
+          "delta_mm": [
+            1,
+            0,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 15.818559
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Stud": {
+              "triangles": 524,
+              "mesh_sha256": "f0a974dbf9c771dee1d9ffe82f3396083c15cf23115d7256fbc37cf7e7cdadfa",
+              "min_face_mm2": 0.005772309016215615,
+              "volume_mm3": 355.10052,
+              "bounds_mm": [
+                -4.0,
+                -4.0,
+                -3.0,
+                4.0,
+                4.0,
+                7.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Plate": {
+              "triangles": 368,
+              "mesh_sha256": "8f72606a40c934afa07714d4b6b9f3d03236fec41b426a4cdf25fdd7b9c34ae0",
+              "min_face_mm2": 0.024365584729082457,
+              "volume_mm3": 907.33854,
+              "bounds_mm": [
+                -16.0,
+                -7.0,
+                1.0,
+                6.0,
+                7.0,
+                5.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0.0
+        }
+      },
+      "section_sample": {
+        "component": "Stud",
+        "feature": "stud stem",
+        "ray_start_mm": [
+          -6,
+          0,
+          3
+        ],
+        "ray_end_mm": [
+          6,
+          0,
+          3
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    },
+    "J07": {
+      "motion": [
+        {
+          "part": "Rail",
+          "start": [
+            0,
+            0,
+            28
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [
+            "Receiver"
+          ],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Receiver": 21.77125
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 11.92125
+        },
+        {
+          "part": "Rail",
+          "against": "Receiver",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": true,
+          "overlap_mm3": 29.275
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Rail": {
+              "triangles": 108,
+              "mesh_sha256": "9e87dfc7379f7d903a430eb273abc1db970d7f957cbe861a519c1068d563e7aa",
+              "min_face_mm2": 0.1071428656578064,
+              "volume_mm3": 2757.24002,
+              "bounds_mm": [
+                -8.0,
+                -9.5,
+                0.0,
+                18.5,
+                4.400000095367432,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 90,
+              "mesh_sha256": "857349ddc8f89a0db46b33efc21350d3fa59bab5c6c81a29ce3876cf082b0870",
+              "min_face_mm2": 0.2200000286102295,
+              "volume_mm3": 4047.68419,
+              "bounds_mm": [
+                -9.0,
+                0.0,
+                -3.0,
+                18.5,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        },
+        "Shielded catch": {
+          "meshes": {
+            "Rail": {
+              "triangles": 108,
+              "mesh_sha256": "9e87dfc7379f7d903a430eb273abc1db970d7f957cbe861a519c1068d563e7aa",
+              "min_face_mm2": 0.1071428656578064,
+              "volume_mm3": 2757.24002,
+              "bounds_mm": [
+                -8.0,
+                -9.5,
+                0.0,
+                18.5,
+                4.400000095367432,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Receiver": {
+              "triangles": 162,
+              "mesh_sha256": "1a15250fce3af315c8d3f45102e7f2cc9115efe41a44367bbe41c35f8eef682e",
+              "min_face_mm2": 0.010000028610193112,
+              "volume_mm3": 4488.47226,
+              "bounds_mm": [
+                -9.0,
+                -4.5,
+                -3.0,
+                18.5,
+                9.0,
+                24.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Rail",
+        "feature": "latch shank",
+        "ray_start_mm": [
+          13.5,
+          -6,
+          14
+        ],
+        "ray_end_mm": [
+          13.5,
+          6,
+          14
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    },
+    "J08": {
+      "motion": [
+        {
+          "part": "Clip",
+          "start": [
+            0,
+            0,
+            -18
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [
+            "Keeper"
+          ],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Keeper": 22.260703
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Clip",
+          "against": "Keeper",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": true,
+          "overlap_mm3": 11.92125
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Clip": {
+              "triangles": 50,
+              "mesh_sha256": "d29351bece4bcf648af6295dcc8e2dde23c2de468e402e5d9b9fe0f2be7f9b79",
+              "min_face_mm2": 0.8000001907348633,
+              "volume_mm3": 528.84,
+              "bounds_mm": [
+                -8.0,
+                -5.0,
+                -3.0,
+                3.5,
+                5.0,
+                13.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Keeper": {
+              "triangles": 36,
+              "mesh_sha256": "604d3298e2d257ff892806665fc96faded1b083e2da32563769806bc1f44a7d1",
+              "min_face_mm2": 0.5499999523162842,
+              "volume_mm3": 394.0,
+              "bounds_mm": [
+                1.5,
+                -5.0,
+                0.0,
+                6.0,
+                5.0,
+                14.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        },
+        "Release travel illustration": {
+          "meshes": {
+            "Clip": {
+              "triangles": 96,
+              "mesh_sha256": "c1619a74c5e50bc89787b98ea9a0c2d6fc802a8bebca514f47212f00b110b63c",
+              "min_face_mm2": 0.03231557017670639,
+              "volume_mm3": 531.69421,
+              "bounds_mm": [
+                -8.0,
+                -5.0,
+                -3.0,
+                3.0,
+                5.0,
+                13.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Keeper": {
+              "triangles": 36,
+              "mesh_sha256": "604d3298e2d257ff892806665fc96faded1b083e2da32563769806bc1f44a7d1",
+              "min_face_mm2": 0.5499999523162842,
+              "volume_mm3": 394.0,
+              "bounds_mm": [
+                1.5,
+                -5.0,
+                0.0,
+                6.0,
+                5.0,
+                14.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        },
+        "Shielded catch": {
+          "meshes": {
+            "Clip": {
+              "triangles": 50,
+              "mesh_sha256": "d29351bece4bcf648af6295dcc8e2dde23c2de468e402e5d9b9fe0f2be7f9b79",
+              "min_face_mm2": 0.8000001907348633,
+              "volume_mm3": 528.84,
+              "bounds_mm": [
+                -8.0,
+                -5.0,
+                -3.0,
+                3.5,
+                5.0,
+                13.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Keeper": {
+              "triangles": 74,
+              "mesh_sha256": "c240786517ec476706cc5c40609fae7c0deeb733e79cc121a860582bf4d14853",
+              "min_face_mm2": 0.2559997406006005,
+              "volume_mm3": 851.11998,
+              "bounds_mm": [
+                -3.0,
+                -5.0,
+                0.0,
+                6.0,
+                5.0,
+                16.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Clip",
+        "feature": "beam shank",
+        "ray_start_mm": [
+          -6,
+          0,
+          5
+        ],
+        "ray_end_mm": [
+          6,
+          0,
+          5
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    },
+    "J09": {
+      "motion": [
+        {
+          "part": "Spring slider",
+          "start": [
+            -30,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [
+            "Track"
+          ],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Track": 7.862319
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Spring slider",
+          "against": "Track",
+          "delta_mm": [
+            -1,
+            0,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 3.198354
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Spring slider": {
+              "triangles": 452,
+              "mesh_sha256": "62dda66e7014e5db3fc8687f0ebee9670ea8e3e2b5b3627b6a5f9f3853a57c82",
+              "min_face_mm2": 0.006632641893225389,
+              "volume_mm3": 548.54814,
+              "bounds_mm": [
+                -14.0,
+                -9.0,
+                -0.20000000298023224,
+                11.0,
+                1.2000000476837158,
+                4.199999809265137
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Track": {
+              "triangles": 222,
+              "mesh_sha256": "8d71460f77f6cc7e91a46f181900a3a2c6e775f20a10b6ad77b23163c2178904",
+              "min_face_mm2": 0.012651220012890832,
+              "volume_mm3": 972.13768,
+              "bounds_mm": [
+                -14.0,
+                0.0,
+                -1.0,
+                14.0,
+                5.0,
+                6.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0.0
+        }
+      },
+      "section_sample": {
+        "component": "Spring slider",
+        "feature": "compliant strip",
+        "ray_start_mm": [
+          3,
+          -5,
+          2
+        ],
+        "ray_end_mm": [
+          3,
+          3,
+          2
+        ],
+        "material_intervals_mm": [
+          3.0
+        ]
+      }
+    },
+    "J10": {
+      "motion": [
+        {
+          "part": "Plug",
+          "start": [
+            0,
+            0,
+            16
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            -60,
+            -60
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Insert lugs",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Socket": 0.0
+          }
+        },
+        {
+          "part": "Plug",
+          "start": [
+            0,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            -60,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Turn 60 degrees to stop",
+          "samples": 121,
+          "peak_overlap_mm3": {
+            "Socket": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Plug",
+          "against": "Socket",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 8.403728
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Plug": {
+              "triangles": 1700,
+              "mesh_sha256": "ec74e44e15cb42b7b29b4a8fb5d3ae00c838c2f434ea841fc8b2db8ca6e3b951",
+              "min_face_mm2": 0.015998581135353466,
+              "volume_mm3": 4890.67989,
+              "bounds_mm": [
+                -11.0,
+                -10.399999618530273,
+                -4.0,
+                11.0,
+                10.399999618530273,
+                16.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Socket": {
+              "triangles": 3132,
+              "mesh_sha256": "8ddaf2cbbc2406ad7c8a2b9a62d38afb6cd027672733bede7d4bd4390dedb75c",
+              "min_face_mm2": 2.0241986931068823e-07,
+              "volume_mm3": 3363.3134,
+              "bounds_mm": [
+                -13.0,
+                -13.0,
+                0.0,
+                13.0,
+                13.0,
+                13.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Plug",
+        "feature": "lug height",
+        "ray_start_mm": [
+          9.4,
+          0.9,
+          1
+        ],
+        "ray_end_mm": [
+          9.4,
+          0.9,
+          7
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    },
+    "J11": {
+      "motion": [
+        {
+          "part": "Cap",
+          "start": [
+            0,
+            0,
+            15
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [
+            "Body"
+          ],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Body": 70.757857
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Cap",
+          "against": "Body",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 45.976227
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Cap": {
+              "triangles": 1148,
+              "mesh_sha256": "8b2393cad86de40424369b7cc1c8b02aa9e01e81825b36b8e25a75cb4811be77",
+              "min_face_mm2": 0.038230645384317086,
+              "volume_mm3": 1920.25101,
+              "bounds_mm": [
+                -11.199999809265137,
+                -11.199999809265137,
+                3.0,
+                11.199999809265137,
+                11.199999809265137,
+                14.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Body": {
+              "triangles": 764,
+              "mesh_sha256": "76ce4ae7a1eca06ac872d95eb0878dbd012445d870910ccab0e8c5eca2c92c77",
+              "min_face_mm2": 0.038230645384317086,
+              "volume_mm3": 3124.53082,
+              "bounds_mm": [
+                -9.800000190734863,
+                -9.800000190734863,
+                0.0,
+                9.800000190734863,
+                9.800000190734863,
+                12.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0.0
+        },
+        "Relieved skirt": {
+          "meshes": {
+            "Cap": {
+              "triangles": 1252,
+              "mesh_sha256": "5105bfaf50a50a2ae430171267355a56f91e9fe37382712fa0d5600fcac92be5",
+              "min_face_mm2": 0.02145295847370221,
+              "volume_mm3": 1854.22387,
+              "bounds_mm": [
+                -11.199999809265137,
+                -11.199999809265137,
+                3.0,
+                11.199999809265137,
+                11.199999809265137,
+                14.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Body": {
+              "triangles": 764,
+              "mesh_sha256": "76ce4ae7a1eca06ac872d95eb0878dbd012445d870910ccab0e8c5eca2c92c77",
+              "min_face_mm2": 0.038230645384317086,
+              "volume_mm3": 3124.53082,
+              "bounds_mm": [
+                -9.800000190734863,
+                -9.800000190734863,
+                0.0,
+                9.800000190734863,
+                9.800000190734863,
+                12.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0.0
+        }
+      },
+      "section_sample": {
+        "component": "Cap",
+        "feature": "skirt at bead",
+        "ray_start_mm": [
+          0,
+          -12,
+          7
+        ],
+        "ray_end_mm": [
+          0,
+          -8,
+          7
+        ],
+        "material_intervals_mm": [
+          1.4
+        ]
+      }
+    },
+    "J12": {
+      "motion": [
+        {
+          "part": "Lid rim",
+          "start": [
+            0,
+            0,
+            18
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [
+            "Wall rim"
+          ],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Wall rim": 89.042812
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Lid rim",
+          "against": "Wall rim",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 47.685
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Wall rim": {
+              "triangles": 256,
+              "mesh_sha256": "3786439453cce3b66a14f97f029d267d97739bfa47e4d4e220d30afad8dfcfd2",
+              "min_face_mm2": 0.5,
+              "volume_mm3": 1701.35999,
+              "bounds_mm": [
+                -16.5,
+                -13.5,
+                -3.0,
+                16.5,
+                13.5,
+                13.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Lid rim": {
+              "triangles": 96,
+              "mesh_sha256": "92a220a294efb48d30e66c84b900a3e6435f62f9474184506024293f937588c0",
+              "min_face_mm2": 2.749999761581421,
+              "volume_mm3": 1003.19993,
+              "bounds_mm": [
+                -19.0,
+                -16.0,
+                6.800000190734863,
+                19.0,
+                16.0,
+                10.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Wall rim",
+        "feature": "right hook shank",
+        "ray_start_mm": [
+          9,
+          0,
+          5
+        ],
+        "ray_end_mm": [
+          18,
+          0,
+          5
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    },
+    "J13": {
+      "motion": [
+        {
+          "part": "Pivot leaf",
+          "start": [
+            0,
+            0,
+            14
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [
+            "Socket leaf"
+          ],
+          "label": "Press into throat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Socket leaf": 23.019696
+          }
+        },
+        {
+          "part": "Pivot leaf",
+          "start": [
+            0,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            -90
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Open",
+          "samples": 181,
+          "peak_overlap_mm3": {
+            "Socket leaf": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Pivot leaf",
+          "against": "Socket leaf",
+          "delta_mm": [
+            0,
+            1,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 5.627781
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Pivot leaf": {
+              "triangles": 412,
+              "mesh_sha256": "0c77fef195448a2ae7071000245fc4494ac73014216784c5124a405a615303f2",
+              "min_face_mm2": 0.004247802461918582,
+              "volume_mm3": 857.33088,
+              "bounds_mm": [
+                -3.0,
+                -8.0,
+                -3.0,
+                14.0,
+                8.0,
+                3.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Socket leaf": {
+              "triangles": 412,
+              "mesh_sha256": "fd617cb819dad8dde34c5eaa7a8671a728759a9c9ceca83d2907a2b47de6e750",
+              "min_face_mm2": 0.0032445174927744347,
+              "volume_mm3": 455.00623,
+              "bounds_mm": [
+                -12.0,
+                -5.0,
+                -4.5,
+                4.5,
+                5.0,
+                3.8015904426574707
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0.0
+        }
+      },
+      "section_sample": {
+        "component": "Socket leaf",
+        "feature": "barrel backing",
+        "ray_start_mm": [
+          0,
+          0,
+          -6
+        ],
+        "ray_end_mm": [
+          0,
+          0,
+          -1
+        ],
+        "material_intervals_mm": [
+          1.49638
+        ]
+      }
+    },
+    "J14": {
+      "motion": [
+        {
+          "part": "Keeper",
+          "start": [
+            0,
+            0,
+            17
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [
+            "Clip"
+          ],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Clip": 22.043613
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Keeper",
+          "against": "Clip",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 11.92125
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Clip": {
+              "triangles": 84,
+              "mesh_sha256": "b716e368fc367570e06aa4554ad6a69171b861cfd3fa247a64aac090360e0fb2",
+              "min_face_mm2": 0.0899999147653574,
+              "volume_mm3": 638.34,
+              "bounds_mm": [
+                -8.0,
+                -5.0,
+                -3.0,
+                6.0,
+                5.0,
+                13.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Keeper": {
+              "triangles": 42,
+              "mesh_sha256": "08f54028fadeaf88043474b52175ede3f116c6f4a0c93a6e074402d5dc65a520",
+              "min_face_mm2": 0.09999990463256836,
+              "volume_mm3": 464.0,
+              "bounds_mm": [
+                1.5,
+                -5.0,
+                0.0,
+                7.0,
+                5.0,
+                14.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Clip",
+        "feature": "release beam",
+        "ray_start_mm": [
+          -5,
+          0,
+          5
+        ],
+        "ray_end_mm": [
+          5,
+          0,
+          5
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    },
+    "J15": {
+      "motion": [
+        {
+          "part": "Tenon",
+          "start": [
+            -14,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Mortise": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Tenon",
+          "against": "Mortise",
+          "delta_mm": [
+            -2,
+            0,
+            0
+          ],
+          "blocked": false,
+          "overlap_mm3": 0
+        },
+        {
+          "part": "Tenon",
+          "against": "Mortise",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 28.0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Tenon": {
+              "triangles": 28,
+              "mesh_sha256": "6ab5909123088e978ecaa7d7e622dc8fc001d9efd6ca2757381f55aa0fe7d042",
+              "min_face_mm2": 3.6000001430511475,
+              "volume_mm3": 1512.0,
+              "bounds_mm": [
+                -12.0,
+                -4.0,
+                0.0,
+                5.0,
+                4.0,
+                14.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Mortise": {
+              "triangles": 36,
+              "mesh_sha256": "2e07ba5b35bad63fd780443fcf6fc5671161c89c57c5f8b031f22c2e561c2364",
+              "min_face_mm2": 3.6000001430511475,
+              "volume_mm3": 2072.0,
+              "bounds_mm": [
+                0.0,
+                -10.0,
+                0.0,
+                8.0,
+                10.0,
+                14.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Tenon",
+        "feature": "tab width",
+        "ray_start_mm": [
+          3,
+          -6,
+          7
+        ],
+        "ray_end_mm": [
+          3,
+          6,
+          7
+        ],
+        "material_intervals_mm": [
+          5.6
+        ]
+      }
+    },
+    "J16": {
+      "motion": [
+        {
+          "part": "End",
+          "start": [
+            -14,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Side": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "End",
+          "against": "Side",
+          "delta_mm": [
+            -2,
+            0,
+            0
+          ],
+          "blocked": false,
+          "overlap_mm3": 0.0
+        },
+        {
+          "part": "End",
+          "against": "Side",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 32.0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "End": {
+              "triangles": 52,
+              "mesh_sha256": "28c8ca5bf3f88c5e5c3071dd6c27b5eee20a04b40b69438d99842f76b066eccb",
+              "min_face_mm2": 8.0,
+              "volume_mm3": 832.0,
+              "bounds_mm": [
+                -12.0,
+                -4.0,
+                0.0,
+                0.0,
+                0.0,
+                20.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Side": {
+              "triangles": 44,
+              "mesh_sha256": "5cb3e40f69b9bebda339594b486bce46b571e267fb8ffbe2ace6970ab9bf1be6",
+              "min_face_mm2": 8.0,
+              "volume_mm3": 1088.0,
+              "bounds_mm": [
+                -4.0,
+                -4.0,
+                0.0,
+                0.0,
+                12.0,
+                20.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "End",
+        "feature": "finger thickness along Y",
+        "ray_start_mm": [
+          -2,
+          -5,
+          2
+        ],
+        "ray_end_mm": [
+          -2,
+          1,
+          2
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    },
+    "J17": {
+      "motion": [
+        {
+          "part": "Lobed panel",
+          "start": [
+            0,
+            0,
+            9
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Pocket panel": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Lobed panel",
+          "against": "Pocket panel",
+          "delta_mm": [
+            -1,
+            0,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 17.474913
+        },
+        {
+          "part": "Lobed panel",
+          "against": "Pocket panel",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": false,
+          "overlap_mm3": 0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Lobed panel": {
+              "triangles": 248,
+              "mesh_sha256": "91126408837ff824c698cb671936a412ee2ba8bbe546abb574fd03e90f70ac5c",
+              "min_face_mm2": 0.0023686924014540978,
+              "volume_mm3": 1274.19517,
+              "bounds_mm": [
+                -13.0,
+                -8.0,
+                0.0,
+                7.800000190734863,
+                8.0,
+                5.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Pocket panel": {
+              "triangles": 240,
+              "mesh_sha256": "4aba7631643790e8d06ef5a0d4b029f83f3234454a18ef83441b94483b6512b0",
+              "min_face_mm2": 0.2429023370198422,
+              "volume_mm3": 885.80483,
+              "bounds_mm": [
+                0.0,
+                -8.0,
+                0.0,
+                14.0,
+                8.0,
+                5.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Lobed panel",
+        "feature": "puzzle neck",
+        "ray_start_mm": [
+          0.1,
+          -7,
+          2
+        ],
+        "ray_end_mm": [
+          0.1,
+          7,
+          2
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    },
+    "J18": {
+      "motion": [
+        {
+          "part": "Upper lap",
+          "start": [
+            0,
+            0,
+            10
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Lower lap": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Upper lap",
+          "against": "Lower lap",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": false,
+          "overlap_mm3": 0
+        },
+        {
+          "part": "Upper lap",
+          "against": "Lower lap",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": true,
+          "overlap_mm3": 70.0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Upper lap": {
+              "triangles": 20,
+              "mesh_sha256": "e66e2602bfc18221a0c0bf389ea7286fd58214397738abf4e99dc4253b2bd493",
+              "min_face_mm2": 2.0,
+              "volume_mm3": 920.0,
+              "bounds_mm": [
+                0.0,
+                -5.0,
+                0.0,
+                15.0,
+                5.0,
+                8.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Lower lap": {
+              "triangles": 32,
+              "mesh_sha256": "505549bfe732bad9293ef6f11811dad019e70402b2bebe21b8a0eadbe19057d7",
+              "min_face_mm2": 2.0,
+              "volume_mm3": 1400.0,
+              "bounds_mm": [
+                -14.0,
+                -5.0,
+                0.0,
+                7.0,
+                5.0,
+                8.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Lower lap",
+        "feature": "lower lap stock",
+        "ray_start_mm": [
+          3,
+          0,
+          -1
+        ],
+        "ray_end_mm": [
+          3,
+          0,
+          10
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    },
+    "J19": {
+      "motion": [
+        {
+          "part": "Key",
+          "start": [
+            0,
+            0,
+            9
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [],
+          "flex": [],
+          "label": "Seat",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Left": 0.0,
+            "Right": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Left",
+          "against": "Key",
+          "delta_mm": [
+            -1,
+            0,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 13.714286
+        },
+        {
+          "part": "Key",
+          "against": "Right",
+          "delta_mm": [
+            0,
+            0,
+            6
+          ],
+          "blocked": false,
+          "overlap_mm3": 0
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Key": {
+              "triangles": 20,
+              "mesh_sha256": "02593f9eaeb27ca156899555f9a8968e017f70bdc658be73ed22b8151d507586",
+              "min_face_mm2": 14.0,
+              "volume_mm3": 336.0,
+              "bounds_mm": [
+                -7.0,
+                -4.0,
+                2.0,
+                7.0,
+                4.0,
+                6.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Left": {
+              "triangles": 28,
+              "mesh_sha256": "a10c3a7221e0a1d4c31fe511bccdfa4bbf358672b8a34b3972150c9f4ea8c8b2",
+              "min_face_mm2": 4.0,
+              "volume_mm3": 1008.0,
+              "bounds_mm": [
+                -14.0,
+                -7.0,
+                0.0,
+                0.0,
+                7.0,
+                6.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Right": {
+              "triangles": 28,
+              "mesh_sha256": "eb44a1b5cfe41a421a8240d78b28331060b706ba42644140274e6cad9ae574cb",
+              "min_face_mm2": 4.0,
+              "volume_mm3": 1008.0,
+              "bounds_mm": [
+                0.0,
+                -7.0,
+                0.0,
+                14.0,
+                7.0,
+                6.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Key",
+        "feature": "bowtie waist",
+        "ray_start_mm": [
+          0,
+          -6,
+          4
+        ],
+        "ray_end_mm": [
+          0,
+          6,
+          4
+        ],
+        "material_intervals_mm": [
+          4.0
+        ]
+      }
+    },
+    "J20": {
+      "motion": [
+        {
+          "part": "Left",
+          "start": [
+            0,
+            0,
+            35
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back"
+          ],
+          "flex": [],
+          "label": "Lower first side",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 0.0,
+            "Back": 0.0
+          }
+        },
+        {
+          "part": "Floor",
+          "start": [
+            95,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back",
+            "Left"
+          ],
+          "flex": [],
+          "label": "Feed bottom from right",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 0.0,
+            "Back": 0.0,
+            "Left": 0.0
+          }
+        },
+        {
+          "part": "Right",
+          "start": [
+            0,
+            0,
+            35
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back",
+            "Left",
+            "Floor"
+          ],
+          "flex": [],
+          "label": "Lower final side over base",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 0.0,
+            "Back": 0.0,
+            "Left": 0.0,
+            "Floor": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Floor",
+          "against": "Right",
+          "delta_mm": [
+            2,
+            0,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 232.0
+        },
+        {
+          "part": "Floor",
+          "against": "Left",
+          "delta_mm": [
+            -2,
+            0,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 232.0
+        },
+        {
+          "part": "Floor",
+          "against": "Back",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 161.509091
+        },
+        {
+          "part": "Floor",
+          "against": "Front",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": true,
+          "overlap_mm3": 161.509091
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Front": {
+              "triangles": 130,
+              "mesh_sha256": "184c2e12194613a2090dd5e2357fb6d024656d449fa27a1cd12cc8080cfd0332",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19344.01236,
+              "bounds_mm": [
+                -48.0,
+                -34.0,
+                0.0,
+                48.0,
+                -27.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Back": {
+              "triangles": 130,
+              "mesh_sha256": "97911e064800e3a7a72d5e5e979b993be64e84c52ad6d8e6c71514db6bcc07ef",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19344.01236,
+              "bounds_mm": [
+                -48.0,
+                27.0,
+                0.0,
+                48.0,
+                34.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Left": {
+              "triangles": 76,
+              "mesh_sha256": "ceaf509ace14c2f918ae922f69e266711fe0906a5741f43650e17bad3d502837",
+              "min_face_mm2": 1.3500022888183594,
+              "volume_mm3": 11855.01803,
+              "bounds_mm": [
+                -47.400001525878906,
+                -31.399999618530273,
+                0.0,
+                -38.599998474121094,
+                31.399999618530273,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Floor": {
+              "triangles": 12,
+              "mesh_sha256": "c0b3c2d79aa444c2ad5836353157d154a1454de047eb56f852145aaae987f000",
+              "min_face_mm2": 58.0,
+              "volume_mm3": 9744.0,
+              "bounds_mm": [
+                -42.0,
+                -29.0,
+                5.0,
+                42.0,
+                29.0,
+                7.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Right": {
+              "triangles": 70,
+              "mesh_sha256": "72d0e140d3935059312532243c4a2d3b719f3a4802cdea3a0a57750d149eeb2c",
+              "min_face_mm2": 1.8677271522174124,
+              "volume_mm3": 11271.47713,
+              "bounds_mm": [
+                38.599998474121094,
+                -31.399999618530273,
+                0.0,
+                47.400001525878906,
+                31.399999618530273,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Floor",
+        "feature": "floor stock",
+        "ray_start_mm": [
+          0,
+          0,
+          0
+        ],
+        "ray_end_mm": [
+          0,
+          0,
+          12
+        ],
+        "material_intervals_mm": [
+          2.0
+        ]
+      }
+    },
+    "J21": {
+      "motion": [
+        {
+          "part": "Collar",
+          "start": [
+            0,
+            0,
+            40
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back",
+            "Left",
+            "Floor",
+            "Right"
+          ],
+          "flex": [
+            "Front",
+            "Back"
+          ],
+          "label": "Seat collar and clips",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 27.885714,
+            "Back": 27.885714,
+            "Left": 0.0,
+            "Floor": 0.0,
+            "Right": 0.0
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Left",
+          "against": "Collar",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 327.2
+        },
+        {
+          "part": "Right",
+          "against": "Collar",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 327.2
+        },
+        {
+          "part": "Collar",
+          "against": "Back",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 11.92125
+        },
+        {
+          "part": "Collar",
+          "against": "Front",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 11.92125
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Front": {
+              "triangles": 130,
+              "mesh_sha256": "184c2e12194613a2090dd5e2357fb6d024656d449fa27a1cd12cc8080cfd0332",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19344.01236,
+              "bounds_mm": [
+                -48.0,
+                -34.0,
+                0.0,
+                48.0,
+                -27.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Back": {
+              "triangles": 130,
+              "mesh_sha256": "97911e064800e3a7a72d5e5e979b993be64e84c52ad6d8e6c71514db6bcc07ef",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19344.01236,
+              "bounds_mm": [
+                -48.0,
+                27.0,
+                0.0,
+                48.0,
+                34.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Left": {
+              "triangles": 76,
+              "mesh_sha256": "ceaf509ace14c2f918ae922f69e266711fe0906a5741f43650e17bad3d502837",
+              "min_face_mm2": 1.3500022888183594,
+              "volume_mm3": 11855.01803,
+              "bounds_mm": [
+                -47.400001525878906,
+                -31.399999618530273,
+                0.0,
+                -38.599998474121094,
+                31.399999618530273,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Floor": {
+              "triangles": 12,
+              "mesh_sha256": "c0b3c2d79aa444c2ad5836353157d154a1454de047eb56f852145aaae987f000",
+              "min_face_mm2": 58.0,
+              "volume_mm3": 9744.0,
+              "bounds_mm": [
+                -42.0,
+                -29.0,
+                5.0,
+                42.0,
+                29.0,
+                7.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Right": {
+              "triangles": 70,
+              "mesh_sha256": "72d0e140d3935059312532243c4a2d3b719f3a4802cdea3a0a57750d149eeb2c",
+              "min_face_mm2": 1.8677271522174124,
+              "volume_mm3": 11271.47713,
+              "bounds_mm": [
+                38.599998474121094,
+                -31.399999618530273,
+                0.0,
+                47.400001525878906,
+                31.399999618530273,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Collar": {
+              "triangles": 678,
+              "mesh_sha256": "77e808f43cf1ec839f178d4e4830cefdc311c466f39d0c36db371610bb9f10e4",
+              "min_face_mm2": 0.002524237490433734,
+              "volume_mm3": 7562.06845,
+              "bounds_mm": [
+                -48.0,
+                -38.29999923706055,
+                19.0,
+                48.0,
+                42.5,
+                48.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "section_sample": {
+        "component": "Collar",
+        "feature": "back rim with clip bridge",
+        "ray_start_mm": [
+          0,
+          24,
+          34
+        ],
+        "ray_end_mm": [
+          0,
+          43,
+          34
+        ],
+        "material_intervals_mm": [
+          12.0
+        ]
+      }
+    },
+    "A01": {
+      "motion": [
+        {
+          "part": "Left",
+          "start": [
+            0,
+            0,
+            35
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back"
+          ],
+          "flex": [],
+          "label": "Lower first side",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 0.0,
+            "Back": 0.0
+          }
+        },
+        {
+          "part": "Floor",
+          "start": [
+            95,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back",
+            "Left"
+          ],
+          "flex": [],
+          "label": "Feed bottom from right",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 0.0,
+            "Back": 0.0,
+            "Left": 0.0
+          }
+        },
+        {
+          "part": "Right",
+          "start": [
+            0,
+            0,
+            35
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back",
+            "Left",
+            "Floor"
+          ],
+          "flex": [],
+          "label": "Lower final side over base",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 0.0,
+            "Back": 0.0,
+            "Left": 0.0,
+            "Floor": 0.0
+          }
+        },
+        {
+          "part": "Collar",
+          "start": [
+            0,
+            0,
+            40
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back",
+            "Left",
+            "Floor",
+            "Right"
+          ],
+          "flex": [
+            "Front",
+            "Back"
+          ],
+          "label": "Seat collar and clips",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 27.885714,
+            "Back": 27.885714,
+            "Left": 0.0,
+            "Floor": 0.0,
+            "Right": 0.0
+          }
+        },
+        {
+          "part": "Lid",
+          "start": [
+            0,
+            0,
+            20
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "against": [
+            "Front",
+            "Back",
+            "Left",
+            "Floor",
+            "Right",
+            "Collar"
+          ],
+          "flex": [
+            "Collar"
+          ],
+          "label": "Seat hinge and front catch",
+          "samples": 49,
+          "peak_overlap_mm3": {
+            "Front": 0.0,
+            "Back": 0.0,
+            "Left": 0.0,
+            "Floor": 0.0,
+            "Right": 0.0,
+            "Collar": 43.955521
+          }
+        },
+        {
+          "part": "Lid",
+          "start": [
+            0,
+            0,
+            0
+          ],
+          "end": [
+            0,
+            0,
+            0
+          ],
+          "angles": [
+            0,
+            -100
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "pivot": [
+            0,
+            38,
+            39
+          ],
+          "against": [
+            "Front",
+            "Back",
+            "Left",
+            "Floor",
+            "Right",
+            "Collar"
+          ],
+          "flex": [
+            "Collar"
+          ],
+          "label": "Release front catch and open",
+          "samples": 201,
+          "peak_overlap_mm3": {
+            "Front": 0.0,
+            "Back": 0.0,
+            "Left": 0.0,
+            "Floor": 0.0,
+            "Right": 0.0,
+            "Collar": 22.648238
+          }
+        }
+      ],
+      "retention_probes": [
+        {
+          "part": "Floor",
+          "against": "Right",
+          "delta_mm": [
+            2,
+            0,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 232.0
+        },
+        {
+          "part": "Floor",
+          "against": "Left",
+          "delta_mm": [
+            -2,
+            0,
+            0
+          ],
+          "blocked": true,
+          "overlap_mm3": 232.0
+        },
+        {
+          "part": "Floor",
+          "against": "Back",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 161.509091
+        },
+        {
+          "part": "Floor",
+          "against": "Front",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": true,
+          "overlap_mm3": 161.509091
+        },
+        {
+          "part": "Left",
+          "against": "Collar",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 327.2
+        },
+        {
+          "part": "Right",
+          "against": "Collar",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 327.2
+        },
+        {
+          "part": "Right",
+          "against": "Back",
+          "delta_mm": [
+            0,
+            0,
+            -1
+          ],
+          "blocked": true,
+          "overlap_mm3": 22.947727
+        },
+        {
+          "part": "Collar",
+          "against": "Back",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 11.92125
+        },
+        {
+          "part": "Collar",
+          "against": "Front",
+          "delta_mm": [
+            0,
+            0,
+            1
+          ],
+          "blocked": true,
+          "overlap_mm3": 11.92125
+        }
+      ],
+      "variants": {
+        "MASTER": {
+          "meshes": {
+            "Front": {
+              "triangles": 130,
+              "mesh_sha256": "184c2e12194613a2090dd5e2357fb6d024656d449fa27a1cd12cc8080cfd0332",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19344.01236,
+              "bounds_mm": [
+                -48.0,
+                -34.0,
+                0.0,
+                48.0,
+                -27.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Back": {
+              "triangles": 130,
+              "mesh_sha256": "97911e064800e3a7a72d5e5e979b993be64e84c52ad6d8e6c71514db6bcc07ef",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19344.01236,
+              "bounds_mm": [
+                -48.0,
+                27.0,
+                0.0,
+                48.0,
+                34.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Left": {
+              "triangles": 76,
+              "mesh_sha256": "ceaf509ace14c2f918ae922f69e266711fe0906a5741f43650e17bad3d502837",
+              "min_face_mm2": 1.3500022888183594,
+              "volume_mm3": 11855.01803,
+              "bounds_mm": [
+                -47.400001525878906,
+                -31.399999618530273,
+                0.0,
+                -38.599998474121094,
+                31.399999618530273,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Floor": {
+              "triangles": 12,
+              "mesh_sha256": "c0b3c2d79aa444c2ad5836353157d154a1454de047eb56f852145aaae987f000",
+              "min_face_mm2": 58.0,
+              "volume_mm3": 9744.0,
+              "bounds_mm": [
+                -42.0,
+                -29.0,
+                5.0,
+                42.0,
+                29.0,
+                7.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Right": {
+              "triangles": 70,
+              "mesh_sha256": "72d0e140d3935059312532243c4a2d3b719f3a4802cdea3a0a57750d149eeb2c",
+              "min_face_mm2": 1.8677271522174124,
+              "volume_mm3": 11271.47713,
+              "bounds_mm": [
+                38.599998474121094,
+                -31.399999618530273,
+                0.0,
+                47.400001525878906,
+                31.399999618530273,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Collar": {
+              "triangles": 678,
+              "mesh_sha256": "77e808f43cf1ec839f178d4e4830cefdc311c466f39d0c36db371610bb9f10e4",
+              "min_face_mm2": 0.002524237490433734,
+              "volume_mm3": 7562.06845,
+              "bounds_mm": [
+                -48.0,
+                -38.29999923706055,
+                19.0,
+                48.0,
+                42.5,
+                48.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Lid": {
+              "triangles": 952,
+              "mesh_sha256": "94206901292f7ca60714fbb3f1eddc1cfa17d25869482d9ab3e71b16209586a2",
+              "min_face_mm2": 0.004247953009326011,
+              "volume_mm3": 23051.16528,
+              "bounds_mm": [
+                -46.0,
+                -40.0,
+                35.0,
+                46.0,
+                41.0,
+                52.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        },
+        "Interchangeable relief": {
+          "meshes": {
+            "Front": {
+              "triangles": 154,
+              "mesh_sha256": "deb6dd603c6d0f7d8a08b51bd9d1eb75d875fb58fafd69bd039166a1883ca8aa",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19572.01236,
+              "bounds_mm": [
+                -48.0,
+                -36.0,
+                0.0,
+                48.0,
+                -27.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Back": {
+              "triangles": 130,
+              "mesh_sha256": "97911e064800e3a7a72d5e5e979b993be64e84c52ad6d8e6c71514db6bcc07ef",
+              "min_face_mm2": 0.12278338379562727,
+              "volume_mm3": 19344.01236,
+              "bounds_mm": [
+                -48.0,
+                27.0,
+                0.0,
+                48.0,
+                34.0,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Left": {
+              "triangles": 76,
+              "mesh_sha256": "ceaf509ace14c2f918ae922f69e266711fe0906a5741f43650e17bad3d502837",
+              "min_face_mm2": 1.3500022888183594,
+              "volume_mm3": 11855.01803,
+              "bounds_mm": [
+                -47.400001525878906,
+                -31.399999618530273,
+                0.0,
+                -38.599998474121094,
+                31.399999618530273,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Floor": {
+              "triangles": 12,
+              "mesh_sha256": "c0b3c2d79aa444c2ad5836353157d154a1454de047eb56f852145aaae987f000",
+              "min_face_mm2": 58.0,
+              "volume_mm3": 9744.0,
+              "bounds_mm": [
+                -42.0,
+                -29.0,
+                5.0,
+                42.0,
+                29.0,
+                7.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Right": {
+              "triangles": 86,
+              "mesh_sha256": "1ea602fb8d6498dd10e2ae2b6c9de23f1a5de0331db4ba37af7d87d6774feab6",
+              "min_face_mm2": 1.8677271522174124,
+              "volume_mm3": 11379.47713,
+              "bounds_mm": [
+                38.599998474121094,
+                -31.399999618530273,
+                0.0,
+                47.5,
+                31.399999618530273,
+                32.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Collar": {
+              "triangles": 678,
+              "mesh_sha256": "77e808f43cf1ec839f178d4e4830cefdc311c466f39d0c36db371610bb9f10e4",
+              "min_face_mm2": 0.002524237490433734,
+              "volume_mm3": 7562.06845,
+              "bounds_mm": [
+                -48.0,
+                -38.29999923706055,
+                19.0,
+                48.0,
+                42.5,
+                48.0
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            },
+            "Lid": {
+              "triangles": 980,
+              "mesh_sha256": "b63932c602308312d760bb7100b41e51b340af18fbf9e79121d8bda120a7ba5b",
+              "min_face_mm2": 0.004247953009326011,
+              "volume_mm3": 23141.17471,
+              "bounds_mm": [
+                -46.0,
+                -40.0,
+                35.0,
+                46.0,
+                41.0,
+                53.20000076293945
+              ],
+              "connected_shells": 1,
+              "kernel_status": "NoError"
+            }
+          },
+          "max_seated_overlap_mm3": 0
+        }
+      },
+      "chest": {
+        "protected_interfaces": {
+          "Front": {
+            "added_outside_relief_zone_mm3": 0.0,
+            "removed_material_mm3": 0.0
+          },
+          "Right": {
+            "added_outside_relief_zone_mm3": 0.0,
+            "removed_material_mm3": 0.0
+          },
+          "Lid": {
+            "added_outside_relief_zone_mm3": 0.0,
+            "removed_material_mm3": 0.0
+          }
+        },
+        "clear_interior_probe_bounds_mm": [
+          -36.0,
+          -24.0,
+          8.0,
+          36.0,
+          24.0,
+          31.0
+        ],
+        "axial_contact_localization": "81 poses each; collar contact restricted to its two clip sites, lid entry to latch and hinge",
+        "alternate_motion": [
+          {
+            "part": "Left",
+            "start": [
+              0,
+              0,
+              35
+            ],
+            "end": [
+              0,
+              0,
+              0
+            ],
+            "angles": [
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "pivot": [
+              0,
+              0,
+              0
+            ],
+            "against": [
+              "Front",
+              "Back"
+            ],
+            "flex": [],
+            "label": "Lower first side",
+            "samples": 49,
+            "peak_overlap_mm3": {
+              "Front": 0.0,
+              "Back": 0.0
+            }
+          },
+          {
+            "part": "Floor",
+            "start": [
+              95,
+              0,
+              0
+            ],
+            "end": [
+              0,
+              0,
+              0
+            ],
+            "angles": [
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "pivot": [
+              0,
+              0,
+              0
+            ],
+            "against": [
+              "Front",
+              "Back",
+              "Left"
+            ],
+            "flex": [],
+            "label": "Feed bottom from right",
+            "samples": 49,
+            "peak_overlap_mm3": {
+              "Front": 0.0,
+              "Back": 0.0,
+              "Left": 0.0
+            }
+          },
+          {
+            "part": "Right",
+            "start": [
+              0,
+              0,
+              35
+            ],
+            "end": [
+              0,
+              0,
+              0
+            ],
+            "angles": [
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "pivot": [
+              0,
+              0,
+              0
+            ],
+            "against": [
+              "Front",
+              "Back",
+              "Left",
+              "Floor"
+            ],
+            "flex": [],
+            "label": "Lower final side over base",
+            "samples": 49,
+            "peak_overlap_mm3": {
+              "Front": 0.0,
+              "Back": 0.0,
+              "Left": 0.0,
+              "Floor": 0.0
+            }
+          },
+          {
+            "part": "Collar",
+            "start": [
+              0,
+              0,
+              40
+            ],
+            "end": [
+              0,
+              0,
+              0
+            ],
+            "angles": [
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "pivot": [
+              0,
+              0,
+              0
+            ],
+            "against": [
+              "Front",
+              "Back",
+              "Left",
+              "Floor",
+              "Right"
+            ],
+            "flex": [
+              "Front",
+              "Back"
+            ],
+            "label": "Seat collar and clips",
+            "samples": 49,
+            "peak_overlap_mm3": {
+              "Front": 27.885714,
+              "Back": 27.885714,
+              "Left": 0.0,
+              "Floor": 0.0,
+              "Right": 0.0
+            }
+          },
+          {
+            "part": "Lid",
+            "start": [
+              0,
+              0,
+              20
+            ],
+            "end": [
+              0,
+              0,
+              0
+            ],
+            "angles": [
+              0,
+              0
+            ],
+            "axis": [
+              0,
+              0,
+              1
+            ],
+            "pivot": [
+              0,
+              0,
+              0
+            ],
+            "against": [
+              "Front",
+              "Back",
+              "Left",
+              "Floor",
+              "Right",
+              "Collar"
+            ],
+            "flex": [
+              "Collar"
+            ],
+            "label": "Seat hinge and front catch",
+            "samples": 49,
+            "peak_overlap_mm3": {
+              "Front": 0.0,
+              "Back": 0.0,
+              "Left": 0.0,
+              "Floor": 0.0,
+              "Right": 0.0,
+              "Collar": 43.955521
+            }
+          },
+          {
+            "part": "Lid",
+            "start": [
+              0,
+              0,
+              0
+            ],
+            "end": [
+              0,
+              0,
+              0
+            ],
+            "angles": [
+              0,
+              -100
+            ],
+            "axis": [
+              1,
+              0,
+              0
+            ],
+            "pivot": [
+              0,
+              38,
+              39
+            ],
+            "against": [
+              "Front",
+              "Back",
+              "Left",
+              "Floor",
+              "Right",
+              "Collar"
+            ],
+            "flex": [
+              "Collar"
+            ],
+            "label": "Release front catch and open",
+            "samples": 201,
+            "peak_overlap_mm3": {
+              "Front": 0.0,
+              "Back": 0.0,
+              "Left": 0.0,
+              "Floor": 0.0,
+              "Right": 0.0,
+              "Collar": 22.648238
+            }
+          }
+        ],
+        "released_collar_travel": {
+          "rise_mm": 40,
+          "samples": 81,
+          "max_overlap_mm3": 0.0
+        },
+        "released_lid_swing": {
+          "degrees": 100,
+          "samples": 201,
+          "max_overlap_mm3": 6.341295218960374e-16
+        },
+        "release_limit": "Prescribed beam shapes. Deflection force, strain, real finger access and fatigue require a print."
+      },
+      "section_sample": {
+        "component": "Lid",
+        "feature": "arched roof crown",
+        "ray_start_mm": [
+          0,
+          0,
+          45
+        ],
+        "ray_end_mm": [
+          0,
+          0,
+          55
+        ],
+        "material_intervals_mm": [
+          3.0
+        ]
+      }
+    }
+  }
+}

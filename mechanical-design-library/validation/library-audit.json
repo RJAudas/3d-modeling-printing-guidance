@@ -1,0 +1,66 @@
+{
+  "legacy_entries": 22,
+  "phase1_entries": 52,
+  "phase2_entries": 48,
+  "groups": {
+    "G02": {
+      "assets": 11,
+      "part_meshes": 33,
+      "implementations": {
+        "native_asset": 4,
+        "alias": 1,
+        "composite": 6
+      },
+      "pose_samples": 552,
+      "blocked_probes": 11,
+      "sha256": "641145eac343a147e3c009dfbdc154c5d200484473fe0f706d7dd0744cabafec"
+    },
+    "G03": {
+      "assets": 12,
+      "part_meshes": 39,
+      "implementations": {
+        "native_asset": 6,
+        "alias": 3,
+        "composite": 3
+      },
+      "pose_samples": 728,
+      "blocked_probes": 18,
+      "sha256": "20c95d16bf9a961a0392551edea0340852e733564e65ae532d1e26c0c8df336e"
+    },
+    "G04": {
+      "assets": 10,
+      "part_meshes": 34,
+      "implementations": {
+        "native_asset": 2,
+        "composite": 8
+      },
+      "pose_samples": 512,
+      "blocked_probes": 8,
+      "sha256": "5a581c30503e3d422ef3e929c96835b815a82f84ab6ca1a7ac2b40516ae05be9"
+    },
+    "G13": {
+      "assets": 16,
+      "part_meshes": 18,
+      "implementations": {
+        "native_asset": 15,
+        "composite": 1
+      },
+      "pose_samples": 323,
+      "blocked_probes": 4,
+      "sha256": "4d5b1302f3cfc1d7b2311c313a0dd7a0d1147acb0e762db74f4ae517dd8c5060"
+    },
+    "A": {
+      "assets": 3,
+      "part_meshes": 24,
+      "implementations": {
+        "composite": 3
+      },
+      "pose_samples": 423,
+      "blocked_probes": 12,
+      "sha256": "1879f95d5d63b5a048c1c297233f506f0799e40ea7842bef3fd8d74a337964f2"
+    }
+  },
+  "local_links_checked": 502,
+  "protected_files_rehashed": 24,
+  "guides_original_bytes_verified": 0
+}

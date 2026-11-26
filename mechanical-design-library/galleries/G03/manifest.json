@@ -1,0 +1,610 @@
+{
+  "G03-001": {
+    "id": "G03-001",
+    "name": "Sliding bolt",
+    "gallery": "G03",
+    "intent": "Hold a lid shut with a thumb-operated cross bolt.",
+    "installation": "Slide the bolt through the guide from −X, then fit the transverse service pin. Mount the keeper across the seam.",
+    "release": "Withdraw 7 mm to clear the keeper. Pull the service pin to remove the bolt.",
+    "retention": "The guide roof captures the bolt. The pin and the slot end bound its stroke. The keeper resists lift in shear.",
+    "print_considerations": "Check guide roof bridging, keeper backing and service-pin retention in the surrounding enclosure.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-001 MASTER",
+    "source": "scripts/pilots.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Guide",
+      "Bolt",
+      "Keeper",
+      "Service pin"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "stroke_mm": 7,
+      "seated_overlap_mm": 4
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Bolt",
+      "Install Service pin",
+      "Extend into keeper and retract"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-002": {
+    "id": "G03-002",
+    "name": "Quarter-turn cam latch",
+    "gallery": "G03",
+    "intent": "Hold a panel with a rotating cross tongue.",
+    "installation": "Assemble handle to the shaft through the frame; the tongue and handle shoulders flank the bearing.",
+    "release": "Turn the handle a quarter-turn before withdrawing the panel.",
+    "retention": "The tongue blocks movement of the keeper toward −Z. Stops limit shaft angle.",
+    "print_considerations": "Check shaft roots and the backed keeper. This version supplies no draw-in preload.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-002 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Bearing frame",
+      "Lid keeper",
+      "Shaft and tongue",
+      "Keyed handle",
+      "Handle pin"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Confirm cross-pin retention in the installed enclosure.",
+    "variants": [],
+    "stages": [
+      "Install Shaft and tongue",
+      "Install Keyed handle",
+      "Install Handle pin",
+      "Quarter turn and return"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-003": {
+    "id": "G03-003",
+    "name": "Releasable snap hook",
+    "gallery": "G03",
+    "intent": "Keep a hinged or removable lid intentionally closed.",
+    "installation": "Lower keeper −Z onto the clip, press the exposed control behind the hook, then lift.",
+    "release": "Lower keeper −Z onto the clip, press the exposed control behind the hook, then lift.",
+    "retention": "The keeper bears on the hook shoulder. The broad base establishes a separate closed stop.",
+    "print_considerations": "Inspect the nose, finger access, root and actual release effort over repeated cycles.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-003 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [],
+    "canonical_ref": "J14",
+    "implementation": "alias",
+    "export_parts": [
+      "Clip",
+      "Keeper"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Seat"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-004": {
+    "id": "G03-004",
+    "name": "Over-center draw latch",
+    "gallery": "G03",
+    "intent": "Draw two members together and carry tension into an over-centre stop.",
+    "installation": "Pin the handle to the base, engage the open hook with the keeper post, and lower the handle past dead centre.",
+    "release": "Lift through alignment, slacken the link and unhook it sideways.",
+    "retention": "With the keeper pulled toward −X, the crank beyond centre drives into the lower stop.",
+    "print_considerations": "A rigid two-pin model establishes travel. Actual clamp preload requires a compliant load path.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-004 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Base",
+      "Handle",
+      "Hook link",
+      "Keeper"
+    ],
+    "nonprintable_proxies": [
+      "Base shoulder screw",
+      "Crank shoulder screw"
+    ],
+    "dimensions": {
+      "crank_mm": 5,
+      "link_mm": 25,
+      "angles_deg": [
+        65,
+        0,
+        -12
+      ]
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Shoulder screws are thread-envelope proxies. Specify mating threads and clamp compliance in the target before printing.",
+    "variants": [],
+    "stages": [
+      "Install Base shoulder screw",
+      "Install Crank shoulder screw",
+      "Draw past dead centre and reopen"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 4.5
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-005": {
+    "id": "G03-005",
+    "name": "Magnetic catch",
+    "gallery": "G03",
+    "intent": "Hold a removable panel against a concealed disc magnet.",
+    "installation": "Slide the disc from −Y below the pocket roof. Fit the shutter from the same edge and trap its flange with the mating housing. Align the steel strike over the pocket roof.",
+    "release": "Lift the strike against the magnetic attraction. Remove the edge shutter for hardware service.",
+    "retention": "The roof retains the magnet. Attraction supplies panel retention.",
+    "print_considerations": "Check polarity, roof thickness, magnet seating and lift force with actual hardware.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-005 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [
+      "G13-009"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Carrier",
+      "Shutter"
+    ],
+    "nonprintable_proxies": [
+      "Magnet proxy",
+      "Steel strike"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Magnet proxy",
+      "Lift and reseat strike"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-006": {
+    "id": "G03-006",
+    "name": "Squeeze-release catch",
+    "gallery": "G03",
+    "intent": "Release a lid only when opposed catches are squeezed.",
+    "installation": "Push the receiver over both outward hooks until the retaining shoulders seat.",
+    "release": "Pinch the two pads inward, lift the receiver, then release.",
+    "retention": "Both shoulders oppose lift. The two finger pads bottom against the central post at full squeeze.",
+    "print_considerations": "Check flexure-root load paths, pinch access and simultaneous recovery.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-006 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Squeeze clip",
+      "Receiver bridge"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Receiver bridge",
+      "Squeeze both hooks",
+      "Lift while held"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-007": {
+    "id": "G03-007",
+    "name": "Bayonet closure",
+    "gallery": "G03",
+    "intent": "Attach a round component with limited rotational travel.",
+    "installation": "Align the two tabs with the axial slots, descend −Z, then turn +60° about Z. Reverse the turn before lifting.",
+    "release": "Align the two tabs with the axial slots, descend −Z, then turn +60° about Z. Reverse the turn before lifting.",
+    "retention": "The track roof retains the lugs and the closed track end stops further rotation.",
+    "print_considerations": "Inspect lug roots and the underside of each circumferential track.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-007 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [],
+    "canonical_ref": "J10",
+    "implementation": "alias",
+    "export_parts": [
+      "Plug",
+      "Socket"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Insert lugs",
+      "Turn 60 degrees to stop"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-008": {
+    "id": "G03-008",
+    "name": "Push-button release latch",
+    "gallery": "G03",
+    "intent": "Click a cover shut and press a recessed button to release it.",
+    "installation": "Install the guided integral pad with its keeper. Lower the keeper over the hook ramp to seat the ledge.",
+    "release": "Press the pad inward to retract the shoulder, lift the keeper, then let both printed flexures recover.",
+    "retention": "A backed hook arrests lift. The guard cheeks flank the control; the inner stop limits inward travel.",
+    "print_considerations": "Test the pad beam and hook separately before evaluating the assembled return and release effort.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-008 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [
+      "J14",
+      "G04-003",
+      "G13-013"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Fixed hook",
+      "Button keeper"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "button_stroke_mm": 4,
+      "nominal_hook_overlap_mm": 2
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Button keeper",
+      "Press to clear shoulder",
+      "Withdraw while released"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-009": {
+    "id": "G03-009",
+    "name": "Push-to-close slam latch",
+    "gallery": "G03",
+    "intent": "Close a lid against a spring-loaded rigid bolt.",
+    "installation": "Feed the bolt and return coil into the guide, fit its rear seat, then lower the keeper onto the ramp.",
+    "release": "Pull the rear stem to retract the nose before lifting the keeper.",
+    "retention": "The ramp retracts on closure. A separate lower shoulder blocks lift after spring return.",
+    "print_considerations": "Select a real compression spring and check seating, guide friction and re-engagement.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-009 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Guide",
+      "Ramped bolt",
+      "Keeper"
+    ],
+    "nonprintable_proxies": [
+      "Return spring"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Close on bolt ramp",
+      "Pull then lift"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-010": {
+    "id": "G03-010",
+    "name": "Push-push cam latch",
+    "gallery": "G03",
+    "intent": "Alternate a retained and extended output on successive presses.",
+    "installation": "Feed the carriage through the open end with its shoe and springs, then seat the two locating pegs of the entry cap. Capture the cap under the host cover.",
+    "release": "First press and release seats the follower at the central notch. A second press and release follows the other branch to the extended rest.",
+    "retention": "The depressed output rests in the re-entrant notch under axial bias. A spring pushes the follower down each floor step. The carriage tongue captures the lid keeper at the retained station and clears its footprint at the extended rest.",
+    "print_considerations": "Check floor steps, follower tip, spring preload and branch choice through repeated operation.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-010 MASTER",
+    "source": "scripts/pushpush.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Lid keeper",
+      "Cam housing",
+      "Entry cap",
+      "Axial carriage",
+      "Cross shoe",
+      "Sprung follower"
+    ],
+    "nonprintable_proxies": [
+      "Follower spring",
+      "Carriage spring"
+    ],
+    "dimensions": {
+      "input_extrema_y_mm": [
+        0,
+        12,
+        7,
+        12,
+        0
+      ],
+      "track_nodes_xy_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          -6,
+          12
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "The prescribed path and reverse-step obstructions can be measured. Automatic branch selection under actual spring loads is unverified.",
+    "variants": [],
+    "stages": [
+      "Install Axial carriage",
+      "Seat cap with carriage depressed",
+      "1. Press inward",
+      "1. Release to retained notch",
+      "1. Press again",
+      "1. Return to extended rest",
+      "2. Press inward",
+      "2. Release to retained notch",
+      "2. Press again",
+      "2. Return to extended rest"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 4
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-011": {
+    "id": "G03-011",
+    "name": "Detent catch",
+    "gallery": "G03",
+    "intent": "Index a slider to a repeatable resting position.",
+    "installation": "Slide +X into the recess and reverse to cam out. The beam can deflect into the open slot behind it.",
+    "release": "Slide +X into the recess and reverse to cam out. The beam can deflect into the open slot behind it.",
+    "retention": "The bump resists initial movement. It permits intentional cam-out in either direction.",
+    "print_considerations": "Inspect flexure clearance and test force, wear, and permanent set.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-011 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [],
+    "canonical_ref": "J09",
+    "implementation": "alias",
+    "export_parts": [
+      "Spring slider",
+      "Track"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Seat"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 2
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  },
+  "G03-012": {
+    "id": "G03-012",
+    "name": "Captive wedge key",
+    "gallery": "G03",
+    "intent": "Lock two pre-positioned panels across a seam.",
+    "installation": "Bring the two shoes together, drive the key along +X and insert the transverse locking pin.",
+    "release": "Pull the locking pin, then retract the key 12 mm to clear the seam. Remove the gate pin only for service.",
+    "retention": "The cross pin blocks back-out. A separate pin through the elongated tail slot keeps the retracted key captive.",
+    "print_considerations": "Check the narrow key section and extraction access at the stop.",
+    "asset": "G03-locks-latches-and-catches.blend",
+    "collection": "G03-012 MASTER",
+    "source": "scripts/closures.py",
+    "dependencies": [
+      "J19"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Guide",
+      "Seam keeper",
+      "Wedge key",
+      "Gate pin",
+      "Locking pin"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Wedge key",
+      "Install Gate pin",
+      "Install Locking pin",
+      "Retract and reseat"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G03-digital.json"
+  }
+}

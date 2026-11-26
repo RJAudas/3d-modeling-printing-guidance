@@ -1,0 +1,185 @@
+{
+  "file": "G13-holes-cutouts-and-pockets.blend",
+  "sha256": "4d5b1302f3cfc1d7b2311c313a0dd7a0d1147acb0e762db74f4ae517dd8c5060",
+  "opening_scene": "00 \u00b7 Holes, cutouts and pockets",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G13-001": {
+      "Sample": {
+        "faces": 272,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4425.93957
+      }
+    },
+    "G13-002": {
+      "Sample": {
+        "faces": 268,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4510.62638
+      }
+    },
+    "G13-003": {
+      "Sample": {
+        "faces": 528,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4374.37471
+      }
+    },
+    "G13-004": {
+      "Sample": {
+        "faces": 400,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4482.39745
+      }
+    },
+    "G13-005": {
+      "Sample": {
+        "faces": 280,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4068.17195
+      }
+    },
+    "G13-006": {
+      "Stud": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 355.10052
+      },
+      "Plate": {
+        "faces": 368,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 907.33854
+      }
+    },
+    "G13-007": {
+      "Sample": {
+        "faces": 562,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4374.08297
+      }
+    },
+    "G13-008": {
+      "Sample": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1407.2502
+      }
+    },
+    "G13-009": {
+      "Carrier": {
+        "faces": 160,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1972.72284
+      },
+      "Shutter": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 172.0
+      }
+    },
+    "G13-010": {
+      "Sample": {
+        "faces": 224,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3783.63829
+      }
+    },
+    "G13-011": {
+      "Sample": {
+        "faces": 40,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2940.0
+      }
+    },
+    "G13-012": {
+      "Sample": {
+        "faces": 168,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3275.63441
+      }
+    },
+    "G13-013": {
+      "Sample": {
+        "faces": 974,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 8556.33025
+      }
+    },
+    "G13-014": {
+      "Sample": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4032.0
+      }
+    },
+    "G13-015": {
+      "Sample": {
+        "faces": 48,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4068.0
+      }
+    },
+    "G13-016": {
+      "Sample": {
+        "faces": 160,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3459.63045
+      }
+    }
+  },
+  "clean_append": {
+    "G13-001 MASTER": 1,
+    "G13-002 MASTER": 1,
+    "G13-003 MASTER": 1,
+    "G13-004 MASTER": 1,
+    "G13-005 MASTER": 1,
+    "G13-006 MASTER": 2,
+    "G13-007 MASTER": 1,
+    "G13-008 MASTER": 1,
+    "G13-009 MASTER": 2,
+    "G13-010 MASTER": 1,
+    "G13-011 MASTER": 1,
+    "G13-012 MASTER": 1,
+    "G13-013 MASTER": 1,
+    "G13-014 MASTER": 1,
+    "G13-015 MASTER": 1,
+    "G13-016 MASTER": 1
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "profile_input_sha256": "8d604159a5d5d406065c900926d99748616be171c079af2b76eeeb46b4b433e9",
+  "plates": {
+    "control": {
+      "seconds": 6011,
+      "grams": 25.96,
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "nozzle": [
+        "0.4"
+      ],
+      "layer": "0.2",
+      "part_count": 2,
+      "mesh_repairs": 0,
+      "config_sha256": "01be5ef0a6dac4f8b1eeea877cd4418c3fee95fb3934d071e0b4e5508a513ec2",
+      "sha256": "a534921d187035bf9d4d64554cc92d6bbca24a25cb6b90c5edbcceae544a33a1",
+      "gcode_estimates": [
+        "; model printing time: 1h 33m 41s; total estimated time: 1h 40m 11s",
+        "; estimated first layer printing time (normal mode) = 8m 58s",
+        "; filament used [g] = 25.96"
+      ]
+    },
+    "round": {
+      "seconds": 4384,
+      "grams": 23.24,
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "nozzle": [
+        "0.4"
+      ],
+      "layer": "0.2",
+      "part_count": 2,
+      "mesh_repairs": 0,
+      "config_sha256": "01be5ef0a6dac4f8b1eeea877cd4418c3fee95fb3934d071e0b4e5508a513ec2",
+      "sha256": "a012c2014f66e07cad121383c520d42e53e100a85203c972fd77d4bfc9a73bdf",
+      "gcode_estimates": [
+        "; model printing time: 1h 6m 33s; total estimated time: 1h 13m 4s",
+        "; estimated first layer printing time (normal mode) = 8m 48s",
+        "; filament used [g] = 23.24"
+      ]
+    },
+    "hybrid": {
+      "seconds": 4751,
+      "grams": 24.6,
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "nozzle": [
+        "0.4"
+      ],
+      "layer": "0.2",
+      "part_count": 2,
+      "mesh_repairs": 0,
+      "config_sha256": "01be5ef0a6dac4f8b1eeea877cd4418c3fee95fb3934d071e0b4e5508a513ec2",
+      "sha256": "ea5bf039fc2e88739d0908c86f5601962796402c7d436e426c474092cef184c0",
+      "gcode_estimates": [
+        "; model printing time: 1h 12m 40s; total estimated time: 1h 19m 11s",
+        "; estimated first layer printing time (normal mode) = 8m 50s",
+        "; filament used [g] = 24.60"
+      ]
+    }
+  }
+}

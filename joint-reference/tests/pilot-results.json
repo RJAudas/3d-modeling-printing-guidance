@@ -1,0 +1,167 @@
+{
+  "J01": {
+    "filename": "J01-matched-pilot.3mf",
+    "sha256": "05d445266f16dd080ff9abd545df15804d6bf108696554cbe2078c6e02604f7f",
+    "printer": "Bambu Lab P1S",
+    "material": [
+      "Bambu PETG HF @BBL P1S 0.4 nozzle",
+      "Bambu PLA Matte @BBL P1S 0.4 nozzle"
+    ],
+    "layer_mm": "0.2",
+    "wall_paths": {
+      "Right": {
+        "Outer wall": 5959,
+        "Inner wall": 11841,
+        "wall_layers": 211,
+        "first_z_mm": 0.2,
+        "last_z_mm": 42.2
+      },
+      "Front": {
+        "Outer wall": 11540,
+        "Inner wall": 23035,
+        "wall_layers": 211,
+        "first_z_mm": 0.2,
+        "last_z_mm": 42.2
+      }
+    },
+    "zero_reported_repairs": true,
+    "physical": "physical_test_pending",
+    "source_revision": "five-piece-shell-half-snug-r001",
+    "components": {
+      "Front": {
+        "bounds_mm": [
+          34.0,
+          -31.96146011352539,
+          0.0,
+          45.71015167236328,
+          -23.73162841796875,
+          42.20000076293945
+        ],
+        "volume_mm3": 1827.9431212426355
+      },
+      "Right": {
+        "bounds_mm": [
+          35.59246826171875,
+          -27.719999313354492,
+          0.0,
+          45.71672058105469,
+          -19.0,
+          42.20000076293945
+        ],
+        "volume_mm3": 1557.0331625345843
+      }
+    }
+  },
+  "J08": {
+    "filename": "J08-matched-pilot.3mf",
+    "sha256": "47175774cb947882820ac69ac05d5b7e1c094f8e8039ad085c587f404824b31e",
+    "printer": "Bambu Lab P1S",
+    "material": [
+      "Bambu PETG HF @BBL P1S 0.4 nozzle"
+    ],
+    "layer_mm": "0.2",
+    "wall_paths": {
+      "Lid ring": {
+        "Outer wall": 879,
+        "Inner wall": 2766,
+        "wall_layers": 46,
+        "first_z_mm": 0.2,
+        "last_z_mm": 9.2
+      },
+      "Wall ring": {
+        "Outer wall": 1158,
+        "Inner wall": 3030,
+        "wall_layers": 123,
+        "first_z_mm": 0.2,
+        "last_z_mm": 24.6
+      }
+    },
+    "zero_reported_repairs": true,
+    "physical": "physical_test_pending",
+    "source_revision": "four-side-snap-demo-half-r001",
+    "components": {
+      "Wall ring": {
+        "bounds_mm": [
+          -12.0,
+          -27.881629943847656,
+          -14.0,
+          12.0,
+          -22.684385299682617,
+          10.600000381469727
+        ],
+        "volume_mm3": 1515.3613774525809
+      },
+      "Lid ring": {
+        "bounds_mm": [
+          -12.0,
+          -27.881629943847656,
+          0.0,
+          12.0,
+          -23.49750328063965,
+          9.199999809265137
+        ],
+        "volume_mm3": 637.0024323948155
+      }
+    }
+  },
+  "J12": {
+    "filename": "J12-matched-pilot.3mf",
+    "sha256": "fe35e475643a605de5098dff68207d4ccf17e024cf4a83241c2da06398b85496",
+    "printer": "Bambu Lab P1S",
+    "material": [
+      "Bambu PETG HF @BBL P1S 0.4 nozzle"
+    ],
+    "layer_mm": "0.2",
+    "wall_paths": {
+      "Lid ring": {
+        "Outer wall": 4983,
+        "Inner wall": 16309,
+        "wall_layers": 46,
+        "first_z_mm": 0.2,
+        "last_z_mm": 9.2
+      },
+      "Wall ring": {
+        "Outer wall": 6589,
+        "Inner wall": 18799,
+        "wall_layers": 123,
+        "first_z_mm": 0.2,
+        "last_z_mm": 24.6
+      }
+    },
+    "zero_reported_repairs": true,
+    "physical": "physical_test_pending",
+    "source_revision": "four-side-snap-demo-half-r001",
+    "components": {
+      "Wall ring": {
+        "bounds_mm": [
+          -42.650001525878906,
+          -27.881629943847656,
+          -14.0,
+          42.650001525878906,
+          37.41836929321289,
+          10.600000381469727
+        ],
+        "volume_mm3": 12629.832192817608
+      },
+      "Lid ring": {
+        "bounds_mm": [
+          -42.650001525878906,
+          -27.881629943847656,
+          0.0,
+          42.650001525878906,
+          37.41836929321289,
+          9.199999809265137
+        ],
+        "volume_mm3": 7003.478100482057
+      }
+    }
+  },
+  "J04": {
+    "status": "fit_unresolved",
+    "physical": "physical_test_pending"
+  },
+  "J07": {
+    "status": "fit_unresolved",
+    "physical": "physical_test_pending"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "file": "G02-hinges-and-pivots.blend",
+  "sha256": "641145eac343a147e3c009dfbdc154c5d200484473fe0f706d7dd0744cabafec",
+  "opening_scene": "00 \u00b7 Hinges and pivots",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G02-001": {
+      "Fixed leaf": {
+        "faces": 1028,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1770.40582
+      },
+      "Moving leaf": {
+        "faces": 526,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1395.60292
+      },
+      "Headed pin": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 514.03954
+      },
+      "Removable clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 30.43998
+      }
+    },
+    "G02-002": {
+      "Pivot leaf": {
+        "faces": 412,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 857.33088
+      },
+      "Socket leaf": {
+        "faces": 412,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 455.00623
+      }
+    },
+    "G02-003": {
+      "Post leaf": {
+        "faces": 472,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 592.94606
+      },
+      "Socket leaf": {
+        "faces": 504,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1180.58653
+      }
+    },
+    "G02-004": {
+      "Fixed leaf": {
+        "faces": 2552,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 5385.17953
+      },
+      "Moving leaf": {
+        "faces": 2044,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4976.30362
+      },
+      "Headed pin": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1343.65664
+      },
+      "Removable clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 30.43998
+      }
+    },
+    "G02-005": {
+      "Frame bracket": {
+        "faces": 448,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2755.00623
+      },
+      "Arched lid": {
+        "faces": 444,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2801.09087
+      }
+    },
+    "G02-006": {
+      "Web and leaves": {
+        "faces": 44,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1015.99999
+      }
+    },
+    "G02-007": {
+      "Fixed leaf": {
+        "faces": 1044,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1606.43783
+      },
+      "Moving leaf": {
+        "faces": 1110,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1471.80949
+      },
+      "Headed pin": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 514.03954
+      },
+      "Removable clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 30.43998
+      }
+    },
+    "G02-008": {
+      "Fixed leaf": {
+        "faces": 1304,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2075.70916
+      },
+      "Moving leaf": {
+        "faces": 1516,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2056.45476
+      },
+      "Headed pin": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 514.03954
+      },
+      "Removable clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 30.43998
+      }
+    },
+    "G02-009": {
+      "Fixed leaf": {
+        "faces": 1028,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1770.40582
+      },
+      "Moving leaf": {
+        "faces": 526,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1395.60292
+      },
+      "Headed pin": {
+        "faces": 764,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 565.77063
+      }
+    },
+    "G02-010": {
+      "Fixed leaf": {
+        "faces": 1612,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2673.92001
+      },
+      "Moving leaf": {
+        "faces": 558,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1432.40292
+      },
+      "Headed pin": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 514.03954
+      },
+      "Removable clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 30.43998
+      }
+    },
+    "G02-011": {
+      "Frame": {
+        "faces": 768,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1904.5556
+      },
+      "Intermediate link": {
+        "faces": 940,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1113.38671
+      },
+      "Lid leaf": {
+        "faces": 402,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 504.77827
+      }
+    }
+  },
+  "clean_append": {
+    "G02-001 MASTER": 4,
+    "G02-002 MASTER": 2,
+    "G02-003 MASTER": 2,
+    "G02-004 MASTER": 4,
+    "G02-005 MASTER": 2,
+    "G02-006 MASTER": 1,
+    "G02-007 MASTER": 4,
+    "G02-008 MASTER": 4,
+    "G02-009 MASTER": 3,
+    "G02-010 MASTER": 4,
+    "G02-011 MASTER": 3
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "blender": "5.2.3 LTS",
+  "project": "joint-reference.blend",
+  "opening_scene": "00 \u00b7 Joint index",
+  "scenes": 32,
+  "unit_scale": 0.0010000000474974513,
+  "assets": 22,
+  "master_solids": 57,
+  "examples": {
+    "J01": {
+      "Rail": {
+        "faces": 28,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 2222.40001
+      },
+      "Receiver": {
+        "faces": 36,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 3192.2802
+      }
+    },
+    "J02": {
+      "Rail": {
+        "faces": 28,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 2339.08801
+      },
+      "Receiver": {
+        "faces": 48,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 3557.61314
+      }
+    },
+    "J03": {
+      "Rail": {
+        "faces": 44,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 2268.0
+      },
+      "Receiver": {
+        "faces": 318,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 3128.28726
+      }
+    },
+    "J04": {
+      "Rail": {
+        "faces": 50,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 2108.16
+      },
+      "Receiver": {
+        "faces": 48,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 3308.07134
+      }
+    },
+    "J05": {
+      "Rail": {
+        "faces": 240,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 2369.38049
+      },
+      "Receiver": {
+        "faces": 358,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 3043.304
+      }
+    },
+    "J06": {
+      "Stud": {
+        "faces": 524,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 355.10052
+      },
+      "Plate": {
+        "faces": 368,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 907.33854
+      }
+    },
+    "J07": {
+      "Rail": {
+        "faces": 108,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 2757.24002
+      },
+      "Receiver": {
+        "faces": 90,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 4047.68419
+      }
+    },
+    "J08": {
+      "Clip": {
+        "faces": 50,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 528.84
+      },
+      "Keeper": {
+        "faces": 36,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 394.0
+      }
+    },
+    "J09": {
+      "Spring slider": {
+        "faces": 452,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 548.54814
+      },
+      "Track": {
+        "faces": 222,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 972.13768
+      }
+    },
+    "J10": {
+      "Plug": {
+        "faces": 1700,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 4890.67989
+      },
+      "Socket": {
+        "faces": 3132,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 3363.3134
+      }
+    },
+    "J11": {
+      "Cap": {
+        "faces": 1148,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1920.25101
+      },
+      "Body": {
+        "faces": 764,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 3124.53082
+      }
+    },
+    "J12": {
+      "Wall rim": {
+        "faces": 256,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1701.35999
+      },
+      "Lid rim": {
+        "faces": 96,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1003.19993
+      }
+    },
+    "J13": {
+      "Pivot leaf": {
+        "faces": 412,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 857.33088
+      },
+      "Socket leaf": {
+        "faces": 412,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 455.00623
+      }
+    },
+    "J14": {
+      "Clip": {
+        "faces": 84,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 638.34
+      },
+      "Keeper": {
+        "faces": 42,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 464.0
+      }
+    },
+    "J15": {
+      "Tenon": {
+        "faces": 28,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1512.0
+      },
+      "Mortise": {
+        "faces": 36,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 2072.0
+      }
+    },
+    "J16": {
+      "End": {
+        "faces": 52,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 832.0
+      },
+      "Side": {
+        "faces": 44,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1088.0
+      }
+    },
+    "J17": {
+      "Lobed panel": {
+        "faces": 248,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1274.19517
+      },
+      "Pocket panel": {
+        "faces": 240,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 885.80483
+      }
+    },
+    "J18": {
+      "Upper lap": {
+        "faces": 20,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 920.0
+      },
+      "Lower lap": {
+        "faces": 32,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1400.0
+      }
+    },
+    "J19": {
+      "Key": {
+        "faces": 20,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 336.0
+      },
+      "Left": {
+        "faces": 28,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1008.0
+      },
+      "Right": {
+        "faces": 28,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 1008.0
+      }
+    },
+    "J20": {
+      "Front": {
+        "faces": 130,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 19344.01236
+      },
+      "Back": {
+        "faces": 130,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 19344.01236
+      },
+      "Left": {
+        "faces": 76,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 11855.01803
+      },
+      "Floor": {
+        "faces": 12,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 9744.0
+      },
+      "Right": {
+        "faces": 70,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 11271.47713
+      }
+    },
+    "J21": {
+      "Front": {
+        "faces": 130,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 19344.01236
+      },
+      "Back": {
+        "faces": 130,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 19344.01236
+      },
+      "Left": {
+        "faces": 76,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 11855.01803
+      },
+      "Floor": {
+        "faces": 12,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 9744.0
+      },
+      "Right": {
+        "faces": 70,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 11271.47713
+      },
+      "Collar": {
+        "faces": 678,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 7562.06845
+      }
+    },
+    "A01": {
+      "Front": {
+        "faces": 130,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 19344.01236
+      },
+      "Back": {
+        "faces": 130,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 19344.01236
+      },
+      "Left": {
+        "faces": 76,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 11855.01803
+      },
+      "Floor": {
+        "faces": 12,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 9744.0
+      },
+      "Right": {
+        "faces": 70,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 11271.47713
+      },
+      "Collar": {
+        "faces": 678,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 7562.06845
+      },
+      "Lid": {
+        "faces": 952,
+        "boundaries_or_winding_errors": 0,
+        "degenerate_faces": 0,
+        "nonadjacent_triangle_intersections": 0,
+        "volume_mm3": 23051.16528
+      }
+    }
+  },
+  "original_setup": "build plate retained",
+  "chest_markers": [
+    [
+      "Lower first side",
+      1
+    ],
+    [
+      "Feed bottom from right",
+      31
+    ],
+    [
+      "Lower final side over base",
+      61
+    ],
+    [
+      "Seat collar and clips",
+      91
+    ],
+    [
+      "Seat hinge and front catch",
+      121
+    ],
+    [
+      "Release front catch and open",
+      151
+    ]
+  ],
+  "clean_append": {
+    "J06 MASTER": 2,
+    "A01 MASTER": 7
+  },
+  "motion_readback": "Checked visible components at five insertion markers and lid rotation at frame 181"
+}

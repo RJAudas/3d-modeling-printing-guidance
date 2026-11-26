@@ -1,0 +1,21 @@
+{
+  "file": "G14-structural-reinforcement.blend",
+  "sha256": "e57a5efdd8fe83e6d760e8b8320d1919a2f2e21e154dd265399bc1b487e05e89",
+  "opening_scene": "00 \u00b7 Structural reinforcement",
+  "phase": "pilot",
+  "self_contained": true,
+  "patterns": {
+    "G14-001": {
+      "Featured sample": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1120.0
+      }
+    }
+  },
+  "clean_append": {
+    "G14-001 MASTER": 1
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "layout": {
+    "bays": [
+      {
+        "key": "1,1",
+        "cards": 100,
+        "deck_mm": 72.0,
+        "change_mm": 0.0,
+        "chamber_mm": 74.0,
+        "sleeve_width_mm": 67,
+        "sleeve_height_mm": 92,
+        "x": -39.0,
+        "y": 0.0,
+        "release_angle_deg": 8.0
+      },
+      {
+        "key": "1,2",
+        "cards": 60,
+        "deck_mm": 43.199999999999996,
+        "change_mm": -28.800000000000004,
+        "chamber_mm": 45.199999999999996,
+        "sleeve_width_mm": 67,
+        "sleeve_height_mm": 92,
+        "x": 39.0,
+        "y": 0.0,
+        "release_angle_deg": 11.3189088553237
+      }
+    ],
+    "cx": 78.0,
+    "cy": 57.0,
+    "row_depth_mm": [
+      110.0
+    ],
+    "parts": 21
+  },
+  "datum": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "shell_scale": 1.0251801086425778,
+  "dimensions_mm": [
+    192.73386042480462,
+    147.6259356445312,
+    188.63313999023433
+  ],
+  "sample_counts": {
+    "cam_angles": 63,
+    "shell_lift": 12,
+    "occupied_tilt_per_bay": 25,
+    "side_wall_slide": 29
+  },
+  "physical_print": "untested",
+  "sizing": {
+    "name": "Sleeved 67 x 92, example 72 mm stack of 100",
+    "cards": 100,
+    "stack_mm": 72,
+    "sleeve_width_mm": 67,
+    "sleeve_height_mm": 92,
+    "reserve_mm": 2
+  },
+  "source_sha256": "bfc6e0f6f668d0f3971e4f52978b2c5a5cebb2f0983f4b2d19275ba1ddee5a19",
+  "config_sha256": "7c9dd205dc74ee61ea3659866eaee612128491bcbe86e9d608ca9ba52c3f80cd",
+  "plates": [
+    {
+      "name": "Roof",
+      "parts": [
+        "Lid"
+      ],
+      "seconds": 55763,
+      "grams": 380.96,
+      "gcode_md5": "f0f782038b75575be3572aef414f89a6",
+      "filaments": [
+        {
+          "slot": "1",
+          "material": "PETG",
+          "grams": 380.96
+        }
+      ],
+      "warnings": [
+        "bed_temperature_too_high_than_filament"
+      ]
+    },
+    {
+      "name": "Walls",
+      "parts": [
+        "Back",
+        "Front",
+        "Right",
+        "Left"
+      ],
+      "seconds": 46913,
+      "grams": 384.0,
+      "gcode_md5": "5b867cc40f23abd79b3b9fa708a7c0f1",
+      "filaments": [
+        {
+          "slot": "1",
+          "material": "PETG",
+          "grams": 383.16
+        },
+        {
+          "slot": "2",
+          "material": "PLA",
+          "grams": 0.85
+        }
+      ],
+      "warnings": [
+        "bed_temperature_too_high_than_filament"
+      ]
+    },
+    {
+      "name": "Cam base",
+      "parts": [
+        "Cam base"
+      ],
+      "seconds": 13959,
+      "grams": 113.41,
+      "gcode_md5": "4ddf98ed684331177b3515cc34e28991",
+      "filaments": [
+        {
+          "slot": "1",
+          "material": "PETG",
+          "grams": 113.41
+        }
+      ],
+      "warnings": [
+        "bed_temperature_too_high_than_filament"
+      ]
+    },
+    {
+      "name": "Dock and lock",
+      "parts": [
+        "Dock",
+        "Cam wheel",
+        "Bolt 1",
+        "Bolt 3",
+        "Bolt 2",
+        "Bolt 4",
+        "Center spacer"
+      ],
+      "seconds": 11837,
+      "grams": 82.58,
+      "gcode_md5": "4434b049bed6041448ffc9b8f6e9af54",
+      "filaments": [
+        {
+          "slot": "1",
+          "material": "PETG",
+          "grams": 82.58
+        }
+      ],
+      "warnings": [
+        "bed_temperature_too_high_than_filament"
+      ]
+    },
+    {
+      "name": "Latched tubs",
+      "parts": [
+        "R1 C1 tub",
+        "R1 C2 tub"
+      ],
+      "seconds": 20583,
+      "grams": 153.03,
+      "gcode_md5": "e5ed6b6be4d774425b615a6201156197",
+      "filaments": [
+        {
+          "slot": "1",
+          "material": "PETG",
+          "grams": 153.03
+        }
+      ],
+      "warnings": [
+        "bed_temperature_too_high_than_filament"
+      ]
+    },
+    {
+      "name": "Snug arch toppers",
+      "parts": [
+        "R1 C1 arch",
+        "R1 C1 arch lid",
+        "R1 C2 arch",
+        "R1 C2 arch lid"
+      ],
+      "seconds": 12379,
+      "grams": 90.59,
+      "gcode_md5": "878745f866357010914cb8989b14d2b1",
+      "filaments": [
+        {
+          "slot": "1",
+          "material": "PETG",
+          "grams": 90.59
+        }
+      ],
+      "warnings": [
+        "bed_temperature_too_high_than_filament"
+      ]
+    },
+    {
+      "name": "Upright V23 holders",
+      "parts": [
+        "R1 C1 V23 holder",
+        "R1 C2 V23 holder"
+      ],
+      "seconds": 6791,
+      "grams": 28.83,
+      "gcode_md5": "030aba8b6151c694bd058c2d2908a8b3",
+      "filaments": [
+        {
+          "slot": "1",
+          "material": "PETG",
+          "grams": 28.83
+        }
+      ],
+      "warnings": [
+        "bed_temperature_too_high_than_filament"
+      ]
+    }
+  ],
+  "reinforcement_regions": 19,
+  "parts": 21,
+  "seconds": 168225,
+  "grams": 1233.4,
+  "blend_sha256": "e72cd09a13be8ca736d3774c1a4141553a0a7336057323ade565abc10b217c1a",
+  "orca_3mf_sha256": "731f06cbdcfca69e96e53635ba86871f3584fc12a1cbe8ed7074075175ac5c8e"
+}

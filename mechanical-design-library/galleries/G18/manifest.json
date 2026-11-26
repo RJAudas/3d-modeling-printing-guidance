@@ -1,0 +1,318 @@
+{
+  "G18-001": {
+    "id": "G18-001",
+    "name": "Self-supporting horizontal opening",
+    "gallery": "G18",
+    "intent": "Pass a shaft through a sideways bore with a peaked roof.",
+    "installation": "Feed along Y under the peak.",
+    "release": "Reverse the installation path with access to the entry face.",
+    "retention": "Functional seating and access are shown against the cut sample.",
+    "print_considerations": "Print standing on the flat foot. Inspect the top of the round control and the peaked roof.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-010 MASTER",
+    "source": "scripts/phase2_manufacturing.py",
+    "dependencies": [
+      "G13-010"
+    ],
+    "canonical_ref": "G13-010",
+    "implementation": "alias",
+    "export_parts": [
+      "Sample"
+    ],
+    "nonprintable_proxies": [
+      "Shaft gauge"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [
+      "Round horizontal control"
+    ],
+    "stages": [
+      "Install Shaft gauge"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G18-digital.json",
+    "aliases": [
+      "make a sideways hole easier to print",
+      "teardrop bore"
+    ],
+    "study_asset": "G18-printability-and-manufacturing-patterns.blend",
+    "study_scene": "G18-001 · Self-supporting horizontal opening",
+    "local_collection": "G18-001 SOURCE VIEW",
+    "canonical_evidence": "validation/G13-digital.json"
+  },
+  "G18-002": {
+    "id": "G18-002",
+    "name": "Chamfer under a ledge",
+    "gallery": "G18",
+    "intent": "Replace the underside of a projecting ledge with a continuous slope.",
+    "installation": "Print upright on the narrow foot. Compare the first layer beyond the stem in each sample.",
+    "release": "",
+    "retention": "The added wedge consumes space below the ledge; check that the underside can change.",
+    "print_considerations": "Keep the top service face level. Compare underside paths and access for cleanup.",
+    "asset": "G18-printability-and-manufacturing-patterns.blend",
+    "collection": "G18-002 MASTER",
+    "source": "scripts/phase2_manufacturing.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Sloped underside"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "projection_mm": 12,
+      "rise_mm": 8
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Horizontal underside"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G18-digital.json",
+    "aliases": [
+      "avoid support under a lip",
+      "sloped underside"
+    ],
+    "study_asset": "G18-printability-and-manufacturing-patterns.blend",
+    "study_scene": "G18-002 · Chamfer under a ledge",
+    "local_collection": "G18-002 MASTER"
+  },
+  "G18-003": {
+    "id": "G18-003",
+    "name": "Short bridge over an open slot",
+    "gallery": "G18",
+    "intent": "Span an open slot between two established supports.",
+    "installation": "Stand both feet on the bed. The roof must bridge from the left pier to the right.",
+    "release": "",
+    "retention": "Sag depends on span, direction, cooling and material. The slot ends provide inspection access.",
+    "print_considerations": "Inspect the first spanning layer and underside from the open ends.",
+    "asset": "G18-printability-and-manufacturing-patterns.blend",
+    "collection": "G18-003 MASTER",
+    "source": "scripts/phase2_manufacturing.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Bridge sample"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "open_span_mm": 10,
+      "roof_thickness_mm": 2,
+      "roof_width_mm": 8
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G18-digital.json",
+    "aliases": [
+      "bridge between posts",
+      "roof over a slot"
+    ],
+    "study_asset": "G18-printability-and-manufacturing-patterns.blend",
+    "study_scene": "G18-003 · Short bridge over an open slot",
+    "local_collection": "G18-003 MASTER"
+  },
+  "G18-004": {
+    "id": "G18-004",
+    "name": "Sacrificial membrane",
+    "gallery": "G18",
+    "intent": "Temporarily close a stepped hole so the next layers can form a smaller bore.",
+    "installation": "Print counterbore down. Pierce the thin center from above and clear it through the open recess.",
+    "release": "",
+    "retention": "Remove the web before a fastener passes through. Tool access and clean breakaway require a print.",
+    "print_considerations": "The 0.20 mm web illustrates one layer on the inherited 0.20 mm diagnostic plate; rebind to the actual process.",
+    "asset": "G18-printability-and-manufacturing-patterns.blend",
+    "collection": "G18-004 MASTER",
+    "source": "scripts/phase2_manufacturing.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Print with membrane"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "demo_membrane_mm": 0.2,
+      "through_bore_mm": 5,
+      "counterbore_mm": 12
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "After removal"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G18-digital.json",
+    "aliases": [
+      "breakaway roof",
+      "sacrificial hole membrane"
+    ],
+    "study_asset": "G18-printability-and-manufacturing-patterns.blend",
+    "study_scene": "G18-004 · Sacrificial membrane",
+    "local_collection": "G18-004 MASTER"
+  },
+  "G18-005": {
+    "id": "G18-005",
+    "name": "Split for print orientation",
+    "gallery": "G18",
+    "intent": "Split an overhanging L into two parts with accessible print faces.",
+    "installation": "Print the upright on its side and the shelf broad top down. Align the lap surfaces and bond if permanent retention is needed.",
+    "release": "",
+    "retention": "The lap locates the height and increases bonding area. It lifts apart until secured.",
+    "print_considerations": "Compare the unsplit upright with each flat print pose. Inspect both mating faces before joining.",
+    "asset": "G18-printability-and-manufacturing-patterns.blend",
+    "collection": "G18-005 MASTER",
+    "source": "scripts/phase2_manufacturing.py",
+    "dependencies": [
+      "J18"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Upright with lap",
+      "Shelf with lap"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "shelf_projection_mm": 16,
+      "lap_length_mm": 4
+    },
+    "fit_status": "bond_line_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [
+      "Unsplit upright",
+      "Independent print poses"
+    ],
+    "stages": [
+      "Install Shelf with lap"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G18-digital.json",
+    "aliases": [
+      "split so both pieces print flat",
+      "reorient a shelf"
+    ],
+    "study_asset": "G18-printability-and-manufacturing-patterns.blend",
+    "study_scene": "G18-005 · Split for print orientation",
+    "local_collection": "G18-005 MASTER"
+  },
+  "G18-006": {
+    "id": "G18-006",
+    "name": "First-layer edge relief",
+    "gallery": "G18",
+    "intent": "Make room for a flared first layer at two mating edges.",
+    "installation": "Place the relieved edges on the bed. Compare the two faces above the bevel with the square control.",
+    "release": "",
+    "retention": "The illustrated relief is schematic. Measure the printed edge before choosing a functional relief size.",
+    "print_considerations": "Use the existing profile and compare the bottom edge. Slicer compensation is a separate setting.",
+    "asset": "G18-printability-and-manufacturing-patterns.blend",
+    "collection": "G18-006 MASTER",
+    "source": "scripts/phase2_manufacturing.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Relieved edges"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "unrelieved_width_mm": 18,
+      "schematic_relief_leg_mm": 0.5
+    },
+    "fit_status": "calibrated_edge_relief_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [
+      "Square edge"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G18-digital.json",
+    "aliases": [
+      "elephant foot at a joint",
+      "first-layer chamfer"
+    ],
+    "study_asset": "G18-printability-and-manufacturing-patterns.blend",
+    "study_scene": "G18-006 · First-layer edge relief",
+    "local_collection": "G18-006 MASTER"
+  }
+}

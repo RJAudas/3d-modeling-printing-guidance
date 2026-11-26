@@ -1,0 +1,491 @@
+{
+  "profile": "../joint-reference/exports/J12-matched-pilot.3mf",
+  "template_settings_sha256": "326b60e684e9d412d3355d925097fea4303d23e0b8cb68460d81c0ba3233f73a",
+  "purpose": "Diagnostic nominal solids. Physical print pending.",
+  "samples": {
+    "G05-003": {
+      "filename": "G05-003.3mf",
+      "sha256": "40bf98ffc9d905d468e6c03af55a69f37c3b6ac74509d83ab50b841f407ba49e",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Track_on_end": {
+          "Outer wall": 3421,
+          "Inner wall": 11469,
+          "wall_layers": 180,
+          "first_z_mm": 0.2,
+          "last_z_mm": 36.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Track_on_end": {
+          "Inner wall": 11469,
+          "Outer wall": 3421,
+          "Bottom surface": 12,
+          "Internal solid infill": 2670,
+          "Top surface": 58
+        }
+      }
+    },
+    "G06-001": {
+      "filename": "G06-001.3mf",
+      "sha256": "4e1cb58826242ca9289ffaae3690271cc45df0dda46a0e6c4992a02316fea42e",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Leaf_on_side": {
+          "Outer wall": 427,
+          "Inner wall": 1012,
+          "wall_layers": 30,
+          "first_z_mm": 0.2,
+          "last_z_mm": 6.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Leaf_on_side": {
+          "Inner wall": 1012,
+          "Outer wall": 427,
+          "Bottom surface": 15,
+          "Internal solid infill": 882,
+          "Top surface": 57
+        }
+      },
+      "leaf_section_extrusion_tracks_at_x9_z3": 4
+    },
+    "G07-002": {
+      "filename": "G07-002.3mf",
+      "sha256": "311248dbe37c0e51b24f0d38d776a2d5eed2dafa8e5b3708b61c512e49b1a459",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Toothed_wheel": {
+          "Outer wall": 2496,
+          "Inner wall": 7362,
+          "wall_layers": 15,
+          "first_z_mm": 0.2,
+          "last_z_mm": 3.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Toothed_wheel": {
+          "Inner wall": 7362,
+          "Outer wall": 2496,
+          "Bottom surface": 126,
+          "Internal solid infill": 1911,
+          "Sparse infill": 393,
+          "Internal Bridge": 143,
+          "Top surface": 88
+        }
+      }
+    },
+    "G14-002": {
+      "filename": "G14-002.3mf",
+      "sha256": "6bd0a9a4fded95f7d3182574f689bd90d27320237a37e3b19fc53610c9e24456",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Gusset": {
+          "Outer wall": 803,
+          "Inner wall": 3762,
+          "wall_layers": 80,
+          "first_z_mm": 0.2,
+          "last_z_mm": 16.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Gusset": {
+          "Inner wall": 3762,
+          "Outer wall": 803,
+          "Bottom surface": 108,
+          "Internal solid infill": 1352,
+          "Top surface": 128
+        }
+      }
+    },
+    "G15-006": {
+      "filename": "G15-006.3mf",
+      "sha256": "6be2b94d724b42cf48032e5f824246745965633801e72f84d81bfbf072f7ffba",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Outer_ring_seat": {
+          "Outer wall": 3605,
+          "Inner wall": 10636,
+          "wall_layers": 50,
+          "first_z_mm": 0.2,
+          "last_z_mm": 10.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Outer_ring_seat": {
+          "Inner wall": 10636,
+          "Outer wall": 3605,
+          "Bottom surface": 267,
+          "Internal solid infill": 2941,
+          "Sparse infill": 3760,
+          "Internal Bridge": 198,
+          "Top surface": 168
+        }
+      }
+    },
+    "G16-005": {
+      "filename": "G16-005.3mf",
+      "sha256": "885f5157367d241922377c1551bc964107b69f169f6b99bc3f018c6001bcbece",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Hook_on_side": {
+          "Outer wall": 362,
+          "Inner wall": 1373,
+          "wall_layers": 20,
+          "first_z_mm": 0.2,
+          "last_z_mm": 4.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Hook_on_side": {
+          "Inner wall": 1373,
+          "Outer wall": 362,
+          "Top surface": 52
+        }
+      }
+    },
+    "G17-002": {
+      "filename": "G17-002.3mf",
+      "sha256": "1649b8f606a4f4c81b3af49854e83cbca293089c39ffd274bb58a3c9a1aac6b2",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Texture": {
+          "Outer wall": 4146,
+          "Inner wall": 11737,
+          "wall_layers": 30,
+          "first_z_mm": 0.2,
+          "last_z_mm": 6.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Texture": {
+          "Inner wall": 11737,
+          "Outer wall": 4146,
+          "Bottom surface": 113,
+          "Internal solid infill": 1127,
+          "Sparse infill": 1616,
+          "Internal Bridge": 133,
+          "Top surface": 60
+        }
+      }
+    },
+    "G18-001": {
+      "filename": "G18-001.3mf",
+      "sha256": "3aac966191b9c0327cb5289be542ad7383d21bc46d700328aa2bbd5db1a477ec",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Round": {
+          "Outer wall": 598,
+          "Inner wall": 1594,
+          "wall_layers": 90,
+          "first_z_mm": 0.2,
+          "last_z_mm": 18.0
+        },
+        "Peaked": {
+          "Outer wall": 647,
+          "Inner wall": 1674,
+          "wall_layers": 90,
+          "first_z_mm": 0.2,
+          "last_z_mm": 18.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Peaked": {
+          "Inner wall": 1674,
+          "Outer wall": 647,
+          "Bottom surface": 76,
+          "Internal solid infill": 1205,
+          "Sparse infill": 2304,
+          "Internal Bridge": 111,
+          "Top surface": 79,
+          "Bridge": 83
+        },
+        "Round": {
+          "Inner wall": 1594,
+          "Outer wall": 598,
+          "Bottom surface": 76,
+          "Internal solid infill": 1187,
+          "Sparse infill": 2340,
+          "Internal Bridge": 111,
+          "Top surface": 79,
+          "Overhang wall": 17,
+          "Bridge": 35
+        }
+      }
+    },
+    "G18-002": {
+      "filename": "G18-002.3mf",
+      "sha256": "ac67ef4e98ba3e38078125c508fed04d2223c5ce819d2011c49dbcfa2ff3c714",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Ledge": {
+          "Outer wall": 243,
+          "Inner wall": 717,
+          "wall_layers": 60,
+          "first_z_mm": 0.2,
+          "last_z_mm": 12.0
+        },
+        "Sloped": {
+          "Outer wall": 320,
+          "Inner wall": 708,
+          "wall_layers": 60,
+          "first_z_mm": 0.2,
+          "last_z_mm": 12.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Sloped": {
+          "Inner wall": 708,
+          "Outer wall": 320,
+          "Bottom surface": 23,
+          "Internal solid infill": 582,
+          "Sparse infill": 848,
+          "Internal Bridge": 68,
+          "Top surface": 48
+        },
+        "Ledge": {
+          "Inner wall": 717,
+          "Outer wall": 243,
+          "Bottom surface": 20,
+          "Internal solid infill": 580,
+          "Sparse infill": 487,
+          "Overhang wall": 20,
+          "Bridge": 35,
+          "Internal Bridge": 68,
+          "Top surface": 48
+        }
+      }
+    },
+    "G18-003": {
+      "filename": "G18-003.3mf",
+      "sha256": "fe8fef3704d901bce6c4ea257e550a268b9cb9148e2778e26afceb17fe1c5a47",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Bridge": {
+          "Outer wall": 330,
+          "Inner wall": 978,
+          "wall_layers": 45,
+          "first_z_mm": 0.2,
+          "last_z_mm": 9.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Bridge": {
+          "Inner wall": 978,
+          "Outer wall": 330,
+          "Bottom surface": 24,
+          "Internal solid infill": 1164,
+          "Overhang wall": 24,
+          "Bridge": 67,
+          "Sparse infill": 14,
+          "Internal Bridge": 44,
+          "Top surface": 48
+        }
+      },
+      "first_slot_center_deposition_z_mm": 7.2
+    },
+    "G18-004": {
+      "filename": "G18-004.3mf",
+      "sha256": "7013a3939c1ced02b2938d692147ceec728c286cef6a410a5a874b7b209e8703",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Open": {
+          "Outer wall": 5134,
+          "Inner wall": 13661,
+          "wall_layers": 45,
+          "first_z_mm": 0.2,
+          "last_z_mm": 9.0
+        },
+        "Membrane": {
+          "Outer wall": 5148,
+          "Inner wall": 13747,
+          "wall_layers": 45,
+          "first_z_mm": 0.2,
+          "last_z_mm": 9.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Membrane": {
+          "Inner wall": 13747,
+          "Outer wall": 5148,
+          "Bridge": 93,
+          "Internal solid infill": 1463,
+          "Sparse infill": 628,
+          "Internal Bridge": 116,
+          "Top surface": 60
+        },
+        "Open": {
+          "Inner wall": 13661,
+          "Outer wall": 5134,
+          "Overhang wall": 141,
+          "Bridge": 136,
+          "Internal solid infill": 1463,
+          "Sparse infill": 628,
+          "Internal Bridge": 116,
+          "Top surface": 60
+        }
+      },
+      "membrane_center_deposition_z_mm": [
+        5.2
+      ],
+      "cleared_control_center_layers": 0
+    },
+    "G18-005": {
+      "filename": "G18-005.3mf",
+      "sha256": "85ba86cd9cbc22d3db49797d80eac0385ed35f87c0085c61707bf30f5d749751",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Shelf_flat": {
+          "Outer wall": 60,
+          "Inner wall": 168,
+          "wall_layers": 15,
+          "first_z_mm": 0.2,
+          "last_z_mm": 3.0
+        },
+        "Upright_flat": {
+          "Outer wall": 553,
+          "Inner wall": 1409,
+          "wall_layers": 50,
+          "first_z_mm": 0.2,
+          "last_z_mm": 10.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Upright_flat": {
+          "Inner wall": 1409,
+          "Outer wall": 553,
+          "Internal solid infill": 240,
+          "Top surface": 40
+        },
+        "Shelf_flat": {
+          "Inner wall": 168,
+          "Outer wall": 60,
+          "Bottom surface": 52,
+          "Internal solid infill": 545,
+          "Sparse infill": 50,
+          "Top surface": 59,
+          "Internal Bridge": 45
+        }
+      }
+    },
+    "G18-006": {
+      "filename": "G18-006.3mf",
+      "sha256": "0f77d87407f5083aad2a40b797b92ab3795f88d354b6e0721e5504c112771e2d",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Square": {
+          "Outer wall": 120,
+          "Inner wall": 348,
+          "wall_layers": 30,
+          "first_z_mm": 0.2,
+          "last_z_mm": 6.0
+        },
+        "Relieved": {
+          "Outer wall": 128,
+          "Inner wall": 348,
+          "wall_layers": 30,
+          "first_z_mm": 0.2,
+          "last_z_mm": 6.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "object_extrusion_segments": {
+        "Relieved": {
+          "Inner wall": 348,
+          "Outer wall": 128,
+          "Bottom surface": 55,
+          "Internal solid infill": 568,
+          "Sparse infill": 394,
+          "Internal Bridge": 64,
+          "Top surface": 48
+        },
+        "Square": {
+          "Inner wall": 348,
+          "Outer wall": 120,
+          "Bottom surface": 59,
+          "Internal solid infill": 571,
+          "Sparse infill": 394,
+          "Internal Bridge": 64,
+          "Top surface": 48
+        }
+      }
+    }
+  }
+}

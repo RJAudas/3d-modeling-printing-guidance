@@ -1,0 +1,137 @@
+{
+  "inherited_profile": "../joint-reference/exports/J12-matched-pilot.3mf",
+  "settings_sha256": "326b60e684e9d412d3355d925097fea4303d23e0b8cb68460d81c0ba3233f73a",
+  "units": {
+    "nominal_cube_mm": 20,
+    "orca_stl_dimensions_mm": {
+      "x": 20.0,
+      "y": 20.0,
+      "z": 20.0
+    }
+  },
+  "purpose": "Toolpath inspection on nominal geometry. Plates were temporary. Physical fit remains pending.",
+  "samples": {
+    "G02-001": {
+      "filename": "G02-001-slice.3mf",
+      "sha256": "b5a46aa59dfc059ab1093ee9b46dc958b4de9c1de19cd745a6732f9c96228aec",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Upright_knuckles": {
+          "Outer wall": 2641,
+          "Inner wall": 5332,
+          "wall_layers": 110,
+          "first_z_mm": 0.2,
+          "last_z_mm": 22.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "feature_sections": {
+        "Bridge": 1,
+        "Internal Bridge": 0,
+        "Support": 0,
+        "Overhang wall": 5
+      },
+      "pose": "Authored XYZ, translated onto bed at lowest Z"
+    },
+    "G03-008": {
+      "filename": "G03-008-slice.3mf",
+      "sha256": "f88a1ccf2e471d7fcfbf77262e91d091f920c0804d23f62aa9c2575c25bf602d",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Button_keeper": {
+          "Outer wall": 990,
+          "Inner wall": 2527,
+          "wall_layers": 70,
+          "first_z_mm": 0.2,
+          "last_z_mm": 14.0
+        },
+        "Fixed_hook": {
+          "Outer wall": 321,
+          "Inner wall": 649,
+          "wall_layers": 80,
+          "first_z_mm": 0.2,
+          "last_z_mm": 16.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "feature_sections": {
+        "Bridge": 3,
+        "Internal Bridge": 1,
+        "Support": 0,
+        "Overhang wall": 32
+      },
+      "pose": "Authored XYZ, translated onto bed at lowest Z"
+    },
+    "G04-003": {
+      "filename": "G04-003-slice.3mf",
+      "sha256": "1afd0c60956669796a1564a58e68a1072872d0481c7deeed30387c1fa0bf5ef1",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Button_web": {
+          "Outer wall": 543,
+          "Inner wall": 1788,
+          "wall_layers": 70,
+          "first_z_mm": 0.2,
+          "last_z_mm": 14.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "feature_sections": {
+        "Bridge": 1,
+        "Internal Bridge": 1,
+        "Support": 0,
+        "Overhang wall": 5
+      },
+      "pose": "Authored XYZ, translated onto bed at lowest Z"
+    },
+    "G13-010": {
+      "filename": "G13-010-slice.3mf",
+      "sha256": "5eb0c5e7e286dbbc7a3270aab483617d28ac9fcc385cfaf0978abafed3f1756c",
+      "printer": "Bambu Lab P1S",
+      "material": [
+        "Bambu PETG HF @BBL P1S 0.4 nozzle"
+      ],
+      "layer_mm": "0.2",
+      "wall_paths": {
+        "Peaked_bore": {
+          "Outer wall": 647,
+          "Inner wall": 1674,
+          "wall_layers": 90,
+          "first_z_mm": 0.2,
+          "last_z_mm": 18.0
+        },
+        "Round_control": {
+          "Outer wall": 598,
+          "Inner wall": 1594,
+          "wall_layers": 90,
+          "first_z_mm": 0.2,
+          "last_z_mm": 18.0
+        }
+      },
+      "zero_reported_repairs": true,
+      "physical": "physical_test_pending",
+      "feature_sections": {
+        "Bridge": 2,
+        "Internal Bridge": 4,
+        "Support": 0,
+        "Overhang wall": 12
+      },
+      "pose": "Authored XYZ, translated onto bed at lowest Z"
+    }
+  }
+}

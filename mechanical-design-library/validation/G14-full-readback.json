@@ -1,0 +1,71 @@
+{
+  "file": "G14-structural-reinforcement.blend",
+  "sha256": "0191d86168874c9672c58368dc500ede7b280cfe9929d36cde5ca365a9484e58",
+  "opening_scene": "00 \u00b7 Structural reinforcement",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G14-001": {
+      "Featured sample": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1120.0
+      }
+    },
+    "G14-002": {
+      "Featured sample": {
+        "faces": 42,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1698.05673
+      }
+    },
+    "G14-003": {
+      "Featured sample": {
+        "faces": 576,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 2082.29812
+      }
+    },
+    "G14-004": {
+      "Featured sample": {
+        "faces": 118,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1476.23482
+      }
+    },
+    "G14-005": {
+      "Featured sample": {
+        "faces": 30,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1260.0
+      }
+    },
+    "G14-006": {
+      "Featured sample": {
+        "faces": 724,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 839.99999
+      }
+    }
+  },
+  "clean_append": {
+    "G14-001 MASTER": 1,
+    "G14-002 MASTER": 1,
+    "G14-003 MASTER": 1,
+    "G14-004 MASTER": 1,
+    "G14-005 MASTER": 1,
+    "G14-006 MASTER": 1
+  }
+}

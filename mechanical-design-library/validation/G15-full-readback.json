@@ -1,0 +1,85 @@
+{
+  "file": "G15-fasteners-and-hardware-integration.blend",
+  "sha256": "7c65f602838fed25451a808d7207a66c538de6a0391c34973f426e1eb10933b3",
+  "opening_scene": "00 \u00b7 Fasteners and hardware integration",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G15-001": {
+      "Sample": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1407.2502
+      }
+    },
+    "G15-002": {
+      "Sample": {
+        "faces": 562,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4374.08297
+      }
+    },
+    "G15-003": {
+      "Bottom plate": {
+        "faces": 272,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 802.27058
+      },
+      "Upper plate": {
+        "faces": 272,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 634.27058
+      }
+    },
+    "G15-004": {
+      "Carrier": {
+        "faces": 160,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1972.72284
+      },
+      "Shutter": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 172.0
+      }
+    },
+    "G15-005": {
+      "Aligned ears": {
+        "faces": 1060,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 843.58162
+      }
+    },
+    "G15-006": {
+      "Bearing block": {
+        "faces": 832,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 5386.17645
+      }
+    }
+  },
+  "clean_append": {
+    "G15-003 MASTER": 2,
+    "G15-005 MASTER": 1,
+    "G15-006 MASTER": 1,
+    "G13-008 MASTER": 1,
+    "G13-007 MASTER": 1,
+    "G13-009 MASTER": 2
+  }
+}

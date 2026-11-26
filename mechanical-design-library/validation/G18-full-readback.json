@@ -1,0 +1,78 @@
+{
+  "file": "G18-printability-and-manufacturing-patterns.blend",
+  "sha256": "ce737927f33b862974978024b11c202efc5e42f220bf2f1845f39d9f565d5838",
+  "opening_scene": "00 \u00b7 Printability and manufacturing patterns",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G18-001": {
+      "Sample": {
+        "faces": 224,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3783.63829
+      }
+    },
+    "G18-002": {
+      "Sloped underside": {
+        "faces": 16,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1680.0
+      }
+    },
+    "G18-003": {
+      "Bridge sample": {
+        "faces": 36,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 880.0
+      }
+    },
+    "G18-004": {
+      "Print with membrane": {
+        "faces": 1070,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1645.92965
+      }
+    },
+    "G18-005": {
+      "Upright with lap": {
+        "faces": 36,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 700.0
+      },
+      "Shelf with lap": {
+        "faces": 24,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 420.0
+      }
+    },
+    "G18-006": {
+      "Relieved edges": {
+        "faces": 20,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1077.5
+      }
+    }
+  },
+  "clean_append": {
+    "G18-002 MASTER": 1,
+    "G18-003 MASTER": 1,
+    "G18-004 MASTER": 1,
+    "G18-005 MASTER": 2,
+    "G18-006 MASTER": 1,
+    "G13-010 MASTER": 1
+  }
+}

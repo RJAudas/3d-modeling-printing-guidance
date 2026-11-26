@@ -1,0 +1,37 @@
+{
+  "standalone_verified": 54,
+  "edits": [
+    {
+      "path": "${CODEX_SKILLS_DIR}/design-durable-fdm-parts/SKILL.md",
+      "before": "3ad2b713c3be26a077648621a88cb918287f8c7fd57f63d1a2da0dad368bd916",
+      "after": "7ff2769df8f40e07443e383d1b73dd789d2c864dc01616b6cab0f7422d5fad43",
+      "offset": 1367,
+      "inserted": "For hinges, closures, controls and cut features, start with the [mechanical design catalog](${REPO_ROOT}/mechanical-design-library/catalog.md). For advice, suggest the stable ID and the tradeoff that matters for the requested motion, retention and service access. For a model edit, resolve the gallery and MASTER collection, inspect the sequence, bind the target fit inputs and verify assembly, operation and removal. The catalog links the relevant evidence.\r\n\r\n",
+      "original_bytes_recovered": true
+    },
+    {
+      "path": "${GUIDE_PROJECT_ROOT}/skill_packages/design-durable-fdm-parts/SKILL.md",
+      "before": "3ad2b713c3be26a077648621a88cb918287f8c7fd57f63d1a2da0dad368bd916",
+      "after": "7ff2769df8f40e07443e383d1b73dd789d2c864dc01616b6cab0f7422d5fad43",
+      "offset": 1367,
+      "inserted": "For hinges, closures, controls and cut features, start with the [mechanical design catalog](${REPO_ROOT}/mechanical-design-library/catalog.md). For advice, suggest the stable ID and the tradeoff that matters for the requested motion, retention and service access. For a model edit, resolve the gallery and MASTER collection, inspect the sequence, bind the target fit inputs and verify assembly, operation and removal. The catalog links the relevant evidence.\r\n\r\n",
+      "original_bytes_recovered": true
+    },
+    {
+      "path": "${GUIDE_PROJECT_ROOT}/.agents/skills/prepare-ai-deck-boxes/SKILL.md",
+      "before": "8b98d1ff25f91665fe94ee06ae00395d34884034e97ddd236cf6e4a536470358",
+      "after": "c9a322f2434147e1ae40c3845d605c0889c74eb9a075f2753f82e3d9da00f426",
+      "offset": 1289,
+      "inserted": "| Choose a hinge and closure for a curved lid, an actuator, or a service recess | Use the [mechanical design catalog](${REPO_ROOT}/mechanical-design-library/catalog.md). Start with A02 for independent wall retention and a button-release lid. Check the card envelope, collar service access and complete opening sweep. |\r\n",
+      "original_bytes_recovered": true
+    },
+    {
+      "path": "${GUIDE_PROJECT_ROOT}/guides/README.md",
+      "before": "08dd6350c2befbb2f6ea110f2458ae8223f60b4954a6448708854e224d40c6b1",
+      "after": "978dc428e8bf70108dd81e6e7a64bd94718df810f20d3fe4a6b28f0b6adc6909",
+      "offset": 1032,
+      "inserted": "| Choose a hinge, latch, button or pocket from a Blender example | [mechanical design catalog](${REPO_ROOT}/mechanical-design-library/catalog.md) | pinless pivot, clicks shut, push to release, hidden hinge, cover a screw head, guarded button, removable module |\r\n",
+      "original_bytes_recovered": true
+    }
+  ]
+}

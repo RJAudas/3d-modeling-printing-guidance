@@ -1,0 +1,68 @@
+{
+  "control": {
+    "Front at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 1.69
+    },
+    "Back at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 1.69
+    },
+    "Left at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 1.69
+    },
+    "Right at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 1.69
+    }
+  },
+  "round": {
+    "Front at -3.1 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 0.748
+    },
+    "Front at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 0.748
+    },
+    "Back at -3.1 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 0.748
+    },
+    "Back at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 0.748
+    },
+    "Left at -3.1 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 0.748
+    },
+    "Left at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 0.748
+    },
+    "Right at -3.1 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 0.748
+    },
+    "Right at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 0.748
+    }
+  },
+  "hybrid": {
+    "Front at +2.7 mm": {
+      "stem_paths": 3,
+      "sliced_retaining_overlap_mm": 1.69
+    },
+    "Back at -16.3 mm": {
+      "stem_paths": 5,
+      "sliced_retaining_overlap_mm": 0.748
+    },
+    "Back at +16.3 mm": {
+      "stem_paths": 5,
+      "sliced_retaining_overlap_mm": 0.748
+    }
+  }
+}

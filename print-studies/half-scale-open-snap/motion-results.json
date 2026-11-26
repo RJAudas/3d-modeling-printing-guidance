@@ -1,0 +1,28 @@
+{
+  "control": {
+    "seated_overlap_mm3": 0.0,
+    "straight_lift_overlap_at_0_60_mm3": 47.265,
+    "unsupported_new_layer_islands_above_0_01_mm2": 0
+  },
+  "round": {
+    "seated_overlap_mm3": 0.0,
+    "straight_lift_overlap_at_0_60_mm3": 7.691,
+    "unsupported_new_layer_islands_above_0_01_mm2": 0,
+    "radial_trial_deflection_mm": 1.0,
+    "sampled_reverse_path_with_flex": true,
+    "max_sampled_insertion_or_recovery_overlap_mm3": 0.0
+  },
+  "hybrid": {
+    "seated_overlap_mm3": 0.0,
+    "straight_lift_overlap_at_0_60_mm3": 19.875,
+    "unsupported_new_layer_islands_above_0_01_mm2": 0,
+    "rear_feed_mm": 9,
+    "feed_angle_degrees": 25,
+    "front_trial_deflection_mm": 1.92,
+    "axial_stop_overlap_at_plus_minus_0_60_mm3": [
+      7.22,
+      7.22
+    ],
+    "max_sampled_insertion_or_recovery_overlap_mm3": 0.0
+  }
+}

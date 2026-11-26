@@ -1,0 +1,529 @@
+{
+  "G04-001": {
+    "id": "G04-001",
+    "name": "Captive linear plunger",
+    "gallery": "G04",
+    "intent": "Transmit a short push through an enclosure wall.",
+    "installation": "Feed the stem down through the guide. Snap the clip onto the exposed groove from the side.",
+    "release": "Remove the clip laterally before lifting the stem. Reset the plain plunger by hand.",
+    "retention": "The clip limits outward travel and the cap stops against the guide after 4 mm.",
+    "print_considerations": "Inspect the guide bore in the intended pose and the clip's net section.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-001 MASTER",
+    "source": "scripts/pilots.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Guide",
+      "Plunger",
+      "Clip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "stroke_mm": 4,
+      "guide_length_mm": 8
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Keyed stem and matching guide"
+    ],
+    "stages": [
+      "Install Plunger",
+      "Install Clip",
+      "Press and manually reset"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-002": {
+    "id": "G04-002",
+    "name": "Spring-return push button",
+    "gallery": "G04",
+    "intent": "Reset a guided plunger after a momentary press.",
+    "installation": "Place the coil around the guide, insert the stem from above and fit the lower clip.",
+    "release": "Press to the mechanical stop, then allow spring recovery. Remove the clip for service.",
+    "retention": "The flange and clip limit motion. A separate compression spring provides return.",
+    "print_considerations": "Use the selected spring's real free and solid lengths and verify return force.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-002 MASTER",
+    "source": "scripts/actuators.py",
+    "dependencies": [
+      "G04-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Guide",
+      "Plunger",
+      "Clip"
+    ],
+    "nonprintable_proxies": [
+      "Compression spring"
+    ],
+    "dimensions": {
+      "stroke_mm": 4,
+      "spring_space_mm": [
+        6,
+        10
+      ]
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Plunger",
+      "Compression and return"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-003": {
+    "id": "G04-003",
+    "name": "Integral flexure button",
+    "gallery": "G04",
+    "intent": "Press a panel pad to move an integral output nose.",
+    "installation": "Print the frame and flexure together; leave the space under the beam clear.",
+    "release": "Release the pad for elastic return.",
+    "retention": "The pad is rooted in the frame. A pedestal bounds travel at 2 mm.",
+    "print_considerations": "Choose orientation for continuous material at the root and test recovery and fatigue.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-003 MASTER",
+    "source": "scripts/actuators.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Flexure frame"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Illustrative pad deflection"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-004": {
+    "id": "G04-004",
+    "name": "Two-sided rocker",
+    "gallery": "G04",
+    "intent": "Drive an output with a finger pad on a captured pivot.",
+    "installation": "Interleave the pivot, insert the headed pin and snap on its clip.",
+    "release": "Rock back by hand; remove the clip and pin to service.",
+    "retention": "A captured Z pivot controls motion; end faces limit the pad travel.",
+    "print_considerations": "Check fingertip clearance, pin support and the output sweep.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-004 MASTER",
+    "source": "scripts/actuators.py",
+    "dependencies": [
+      "G02-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Fixed leaf",
+      "Moving leaf",
+      "Headed pin",
+      "Removable clip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "angle_limits_deg": [
+        -12,
+        12
+      ]
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Headed pin",
+      "Pad and output sweep"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 10
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-005": {
+    "id": "G04-005",
+    "name": "Sliding thumb actuator",
+    "gallery": "G04",
+    "intent": "Deliver ten millimetres of short linear thumb travel.",
+    "installation": "Slide the shortened T carrier down the open end and retain the end cheek in the host frame.",
+    "release": "Remove the cheek to service the carrier.",
+    "retention": "The T head retains transverse load. Lower floor and upper cheek terminate the stroke.",
+    "print_considerations": "Check the roof of the T channel, finger pad roots and external cheek fastening.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-005 MASTER",
+    "source": "scripts/actuators.py",
+    "dependencies": [
+      "J03"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Rail",
+      "Receiver",
+      "End cheek"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Rail",
+      "Traverse guide"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 7
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-006": {
+    "id": "G04-006",
+    "name": "Pivot lever actuator",
+    "gallery": "G04",
+    "intent": "Drive an output with a finger pad on a captured pivot.",
+    "installation": "Interleave the pivot, insert the headed pin and snap on its clip.",
+    "release": "Rock back by hand; remove the clip and pin to service.",
+    "retention": "A captured Z pivot controls motion; end faces limit the pad travel.",
+    "print_considerations": "Check fingertip clearance, pin support and the output sweep.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-006 MASTER",
+    "source": "scripts/actuators.py",
+    "dependencies": [
+      "G02-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Fixed leaf",
+      "Moving leaf",
+      "Headed pin",
+      "Removable clip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "angle_limits_deg": [
+        0,
+        18
+      ]
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Headed pin",
+      "Pad and output sweep"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 10
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-007": {
+    "id": "G04-007",
+    "name": "Rotary thumbwheel selector",
+    "gallery": "G04",
+    "intent": "Turn a retained shaft with a keyed output.",
+    "installation": "Lower the keyed output through the journal before fitting the split ring.",
+    "release": "Turn freely or remove the lower ring for service.",
+    "retention": "Wheel shoulder and ring prevent axial walkout. The rectangular output transmits rotation.",
+    "print_considerations": "Inspect the ring groove and repeat angular motion with the actual load.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-007 MASTER",
+    "source": "scripts/actuators.py",
+    "dependencies": [
+      "G02-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Bearing plate",
+      "Selector",
+      "Snap ring"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Selector",
+      "Turn keyed output"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-008": {
+    "id": "G04-008",
+    "name": "Push-push output actuator",
+    "gallery": "G04",
+    "intent": "Alternate a retained and extended output on successive presses.",
+    "installation": "Feed the carriage through the open end with its shoe and springs, then seat the two locating pegs of the entry cap. Capture the cap under the host cover.",
+    "release": "First press and release seats the follower at the central notch. A second press and release follows the other branch to the extended rest.",
+    "retention": "The depressed output rests in the re-entrant notch under axial bias. A spring pushes the follower down each floor step.",
+    "print_considerations": "Check floor steps, follower tip, spring preload and branch choice through repeated operation.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-008 MASTER",
+    "source": "scripts/pushpush.py",
+    "dependencies": [
+      "G03-010"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Cam housing",
+      "Entry cap",
+      "Axial carriage",
+      "Cross shoe",
+      "Sprung follower"
+    ],
+    "nonprintable_proxies": [
+      "Follower spring",
+      "Carriage spring"
+    ],
+    "dimensions": {
+      "input_extrema_y_mm": [
+        0,
+        12,
+        7,
+        12,
+        0
+      ],
+      "track_nodes_xy_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          -6,
+          12
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "The prescribed path and reverse-step obstructions can be measured. Automatic branch selection under actual spring loads is unverified.",
+    "variants": [],
+    "stages": [
+      "Install Axial carriage",
+      "Seat cap with carriage depressed",
+      "1. Press inward",
+      "1. Release to retained notch",
+      "1. Press again",
+      "1. Return to extended rest",
+      "2. Press inward",
+      "2. Release to retained notch",
+      "2. Press again",
+      "2. Return to extended rest"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 4
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-009": {
+    "id": "G04-009",
+    "name": "Perpendicular motion actuator",
+    "gallery": "G04",
+    "intent": "Turn a vertical button stroke into a horizontal output.",
+    "installation": "Install the follower and return coil into the output bearing, then seat the keyed button and clip. Attach its wedge below the guide.",
+    "release": "The side coil returns the follower against the ramp; remove the wedge/clip for service.",
+    "retention": "A 45-degree contact surface gives 1:1 nominal displacement. The guide carries side load.",
+    "print_considerations": "Test sliding friction, coil solid height and actual return force.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-009 MASTER",
+    "source": "scripts/actuators.py",
+    "dependencies": [
+      "G04-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Guide",
+      "Plunger",
+      "Clip",
+      "Wedge shoe",
+      "Output follower"
+    ],
+    "nonprintable_proxies": [
+      "Return coil"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "The keyed shoe needs lateral capture in its surrounding housing. Verify follower preload, friction and return.",
+    "variants": [],
+    "stages": [
+      "Install Wedge shoe",
+      "Ramp drives lateral output"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  },
+  "G04-010": {
+    "id": "G04-010",
+    "name": "Guarded release button",
+    "gallery": "G04",
+    "intent": "Recess a service control below an external contact plane.",
+    "installation": "Feed the stem through the recessed bearing and snap the underside clip into its groove.",
+    "release": "Reach the cap through the finger recess, press and reset.",
+    "retention": "Rim stands 2 mm above the resting cap. Clip and guide define its travel.",
+    "print_considerations": "Check fingertip reach and actual accidental-contact susceptibility.",
+    "asset": "G04-buttons-and-actuators.blend",
+    "collection": "G04-010 MASTER",
+    "source": "scripts/actuators.py",
+    "dependencies": [
+      "G04-001",
+      "G13-013"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Guide",
+      "Plunger",
+      "Clip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Plunger",
+      "Press below rim"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G04-digital.json"
+  }
+}

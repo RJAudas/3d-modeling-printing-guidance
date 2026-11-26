@@ -1,0 +1,188 @@
+{
+  "file": "phase1-assemblies.blend",
+  "sha256": "1879f95d5d63b5a048c1c297233f506f0799e40ea7842bef3fd8d74a337964f2",
+  "opening_scene": "00 \u00b7 Mechanical assemblies",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "A02": {
+      "Front": {
+        "faces": 130,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 19344.01236
+      },
+      "Back": {
+        "faces": 130,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 19344.01236
+      },
+      "Left": {
+        "faces": 76,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 11855.01803
+      },
+      "Floor": {
+        "faces": 12,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 9744.0
+      },
+      "Right": {
+        "faces": 70,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 11271.47713
+      },
+      "Collar": {
+        "faces": 1914,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 7989.25396
+      },
+      "Lid": {
+        "faces": 2328,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 23473.89254
+      }
+    },
+    "A03": {
+      "Receiver": {
+        "faces": 1188,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 7502.27058
+      },
+      "Module frame": {
+        "faces": 1128,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 10814.89781
+      },
+      "Service yoke": {
+        "faces": 1548,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1004.02148
+      },
+      "Yoke clip": {
+        "faces": 436,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 7.00827
+      },
+      "Output witness": {
+        "faces": 60,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 532.67699
+      },
+      "Indicator clip": {
+        "faces": 44,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 33.03303
+      },
+      "Plunger": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1290.18571
+      },
+      "Clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 71.1078
+      }
+    },
+    "A04": {
+      "Round roof - Sample": {
+        "faces": 272,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3818.15221
+      },
+      "Peaked roof - Sample": {
+        "faces": 224,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3783.63828
+      },
+      "Flat seat - Sample": {
+        "faces": 528,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4374.37473
+      },
+      "Conical seat - Sample": {
+        "faces": 400,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4482.39742
+      },
+      "Blind floor - Sample": {
+        "faces": 268,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4510.62642
+      },
+      "Trapped nut - Sample": {
+        "faces": 562,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4374.08297
+      },
+      "Shielded button - Sample": {
+        "faces": 974,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 8556.3303
+      },
+      "Captured disc - Carrier": {
+        "faces": 160,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1972.72283
+      },
+      "Captured disc - Shutter": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 172.0
+      }
+    }
+  },
+  "clean_append": {
+    "A02 MASTER": 7,
+    "A03 MASTER": 8,
+    "A04 MASTER": 9
+  }
+}

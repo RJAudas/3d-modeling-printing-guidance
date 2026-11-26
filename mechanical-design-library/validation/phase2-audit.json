@@ -1,0 +1,75 @@
+{
+  "groups": {
+    "G05": {
+      "native": 6,
+      "aliases": 0,
+      "blocked": 0,
+      "pose_samples": 252,
+      "retention_probes": 6,
+      "illustrations": 7
+    },
+    "G06": {
+      "native": 5,
+      "aliases": 1,
+      "blocked": 0,
+      "pose_samples": 42,
+      "retention_probes": 0,
+      "illustrations": 7
+    },
+    "G07": {
+      "native": 6,
+      "aliases": 0,
+      "blocked": 0,
+      "pose_samples": 424,
+      "retention_probes": 4,
+      "illustrations": 7
+    },
+    "G14": {
+      "native": 6,
+      "aliases": 0,
+      "blocked": 0,
+      "pose_samples": 0,
+      "retention_probes": 0,
+      "illustrations": 7
+    },
+    "G15": {
+      "native": 3,
+      "aliases": 3,
+      "blocked": 0,
+      "pose_samples": 153,
+      "retention_probes": 3,
+      "illustrations": 7
+    },
+    "G16": {
+      "native": 4,
+      "aliases": 2,
+      "blocked": 0,
+      "pose_samples": 239,
+      "retention_probes": 6,
+      "illustrations": 7
+    },
+    "G17": {
+      "native": 5,
+      "aliases": 1,
+      "blocked": 0,
+      "pose_samples": 17,
+      "retention_probes": 0,
+      "illustrations": 7
+    },
+    "G18": {
+      "native": 5,
+      "aliases": 1,
+      "blocked": 0,
+      "pose_samples": 34,
+      "retention_probes": 0,
+      "illustrations": 7
+    }
+  },
+  "registry_entries": 122,
+  "prior_registry_records_unchanged": 74,
+  "phase2_entries": 48,
+  "illustrated_gallery_files": 14,
+  "illustrated_scenes": 136,
+  "diagnostic_slices": 13,
+  "physical_pending": 48
+}

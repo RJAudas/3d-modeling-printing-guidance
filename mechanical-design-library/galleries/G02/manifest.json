@@ -1,0 +1,515 @@
+{
+  "G02-001": {
+    "id": "G02-001",
+    "name": "Barrel and knuckle hinge",
+    "gallery": "G02",
+    "intent": "Hang a serviceable lid with distributed bearing surfaces.",
+    "installation": "Interleave both leaves at the shared Z axis, feed the headed pin from above, then push the split clip into its lower groove.",
+    "release": "Remove the split clip sideways, lift the pin and separate the leaves.",
+    "retention": "Alternating knuckles carry transverse loads. The head and clip oppose axial escape.",
+    "print_considerations": "Orient the leaves for strong roots. Long pins require straightness and end access through the full hinge.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-001 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Fixed leaf",
+      "Moving leaf",
+      "Headed pin",
+      "Removable clip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "knuckles": 3,
+      "length_mm": 22,
+      "pin_radius_mm": 2.3,
+      "sweep_deg": 85
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Headed pin",
+      "Install Removable clip",
+      "Swing and return"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-002": {
+    "id": "G02-002",
+    "name": "Pinless snap-fit hinge",
+    "gallery": "G02",
+    "intent": "Give a removable lid one rotational degree of freedom.",
+    "installation": "Press the pivot down through the open throat. Swing about Y. Open the throat to separate.",
+    "release": "Press the pivot down through the open throat. Swing about Y. Open the throat to separate.",
+    "retention": "End cheeks limit axial walkout and the narrower throat retains the pin radially.",
+    "print_considerations": "Inspect the socket arms, pivot shoulders and the full opening envelope.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-002 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [],
+    "canonical_ref": "J13",
+    "implementation": "alias",
+    "export_parts": [
+      "Pivot leaf",
+      "Socket leaf"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Press into throat",
+      "Open"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-003": {
+    "id": "G02-003",
+    "name": "Lift-off hinge",
+    "gallery": "G02",
+    "intent": "Remove a door by lifting it along the axis.",
+    "installation": "Lower the socket onto the integral post until the shoulder seats.",
+    "release": "Lift beyond the post tip, then move sideways.",
+    "retention": "The post restrains lateral translation. Upward axial travel remains available.",
+    "print_considerations": "Check socket backing and the space needed above the post.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-003 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Post leaf",
+      "Socket leaf"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Socket leaf",
+      "Rotate on seated shoulder"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-004": {
+    "id": "G02-004",
+    "name": "Continuous piano hinge",
+    "gallery": "G02",
+    "intent": "Hang a serviceable lid with distributed bearing surfaces.",
+    "installation": "Interleave both leaves at the shared Z axis, feed the headed pin from above, then push the split clip into its lower groove.",
+    "release": "Remove the split clip sideways, lift the pin and separate the leaves.",
+    "retention": "Alternating knuckles carry transverse loads. The head and clip oppose axial escape.",
+    "print_considerations": "Orient the leaves for strong roots. Long pins require straightness and end access through the full hinge.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-004 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Fixed leaf",
+      "Moving leaf",
+      "Headed pin",
+      "Removable clip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "knuckles": 9,
+      "length_mm": 72,
+      "pin_radius_mm": 2.3,
+      "sweep_deg": 85
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Headed pin",
+      "Install Removable clip",
+      "Swing and return"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-005": {
+    "id": "G02-005",
+    "name": "Concealed offset pivot",
+    "gallery": "G02",
+    "intent": "Clear a thick rear lip while hiding the bearing inside a lid.",
+    "installation": "Press the lid pivot into the internal C carrier before enclosing its sides.",
+    "release": "Open the lid and spread the accessible throat.",
+    "retention": "The offset pivot has one rotational degree of freedom. End cheeks limit axial drift.",
+    "print_considerations": "Inspect the rear edge and finger pinch area early in the opening sweep.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-005 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [
+      "J13"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Frame bracket",
+      "Arched lid"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Arched lid",
+      "Rear-edge sweep"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-006": {
+    "id": "G02-006",
+    "name": "Living hinge",
+    "gallery": "G02",
+    "intent": "Fold a one-piece cover for occasional opening.",
+    "installation": "Print the two leaves and connecting web together.",
+    "release": "Flex back to rest. The ligament is integral.",
+    "retention": "Continuity across the web holds the leaves together.",
+    "print_considerations": "Orient paths across the web and test the actual material, transition and cycle use.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-006 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Web and leaves"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "web_span_mm": 6,
+      "web_section_mm": 0.7
+    },
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Illustrative web curvature"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-007": {
+    "id": "G02-007",
+    "name": "Adjustable friction hinge",
+    "gallery": "G02",
+    "intent": "Set bearing drag with a split clamp.",
+    "installation": "Assemble the barrel pin and clip. Put the screw and nut through the split clamp ears.",
+    "release": "Back off the clamp before withdrawing the pin.",
+    "retention": "Axial capture comes from the pin and clip. Screw preload controls drag.",
+    "print_considerations": "Hardware is a dimensional proxy. Check housing flex, torque and holding angle on the actual parts.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-007 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [
+      "G02-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Fixed leaf",
+      "Moving leaf",
+      "Headed pin",
+      "Removable clip"
+    ],
+    "nonprintable_proxies": [
+      "Clamp screw",
+      "Clamp nut"
+    ],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Clamp screw",
+      "Swing clamped leaf"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": 11
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-008": {
+    "id": "G02-008",
+    "name": "Indexed detent hinge",
+    "gallery": "G02",
+    "intent": "Index a lid at successive angles.",
+    "installation": "Assemble the pivot with the sector under the frame finger, then install the pin and clip.",
+    "release": "Rotate to cam the flexible tip out of each pocket.",
+    "retention": "The detent resists rotation at 30 degree intervals. Pin shoulders retain the hinge.",
+    "print_considerations": "Test the finger root, wear, backlash and indexing torque.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-008 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [
+      "G02-001",
+      "J09"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Fixed leaf",
+      "Moving leaf",
+      "Headed pin",
+      "Removable clip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Headed pin",
+      "Index across three pockets"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": -7
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-009": {
+    "id": "G02-009",
+    "name": "Print-in-place captive hinge",
+    "gallery": "G02",
+    "intent": "Print a trapped pivot in the assembly pose.",
+    "installation": "Co-print leaves and double-headed pin. Inspect separability and trapped bridging before use.",
+    "release": "The heads permanently capture the pin.",
+    "retention": "Both pin shoulders limit axial escape.",
+    "print_considerations": "Manufacturing separation inputs and fusion behaviour are unresolved. Nominal bearing boundaries are inspection geometry.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-009 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [
+      "G02-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Fixed leaf",
+      "Moving leaf",
+      "Headed pin"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Print-in-place separation gaps and physical breakaway are unresolved.",
+    "variants": [],
+    "stages": [
+      "Intended post-release swing"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "see installation notes",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-010": {
+    "id": "G02-010",
+    "name": "Stop-limited pivot",
+    "gallery": "G02",
+    "intent": "Bound a lid's opening at two hard structural stops.",
+    "installation": "Interleave the leaves with the tongue between the stop blocks. Fit the pin and clip.",
+    "release": "Remove the clip and pin to separate.",
+    "retention": "Broad blocks intercept the tongue at zero and 75 degrees.",
+    "print_considerations": "Inspect tongue contact width and backing before applying load.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-010 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [
+      "G02-001"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Fixed leaf",
+      "Moving leaf",
+      "Headed pin",
+      "Removable clip"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Headed pin",
+      "Between hard stops"
+    ],
+    "section_plane_mm": {
+      "axis": "Z",
+      "coordinate": -3
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  },
+  "G02-011": {
+    "id": "G02-011",
+    "name": "Double-pivot hinge",
+    "gallery": "G02",
+    "intent": "Move a lid outward around an obstructing rim before folding it back.",
+    "installation": "Snap the two open sockets radially over their independent headed posts.",
+    "release": "Spread each socket and withdraw in reverse.",
+    "retention": "Two independent Z axes remain free. The illustrated sequence is one operator-selected path.",
+    "print_considerations": "Check both throat strains and the intermediate link roots.",
+    "asset": "G02-hinges-and-pivots.blend",
+    "collection": "G02-011 MASTER",
+    "source": "scripts/hinges.py",
+    "dependencies": [
+      "J13"
+    ],
+    "canonical_ref": null,
+    "implementation": "composite",
+    "export_parts": [
+      "Frame",
+      "Intermediate link",
+      "Lid leaf"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [],
+    "stages": [
+      "Install Lid leaf",
+      "First axis then second axis"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G02-digital.json"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "overview": {
+    "scene": "00 · Slides and linear guides",
+    "path": "scene-previews/G05/overview.webp",
+    "sha256": "7187cf3e8f4cc59cf751861bbc640c8db94312482ec61473fb63b7d7d9c70fbd",
+    "source_blend_sha256": "2b8c4e33f5c68cb7834810cd73a0e86051a846da4ddb5bda198ee6c2bda0a099"
+  },
+  "G05-001": {
+    "scene": "G05-001 · Rectangular channel slide",
+    "path": "scene-previews/G05/G05-001.webp",
+    "sha256": "80068ac67155783affb4682bcb80f35616eaa9ee54b64da040ef8bc6036f66e5",
+    "source_blend_sha256": "2b8c4e33f5c68cb7834810cd73a0e86051a846da4ddb5bda198ee6c2bda0a099"
+  },
+  "G05-002": {
+    "scene": "G05-002 · Captive dovetail slide",
+    "path": "scene-previews/G05/G05-002.webp",
+    "sha256": "41a8811c468782a1d52c3b5966e702360d2ac9d31965b4c02bfbb38e8b39dfc2",
+    "source_blend_sha256": "2b8c4e33f5c68cb7834810cd73a0e86051a846da4ddb5bda198ee6c2bda0a099"
+  },
+  "G05-003": {
+    "scene": "G05-003 · Captive T-track slide",
+    "path": "scene-previews/G05/G05-003.webp",
+    "sha256": "6f018a6c275b177523b0be1eba7e4682aec594497d2cd83271fdafdbd7c05ff9",
+    "source_blend_sha256": "2b8c4e33f5c68cb7834810cd73a0e86051a846da4ddb5bda198ee6c2bda0a099"
+  },
+  "G05-004": {
+    "scene": "G05-004 · Round rod and sleeve",
+    "path": "scene-previews/G05/G05-004.webp",
+    "sha256": "3ae3b7264c71069478943453eeea096505b0e5ddddbc3747f96726c6b7003093",
+    "source_blend_sha256": "2b8c4e33f5c68cb7834810cd73a0e86051a846da4ddb5bda198ee6c2bda0a099"
+  },
+  "G05-005": {
+    "scene": "G05-005 · Telescoping square tubes",
+    "path": "scene-previews/G05/G05-005.webp",
+    "sha256": "4f023f59865ebb88125447efbc1e8693605415989319bc32a4c997a3d8274edd",
+    "source_blend_sha256": "2b8c4e33f5c68cb7834810cd73a0e86051a846da4ddb5bda198ee6c2bda0a099"
+  },
+  "G05-006": {
+    "scene": "G05-006 · Simple travel stop",
+    "path": "scene-previews/G05/G05-006.webp",
+    "sha256": "9488578b422d30743ee98e4f32093b70c1aa5f3fd42297c9cfc0e5a05fb79c0b",
+    "source_blend_sha256": "2b8c4e33f5c68cb7834810cd73a0e86051a846da4ddb5bda198ee6c2bda0a099"
+  }
+}

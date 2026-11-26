@@ -1,0 +1,320 @@
+{
+  "file": "G03-locks-latches-and-catches.blend",
+  "sha256": "20c95d16bf9a961a0392551edea0340852e733564e65ae532d1e26c0c8df336e",
+  "opening_scene": "00 \u00b7 Locks, latches and catches",
+  "phase": "full",
+  "self_contained": true,
+  "patterns": {
+    "G03-001": {
+      "Guide": {
+        "faces": 590,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1093.1168
+      },
+      "Bolt": {
+        "faces": 44,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 576.0
+      },
+      "Keeper": {
+        "faces": 32,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 400.0
+      },
+      "Service pin": {
+        "faces": 508,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 194.46601
+      }
+    },
+    "G03-002": {
+      "Bearing frame": {
+        "faces": 342,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1118.19704
+      },
+      "Lid keeper": {
+        "faces": 32,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 304.0
+      },
+      "Shaft and tongue": {
+        "faces": 800,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 328.53539
+      },
+      "Keyed handle": {
+        "faces": 32,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 100.0
+      },
+      "Handle pin": {
+        "faces": 508,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 14.02821
+      }
+    },
+    "G03-003": {
+      "Clip": {
+        "faces": 84,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 638.34
+      },
+      "Keeper": {
+        "faces": 42,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 464.0
+      }
+    },
+    "G03-004": {
+      "Base": {
+        "faces": 482,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 361.94776
+      },
+      "Handle": {
+        "faces": 912,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 213.81991
+      },
+      "Hook link": {
+        "faces": 636,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 422.45847
+      },
+      "Keeper": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 246.63868
+      }
+    },
+    "G03-005": {
+      "Carrier": {
+        "faces": 160,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1972.72284
+      },
+      "Shutter": {
+        "faces": 28,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 172.0
+      }
+    },
+    "G03-006": {
+      "Squeeze clip": {
+        "faces": 140,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1377.65763
+      },
+      "Receiver bridge": {
+        "faces": 112,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1094.99999
+      }
+    },
+    "G03-007": {
+      "Plug": {
+        "faces": 1700,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 4890.67989
+      },
+      "Socket": {
+        "faces": 3132,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3363.3134
+      }
+    },
+    "G03-008": {
+      "Fixed hook": {
+        "faces": 52,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 528.84
+      },
+      "Button keeper": {
+        "faces": 220,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 754.98696
+      }
+    },
+    "G03-009": {
+      "Guide": {
+        "faces": 322,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 662.29123
+      },
+      "Ramped bolt": {
+        "faces": 272,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 324.33791
+      },
+      "Keeper": {
+        "faces": 24,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 219.0
+      }
+    },
+    "G03-010": {
+      "Lid keeper": {
+        "faces": 40,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 25.688
+      },
+      "Cam housing": {
+        "faces": 2100,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3494.02879
+      },
+      "Entry cap": {
+        "faces": 524,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 89.83084
+      },
+      "Axial carriage": {
+        "faces": 80,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 96.83601
+      },
+      "Cross shoe": {
+        "faces": 464,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 48.55779
+      },
+      "Sprung follower": {
+        "faces": 508,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 14.56535
+      }
+    },
+    "G03-011": {
+      "Spring slider": {
+        "faces": 452,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 548.54814
+      },
+      "Track": {
+        "faces": 222,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 972.13768
+      }
+    },
+    "G03-012": {
+      "Guide": {
+        "faces": 1154,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1832.59135
+      },
+      "Seam keeper": {
+        "faces": 32,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 695.0
+      },
+      "Wedge key": {
+        "faces": 578,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 618.83655
+      },
+      "Gate pin": {
+        "faces": 508,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 34.50203
+      },
+      "Locking pin": {
+        "faces": 508,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 31.83597
+      }
+    }
+  },
+  "clean_append": {
+    "G03-001 MASTER": 4,
+    "G03-002 MASTER": 5,
+    "G03-003 MASTER": 2,
+    "G03-004 MASTER": 4,
+    "G03-005 MASTER": 2,
+    "G03-006 MASTER": 2,
+    "G03-007 MASTER": 2,
+    "G03-008 MASTER": 2,
+    "G03-009 MASTER": 3,
+    "G03-010 MASTER": 6,
+    "G03-011 MASTER": 2,
+    "G03-012 MASTER": 5
+  }
+}

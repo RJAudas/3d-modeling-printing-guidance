@@ -1,0 +1,42 @@
+{
+  "file": "G02-hinges-and-pivots.blend",
+  "sha256": "0860a2e0ed3d80f098308ab90d6e20c37a79fb244422f94e19cf15faa921a954",
+  "opening_scene": "00 \u00b7 Hinges and pivots",
+  "phase": "pilot",
+  "self_contained": true,
+  "patterns": {
+    "G02-001": {
+      "Fixed leaf": {
+        "faces": 1028,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1770.40582
+      },
+      "Moving leaf": {
+        "faces": 526,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 1395.60292
+      },
+      "Headed pin": {
+        "faces": 1020,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 514.03954
+      },
+      "Removable clip": {
+        "faces": 420,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 30.43998
+      }
+    }
+  },
+  "clean_append": {
+    "G02-001 MASTER": 4
+  }
+}

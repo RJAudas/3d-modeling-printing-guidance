@@ -1,0 +1,158 @@
+{
+  "G14-001": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Plain reference": {}
+    },
+    "master_meshes": {
+      "Featured sample": {
+        "triangles": 28,
+        "mesh_sha256": "db3c49fcf11981e2f7091ad853e0f70349edceba6d0c2c20bdca3de96ea6c50b",
+        "min_face_mm2": 1.0,
+        "volume_mm3": 1120.0,
+        "bounds_mm": [
+          -15.0,
+          -7.0,
+          0.0,
+          15.0,
+          7.0,
+          7.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G14-002": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Plain reference": {}
+    },
+    "master_meshes": {
+      "Featured sample": {
+        "triangles": 42,
+        "mesh_sha256": "7727d45a1d1b7ec9fc3a1f22739e8be3cb9927a39a7a15747b039191b78352c0",
+        "min_face_mm2": 0.30000007152557373,
+        "volume_mm3": 1698.05673,
+        "bounds_mm": [
+          -15.0,
+          -7.0,
+          0.0,
+          15.0,
+          7.0,
+          16.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G14-003": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Plain reference": {}
+    },
+    "master_meshes": {
+      "Featured sample": {
+        "triangles": 576,
+        "mesh_sha256": "9d9b6657b27f6c56003bc4a0e41e3fb9b5f73970b492e65e14b53902856e22f6",
+        "min_face_mm2": 0.009557661346079271,
+        "volume_mm3": 2082.29812,
+        "bounds_mm": [
+          -15.0,
+          -12.0,
+          0.0,
+          15.0,
+          12.0,
+          12.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G14-004": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Plain reference": {}
+    },
+    "master_meshes": {
+      "Featured sample": {
+        "triangles": 118,
+        "mesh_sha256": "f5a725999334c00bc79ff5c0c3283f1d01814e4b6a5c3debc6035e5b91c89ca2",
+        "min_face_mm2": 0.022369384765625,
+        "volume_mm3": 1476.23482,
+        "bounds_mm": [
+          -15.0,
+          -7.0,
+          0.0,
+          15.0,
+          7.0,
+          16.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G14-005": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Plain reference": {}
+    },
+    "master_meshes": {
+      "Featured sample": {
+        "triangles": 30,
+        "mesh_sha256": "dbde66b99b47a0128b915f5721f5f70a6df1be3b32c2bdbc1b19123edcde2ba5",
+        "min_face_mm2": 0.125,
+        "volume_mm3": 1260.0,
+        "bounds_mm": [
+          -15.0,
+          -7.0,
+          0.0,
+          15.0,
+          7.0,
+          9.0
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  },
+  "G14-006": {
+    "travel": [],
+    "retention": [],
+    "variants": {
+      "Master": {},
+      "Plain reference": {}
+    },
+    "master_meshes": {
+      "Featured sample": {
+        "triangles": 724,
+        "mesh_sha256": "884dc4fbdd8169009659502c799c96cecb0713c3dc1b261a2b312b77a984a7a2",
+        "min_face_mm2": 0.2718552201986313,
+        "volume_mm3": 839.99999,
+        "bounds_mm": [
+          -15.0,
+          -7.0,
+          0.0,
+          15.0,
+          7.0,
+          5.599999904632568
+        ],
+        "connected_shells": 1,
+        "kernel_status": "NoError"
+      }
+    }
+  }
+}

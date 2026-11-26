@@ -1,0 +1,338 @@
+{
+  "G16-001": {
+    "id": "G16-001",
+    "name": "French cleat",
+    "gallery": "G16",
+    "intent": "Lower an angled cleat to support a plate under gravity.",
+    "installation": "Lower the plate vertically onto the bevel. Lift above the hook before pulling away.",
+    "release": "",
+    "retention": "The seated bevel resists outward pull under downward load. The plate can lift off or slide sideways.",
+    "print_considerations": "Lay the end profile on the bed. Inspect the bevel, back plates and fastener access in the target mount.",
+    "asset": "G16-mounting-and-attachment-systems.blend",
+    "collection": "G16-001 MASTER",
+    "source": "scripts/phase2_mounts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Wall cleat",
+      "Hanging plate"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "bevel_rise_mm": 5,
+      "bevel_run_mm": 5
+    },
+    "fit_status": "flank_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Hanging plate"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G16-digital.json",
+    "aliases": [
+      "hang a plate on the wall",
+      "bevel cleat"
+    ],
+    "study_asset": "G16-mounting-and-attachment-systems.blend",
+    "study_scene": "G16-001 · French cleat",
+    "local_collection": "G16-001 MASTER"
+  },
+  "G16-002": {
+    "id": "G16-002",
+    "name": "Keyhole hanger",
+    "gallery": "G16",
+    "intent": "Mount removable badges with short lateral travel.",
+    "installation": "Pass the head through the round entry along +Z, then slide +X to the closed slot end. Reverse in order.",
+    "release": "Pass the head through the round entry along +Z, then slide +X to the closed slot end. Reverse in order.",
+    "retention": "The head blocks face-normal withdrawal in the narrow slot. The end stops forward travel.",
+    "print_considerations": "Inspect head-to-stem transition, bearing area behind the plate, and finger purchase.",
+    "asset": "G13-holes-cutouts-and-pockets.blend",
+    "collection": "G13-006 MASTER",
+    "source": "scripts/phase2_mounts.py",
+    "dependencies": [
+      "G13-006"
+    ],
+    "canonical_ref": "G13-006",
+    "implementation": "alias",
+    "export_parts": [
+      "Stud",
+      "Plate"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {},
+    "fit_status": "unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Pass head through entry",
+      "Slide to closed slot end"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G16-digital.json",
+    "aliases": [
+      "hang from a screw",
+      "headed stud mount"
+    ],
+    "study_asset": "G16-mounting-and-attachment-systems.blend",
+    "study_scene": "G16-002 · Keyhole hanger",
+    "local_collection": "G16-002 SOURCE VIEW",
+    "canonical_evidence": "validation/G13-digital.json"
+  },
+  "G16-003": {
+    "id": "G16-003",
+    "name": "Hook-over-edge mount",
+    "gallery": "G16",
+    "intent": "Hang from the top of a thin plate with a single rigid hook.",
+    "installation": "Drop the hook over the top edge. Lift before pulling it outward.",
+    "release": "",
+    "retention": "The crown carries downward load. The return leg blocks outward pull while seated; sliding along the edge remains free.",
+    "print_considerations": "Lay the hook on its side. Inspect crown roots and measure the target edge thickness.",
+    "asset": "G16-mounting-and-attachment-systems.blend",
+    "collection": "G16-003 MASTER",
+    "source": "scripts/phase2_mounts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Mating edge",
+      "Edge hook"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "demo_edge_mm": 3,
+      "hook_width_mm": 8
+    },
+    "fit_status": "edge_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Edge hook"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G16-digital.json",
+    "aliases": [
+      "hook over a rim",
+      "hang over an edge"
+    ],
+    "study_asset": "G16-mounting-and-attachment-systems.blend",
+    "study_scene": "G16-003 · Hook-over-edge mount",
+    "local_collection": "G16-003 MASTER"
+  },
+  "G16-004": {
+    "id": "G16-004",
+    "name": "Rail-mounted slide-on plate",
+    "gallery": "G16",
+    "intent": "Guide a flat carriage repeatedly while shoulders capture it across the rail.",
+    "installation": "Feed the head through an open end. Slide back out through either end.",
+    "release": "",
+    "retention": "The undercut blocks lift. The open ends allow axial escape; long contact faces can bind.",
+    "print_considerations": "Print the track on its end to expose the profile. Check the lip and sliding faces for seams.",
+    "asset": "G05-slides-and-linear-guides.blend",
+    "collection": "G05-003 MASTER",
+    "source": "scripts/phase2_mounts.py",
+    "dependencies": [
+      "G05-003"
+    ],
+    "canonical_ref": "G05-003",
+    "implementation": "alias",
+    "export_parts": [
+      "Track",
+      "Carriage plate"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "rail_length_mm": 36,
+      "carriage_length_mm": 10,
+      "stroke_mm": 16
+    },
+    "fit_status": "running_flank_allowance_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Carriage plate",
+      "Travel"
+    ],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": -6
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G16-digital.json",
+    "aliases": [
+      "slide a plate onto a rail",
+      "mounting track"
+    ],
+    "study_asset": "G16-mounting-and-attachment-systems.blend",
+    "study_scene": "G16-004 · Rail-mounted slide-on plate",
+    "local_collection": "G16-004 SOURCE VIEW",
+    "canonical_evidence": "validation/G05-digital.json"
+  },
+  "G16-005": {
+    "id": "G16-005",
+    "name": "Pegboard hook",
+    "gallery": "G16",
+    "intent": "Rotate a rear tang through an opening and seat the hook against the panel.",
+    "installation": "Raise the hook 5 mm and tilt it 55 degrees, feed the tang through the slot, then rotate and lower the foot. Reverse to remove.",
+    "release": "",
+    "retention": "The tang overlaps the rear face. The slot floor supports the tine; the front foot limits tipping.",
+    "print_considerations": "Print the hook on its side. Match the actual panel thickness and opening before adaptation.",
+    "asset": "G16-mounting-and-attachment-systems.blend",
+    "collection": "G16-005 MASTER",
+    "source": "scripts/phase2_mounts.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Perforated panel",
+      "Hook"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "demo_panel_thickness_mm": 3,
+      "opening_width_height_mm": [
+        6,
+        9
+      ]
+    },
+    "fit_status": "panel_fit_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Feed tilted tang and rotate home"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "blocked_direction_probed",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G16-digital.json",
+    "aliases": [
+      "perforated panel hook",
+      "insert and rotate"
+    ],
+    "study_asset": "G16-mounting-and-attachment-systems.blend",
+    "study_scene": "G16-005 · Pegboard hook",
+    "local_collection": "G16-005 MASTER"
+  },
+  "G16-006": {
+    "id": "G16-006",
+    "name": "Magnetic attachment plate",
+    "gallery": "G16",
+    "intent": "Bring a magnet carrier against a mating plate with a flush steel target.",
+    "installation": "Side-load the disc and shutter, bond the target in its pocket, then lower the target plate. Lift or peel to release.",
+    "release": "",
+    "retention": "Attraction depends on the field through the carrier roof. A steel target has no pole requirement. Side slip remains possible.",
+    "print_considerations": "Print the target recess up by turning that plate over. Check roof thickness, pocket access and the actual hardware.",
+    "asset": "G16-mounting-and-attachment-systems.blend",
+    "collection": "G16-006 MASTER",
+    "source": "scripts/phase2_mounts.py",
+    "dependencies": [
+      "G15-004"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Carrier",
+      "Shutter",
+      "Target plate"
+    ],
+    "nonprintable_proxies": [
+      "Magnet proxy",
+      "Steel target envelope"
+    ],
+    "dimensions": {
+      "magnet_OD_thickness_mm": [
+        8,
+        3
+      ],
+      "demo_target_OD_thickness_mm": [
+        9,
+        1
+      ]
+    },
+    "fit_status": "target_fit_and_attachment_unresolved",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.",
+    "variants": [],
+    "stages": [
+      "Install Magnet proxy",
+      "Install Shutter",
+      "Install Steel target envelope",
+      "Bring mating faces together"
+    ],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "sampled",
+      "operation": "geometry_checked",
+      "retention": "described",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G16-digital.json",
+    "aliases": [
+      "magnetic mounting plate",
+      "detachable magnetic mount"
+    ],
+    "study_asset": "G16-mounting-and-attachment-systems.blend",
+    "study_scene": "G16-006 · Magnetic attachment plate",
+    "local_collection": "G16-006 MASTER"
+  }
+}

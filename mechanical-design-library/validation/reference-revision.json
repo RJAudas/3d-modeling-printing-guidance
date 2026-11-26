@@ -1,0 +1,89 @@
+{
+  "purpose": "General mechanical design terminology for the enclosure and lid closure studies. Mesh coordinates, topology and material assignments matched the prior working files.",
+  "joint_reference_files": {
+    "README.md": {
+      "before": "eadbf65f2cf97acf0fed9992aa13ca639ca6488e73f5ff2c3c19658a08d5a5d3",
+      "after": "ab19008c173369f2bdf3e5ffdfd57ffe993c9dc8f502937966f82b7a34f4e9e0"
+    },
+    "blender/joint-reference.blend": {
+      "before": "008e6639910ebe8957b757d989350838a9ddd230933f116bc1b2b441242b45a7",
+      "after": "15412e4365cc82b47024c0ca88f81f99c6abc5bcfdbe8ae605af1e36e616db73"
+    },
+    "joint-catalog.md": {
+      "before": "dcc77cb357442b49a6ef1472df4fe55788edc6427837720e418d14b9059599fa",
+      "after": "85ef2af00a8794bce8b38aac91807a66e16aa0a73b0e8aaecdde33a352012318"
+    },
+    "joint-manifest.json": {
+      "before": "a9a86e2dc881ba91d974796ead6d541c2015ed6d5b4b7ff2725babd4381f9e0e",
+      "after": "05f85d3855ab3d15a88998dc5c0020b3a637b20d9f80caafceb4155a1f53fc45"
+    },
+    "previews/modular-chest.png": {
+      "before": "0c27cd981ee5157601d654c11e5cfdaf99bf5a64693599a643e89de8f820b9fa",
+      "after": "b7f8ae2674045185b46e2904f8fd2d47ed1538ecd3346621eb86e245aaf3164d",
+      "published_as": "previews/panel-enclosure.png"
+    },
+    "previews/overview.png": {
+      "before": "5e36205ba8740295e797335ae5960b148a23118495f116929e462357502eb6da",
+      "after": "57c14aefc85459177d6b7e99403407796727c36bfa5914098b1c5364b89817fc"
+    },
+    "scripts/blender_scene.py": {
+      "before": "4cd3f3b10d360356953ffd4bd674ddc4be3bd8655733edd65c45e242d796b09c",
+      "after": "0476e0e9dad21e251f350188991802ebd60ab5d26610c9c783e4fcc50949e9b9"
+    },
+    "scripts/build_joint_library.py": {
+      "before": "e29307e6938559441fd2bc46a86ff44ae9885e1a66908bc8a38339634bd779b2",
+      "after": "3dc056927939f8dae6ba4fb6dfa3a0ebde4074cacf6b784cb48cfb458b280c2a"
+    },
+    "scripts/catalog_data.py": {
+      "before": "2f644eb8c85db2a602f4fd24f161e797e1d388e83d3786ebc589729c4b7f9c1d",
+      "after": "779c248f7334b7e17dbcf68d6e0f9560080f29bd8a8e3d853cad99042e4e0185"
+    },
+    "tests/joint-test-plan.md": {
+      "before": "b344a0dc192f62c5c3cf3210abae2c2b8403ff21f75d9484d78b2ef238aed57f",
+      "after": "934485c5f066a7b01f498aba2f3d83b94828ec358a9a7ed89b9715832d3724e2"
+    }
+  },
+  "publication_purpose": "Remove local paths from asset metadata and text in the public copy.",
+  "publication_files": {
+    "joint-reference/blender/joint-reference.blend": {
+      "before": "15412e4365cc82b47024c0ca88f81f99c6abc5bcfdbe8ae605af1e36e616db73",
+      "after": "af1005391083d328e1edb08c90d7d9a23296b57f4e09acffbc3940e7e4d97f82"
+    },
+    "joint-reference/previews/overview.png": {
+      "before": "57c14aefc85459177d6b7e99403407796727c36bfa5914098b1c5364b89817fc",
+      "after": "ebc2239c33774b3d9f4fa9b8e3b80cd898a1024ce9e1dcb9dab578438b810167"
+    },
+    "joint-reference/previews/panel-enclosure.png": {
+      "before": "b7f8ae2674045185b46e2904f8fd2d47ed1538ecd3346621eb86e245aaf3164d",
+      "after": "ee22b7cec689507f5b732346a4359e07d2877ed886e8937c96114226e7771b39"
+    },
+    "joint-reference/tests/joint-test-plan.md": {
+      "before": "934485c5f066a7b01f498aba2f3d83b94828ec358a9a7ed89b9715832d3724e2",
+      "after": "c67faf1d32226b57cf3c9ee1a899172a9db319541859a7b6f7b78b845f986f85"
+    },
+    "joint-reference/tests/skill-integration.json": {
+      "before": "6bf3b9221569d64933be35083ffc5874f93fed9357f7672ea1bda4741f694a16",
+      "after": "956f4f4173cf87d89de2246894c6f6facf39757f1d54cb5e90ca2596fbc5139a"
+    },
+    "mechanical-design-library/G02-hinges-and-pivots.blend": {
+      "before": "ce04dd5478fbea45ae7d4e4b6af2bcce75d77a13d8f8f5f98036c10c2cd25dc1",
+      "after": "641145eac343a147e3c009dfbdc154c5d200484473fe0f706d7dd0744cabafec"
+    },
+    "mechanical-design-library/G03-locks-latches-and-catches.blend": {
+      "before": "5cc7d3ff27da7dc93e8671c2bd8152eb9b87a1686b8e69879777b678e6c48c51",
+      "after": "20c95d16bf9a961a0392551edea0340852e733564e65ae532d1e26c0c8df336e"
+    },
+    "mechanical-design-library/G04-buttons-and-actuators.blend": {
+      "before": "ad30a14717573774a0c31eba06eafe8b6eae238a191c9813a01444c7573c7a09",
+      "after": "5a581c30503e3d422ef3e929c96835b815a82f84ab6ca1a7ac2b40516ae05be9"
+    },
+    "mechanical-design-library/G13-holes-cutouts-and-pockets.blend": {
+      "before": "c6ec00ba0d46b0e942ba8f8aa05693b1fd557df81def98fddf56a5c595e34a93",
+      "after": "4d5b1302f3cfc1d7b2311c313a0dd7a0d1147acb0e762db74f4ae517dd8c5060"
+    },
+    "mechanical-design-library/phase1-assemblies.blend": {
+      "before": "96e764deba2bee789bcf5a34e5fd5c124d4bfc60abb95f8092250c2ba67060a0",
+      "after": "1879f95d5d63b5a048c1c297233f506f0799e40ea7842bef3fd8d74a337964f2"
+    }
+  }
+}

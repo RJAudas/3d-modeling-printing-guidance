@@ -1,0 +1,21 @@
+{
+  "file": "G17-ergonomics-and-user-interaction.blend",
+  "sha256": "b5485d245eb70d8b0aa177ae54d610d77b890ac3e17a705afa07579722a44d14",
+  "opening_scene": "00 \u00b7 Ergonomics and user interaction",
+  "phase": "pilot",
+  "self_contained": true,
+  "patterns": {
+    "G17-001": {
+      "Grip": {
+        "faces": 896,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3309.84415
+      }
+    }
+  },
+  "clean_append": {
+    "G17-001 MASTER": 1
+  }
+}

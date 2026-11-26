@@ -1,0 +1,21 @@
+{
+  "file": "G18-printability-and-manufacturing-patterns.blend",
+  "sha256": "96278671d60a3592d1e5463aac6798e1c0f5a7d52d3aa3b41926ee96edf436de",
+  "opening_scene": "00 \u00b7 Printability and manufacturing patterns",
+  "phase": "pilot",
+  "self_contained": true,
+  "patterns": {
+    "G18-001": {
+      "Sample": {
+        "faces": 224,
+        "winding_or_boundary_errors": 0,
+        "degenerate": 0,
+        "nonadjacent_intersections": 0,
+        "volume_mm3": 3783.63829
+      }
+    }
+  },
+  "clean_append": {
+    "G13-010 MASTER": 1
+  }
+}

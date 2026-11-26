@@ -1,0 +1,311 @@
+{
+  "G14-001": {
+    "id": "G14-001",
+    "name": "Straight reinforcing rib",
+    "gallery": "G14",
+    "intent": "Add section depth along the span of a plate.",
+    "installation": "Support the two short ends and consider a load across the broad face.",
+    "release": "",
+    "retention": "The rib ends concentrate load; inspect their fusion into the plate.",
+    "print_considerations": "Print on the flat foot. Inspect fusion at the junction and layer direction under bending.",
+    "asset": "G14-structural-reinforcement.blend",
+    "collection": "G14-001 MASTER",
+    "source": "scripts/phase2_reinforcement.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Featured sample"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "span_mm": 30,
+      "rib_width_mm": 2,
+      "rib_height_above_plate_mm": 5
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Plain reference"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G14-digital.json",
+    "aliases": [
+      "rib this wall",
+      "stiffen a plate"
+    ],
+    "study_asset": "G14-structural-reinforcement.blend",
+    "study_scene": "G14-001 · Straight reinforcing rib",
+    "local_collection": "G14-001 MASTER"
+  },
+  "G14-002": {
+    "id": "G14-002",
+    "name": "Triangular gusset",
+    "gallery": "G14",
+    "intent": "Brace a right-angle bracket against opening at the inside corner.",
+    "installation": "Follow the web from the upright into the foot. Keep the mounting faces clear.",
+    "release": "",
+    "retention": "The gusset takes up inner-corner space and its roots carry the load.",
+    "print_considerations": "Print on the flat foot. Inspect fusion at the junction and layer direction under bending.",
+    "asset": "G14-structural-reinforcement.blend",
+    "collection": "G14-002 MASTER",
+    "source": "scripts/phase2_reinforcement.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Featured sample"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "web_width_mm": 3,
+      "upright_mm": 16
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Plain reference"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G14-digital.json",
+    "aliases": [
+      "brace a corner",
+      "gusset web"
+    ],
+    "study_asset": "G14-structural-reinforcement.blend",
+    "study_scene": "G14-002 · Triangular gusset",
+    "local_collection": "G14-002 MASTER"
+  },
+  "G14-003": {
+    "id": "G14-003",
+    "name": "Reinforced boss",
+    "gallery": "G14",
+    "intent": "Carry lateral load from a hollow post into its base.",
+    "installation": "Compare radial webs with the plain boss. The axial bore stays open.",
+    "release": "",
+    "retention": "Inspect the rib-to-boss junction and screw access; hardware sizing is separate.",
+    "print_considerations": "Print on the flat foot. Inspect fusion at the junction and layer direction under bending.",
+    "asset": "G14-structural-reinforcement.blend",
+    "collection": "G14-003 MASTER",
+    "source": "scripts/phase2_reinforcement.py",
+    "dependencies": [
+      "G13-008"
+    ],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Featured sample"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "bore_diameter_mm": 4,
+      "rib_width_mm": 2.2
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Plain reference"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G14-digital.json",
+    "aliases": [
+      "strengthen a screw post",
+      "ribbed boss"
+    ],
+    "study_asset": "G14-structural-reinforcement.blend",
+    "study_scene": "G14-003 · Reinforced boss",
+    "local_collection": "G14-003 MASTER"
+  },
+  "G14-004": {
+    "id": "G14-004",
+    "name": "Root fillet",
+    "gallery": "G14",
+    "intent": "Blend the inside of an upright into its base.",
+    "installation": "Trace the tangent arc from the vertical face to the floor. Check clearance at the corner.",
+    "release": "",
+    "retention": "A mating part with a sharp corner can foul the added radius.",
+    "print_considerations": "Print on the flat foot. Inspect fusion at the junction and layer direction under bending.",
+    "asset": "G14-structural-reinforcement.blend",
+    "collection": "G14-004 MASTER",
+    "source": "scripts/phase2_reinforcement.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Featured sample"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "inside_radius_mm": 4
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Plain reference"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G14-digital.json",
+    "aliases": [
+      "blend a wall root",
+      "inside fillet"
+    ],
+    "study_asset": "G14-structural-reinforcement.blend",
+    "study_scene": "G14-004 · Root fillet",
+    "local_collection": "G14-004 MASTER"
+  },
+  "G14-005": {
+    "id": "G14-005",
+    "name": "Edge flange / return lip",
+    "gallery": "G14",
+    "intent": "Fold one long edge upward to deepen a flat section.",
+    "installation": "Compare the cross-sections along the span under out-of-plane bending.",
+    "release": "",
+    "retention": "The flange adds height along one edge; bending and twisting depend on load direction.",
+    "print_considerations": "Print on the flat foot. Inspect fusion at the junction and layer direction under bending.",
+    "asset": "G14-structural-reinforcement.blend",
+    "collection": "G14-005 MASTER",
+    "source": "scripts/phase2_reinforcement.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Featured sample"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "plate_thickness_mm": 2,
+      "flange_total_height_mm": 9
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Plain reference"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "X",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G14-digital.json",
+    "aliases": [
+      "stiffen a sheet edge",
+      "return flange"
+    ],
+    "study_asset": "G14-structural-reinforcement.blend",
+    "study_scene": "G14-005 · Edge flange / return lip",
+    "local_collection": "G14-005 MASTER"
+  },
+  "G14-006": {
+    "id": "G14-006",
+    "name": "Corrugated stiffening profile",
+    "gallery": "G14",
+    "intent": "Use a repeating corrugation to create a directional panel section.",
+    "installation": "Compare three waves with a flat sheet of the same footprint and vertical thickness.",
+    "release": "",
+    "retention": "Inspect troughs and ridge direction. The developed material length changes.",
+    "print_considerations": "Print on a profile end. Inspect trough continuity.",
+    "asset": "G14-structural-reinforcement.blend",
+    "collection": "G14-006 MASTER",
+    "source": "scripts/phase2_reinforcement.py",
+    "dependencies": [],
+    "canonical_ref": null,
+    "implementation": "native_asset",
+    "export_parts": [
+      "Featured sample"
+    ],
+    "nonprintable_proxies": [],
+    "dimensions": {
+      "pitch_mm": 10,
+      "vertical_thickness_mm": 2,
+      "peak_to_trough_mm": 3.6
+    },
+    "fit_status": "not_applicable",
+    "fit_policy_ref": "Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately",
+    "limitations": "",
+    "variants": [
+      "Plain reference"
+    ],
+    "stages": [],
+    "section_plane_mm": {
+      "axis": "Y",
+      "coordinate": 0
+    },
+    "validation": {
+      "geometry": "float32_solid_checked",
+      "assembly": "not_applicable",
+      "operation": "static geometry",
+      "retention": "not_applicable",
+      "printability": "orientation_review",
+      "physical": "pending"
+    },
+    "evidence": "validation/G14-digital.json",
+    "aliases": [
+      "corrugated sheet",
+      "directional stiffening"
+    ],
+    "study_asset": "G14-structural-reinforcement.blend",
+    "study_scene": "G14-006 · Corrugated stiffening profile",
+    "local_collection": "G14-006 MASTER"
+  }
+}
