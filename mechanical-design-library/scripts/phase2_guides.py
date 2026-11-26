@@ -1,6 +1,5 @@
-"""Publish Phase 2 entries into the existing catalog and illustrated scene manifest."""
+"""Publish Phase 2 entries into the catalog and illustrated scene gallery."""
 import json
-import re
 from phase2_common import ROOT, GROUPS, filename
 from build import save
 
@@ -32,7 +31,7 @@ def table(g):
 def detail_catalog(g,rows):
     evidence=json.loads((ROOT/"validation"/(g+"-digital.json")).read_text(encoding="utf8"))
     text=[f"# {GROUPS[g][0]}","",DESCRIPTIONS[g],"",
-          f"[Open the gallery](../../{filename(g)}.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#{g.lower()})",""]
+          f"[Open the gallery](../../{filename(g)}.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#{g.lower()})",""]
     for pid,r in rows.items():
         text += [f'<a id="{pid.lower()}"></a>',"",f"## {pid} · {r['name']}","",r["intent"],"",
                  f"- **Use and access** {r['installation']}",
@@ -85,16 +84,15 @@ def illustrated(g):
         lines += [f"[![{i} {r['name']} in Blender]({preview}{i}.webp)]({preview}{i}.webp)",""]
     return "\n".join(lines+["[Back to gallery index](#blender-scene-manifest)","",""])
 
-def root_guide():
-    path=ROOT.parent/"README.md";body=path.read_text(encoding="utf8")
+def update_gallery():
+    path=ROOT.parent/"GALLERY.md";body=path.read_text(encoding="utf8")
     start="<!-- phase2-gallery-sections -->";end="<!-- end-phase2-gallery-sections -->"
     if start in body:body=body[:body.index(start)]+body[body.index(end)+len(end):].lstrip("\n")
     body="\n".join(l for l in body.split("\n") if not any(l.startswith(f"| [{g} ·") for g in GROUPS))
-    body=re.sub(r"Explore how printed parts join, pivot.*?full-resolution image\.","Explore printed joints, mechanisms, hardware seats, mounts, grips and manufacturing features. The 14 Blender files contain 136 illustrated scenes. Choose a gallery, then a scene to see its parts and full-resolution image.",body,count=1)
     before="| [G13 ·";idx=body.index(before);body=body[:idx]+"\n".join(table(g) for g in GROUPS if g<"G13")+"\n"+body[idx:]
     before="| [Phase 1 ·";idx=body.index(before);body=body[:idx]+"\n".join(table(g) for g in GROUPS if g>"G13")+"\n"+body[idx:]
     body=body.rstrip()+"\n\n"+start+"\n\n"+"".join(illustrated(g) for g in GROUPS)+end+"\n"
     path.write_text(body,encoding="utf8")
 
-if __name__=="__main__":root_guide()
+if __name__=="__main__":update_gallery()
 

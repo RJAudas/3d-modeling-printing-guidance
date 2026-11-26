@@ -2,7 +2,7 @@
 
 Compare surfaces for turning, pulling and finding a control by touch.
 
-[Open the gallery](../../G17-ergonomics-and-user-interaction.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#g17)
+[Open the gallery](../../G17-ergonomics-and-user-interaction.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g17)
 
 <a id="g17-001"></a>
 

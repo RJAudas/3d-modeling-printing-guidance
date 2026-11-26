@@ -17,17 +17,16 @@ def check():
     val=ROOT/"validation";reg=read(ROOT/"pattern-registry.json")["patterns"]
     old=read(val/"phase2-protected-before.json")["legacy_registry"]
     assert len(reg)==len(old)+48 and all(sha256(json.dumps(reg[k],sort_keys=True,ensure_ascii=False).encode()).hexdigest()==h for k,h in old.items())
-    root=(ROOT.parent/"README.md").read_text(encoding="utf8")
-    anchors=re.findall(r'<a id="([^"]+)"></a>',root)
+    gallery=(ROOT.parent/"GALLERY.md").read_text(encoding="utf8")
+    anchors=re.findall(r'<a id="([^"]+)"></a>',gallery)
     assert len(set(anchors))==len(anchors)
-    thumbs=re.findall(r'!\[[^\]]*\]\((scene-previews/[^)]+)\)',root)
+    thumbs=re.findall(r'!\[[^\]]*\]\((scene-previews/[^)]+)\)',gallery)
     assert len(thumbs)==len(set(thumbs))==136 and all((ROOT.parent/f).is_file() for f in thumbs)
-    assert "14 Blender files contain 136 illustrated scenes" in root
-    for text in re.findall(r'\]\((<[^>]+>|[^)]+)\)',root):
+    for text in re.findall(r'\]\((<[^>]+>|[^)]+)\)',gallery):
         target,_,anchor=text.strip("<>").partition("#")
         if target:assert (ROOT.parent/target).is_file(),text
         else:assert anchor in anchors,text
-    assert "sequence" not in " ".join(thumbs).lower() and "original setup" not in root.lower()
+    assert "sequence" not in " ".join(thumbs).lower() and "original setup" not in gallery.lower()
     tally={};pending=0
     for g,(title,module) in GROUPS.items():
         registry=read(ROOT/"galleries"/g/"manifest.json")

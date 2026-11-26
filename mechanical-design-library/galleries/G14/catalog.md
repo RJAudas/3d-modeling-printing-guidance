@@ -2,7 +2,7 @@
 
 Compare six reinforced samples with their plain controls and trace how each changes the section under load.
 
-[Open the gallery](../../G14-structural-reinforcement.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#g14)
+[Open the gallery](../../G14-structural-reinforcement.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g14)
 
 <a id="g14-001"></a>
 

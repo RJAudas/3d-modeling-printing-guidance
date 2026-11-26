@@ -2,7 +2,7 @@
 
 Inspect the installation path, bearing face and service access around inserts, nuts, bolts, magnets, pins and bearings.
 
-[Open the gallery](../../G15-fasteners-and-hardware-integration.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#g15)
+[Open the gallery](../../G15-fasteners-and-hardware-integration.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g15)
 
 <a id="g15-001"></a>
 

@@ -2,7 +2,7 @@
 
 Start with the [intent catalog](catalog.md) to choose a mechanism, or open the [assembly project](phase1-assemblies.blend) to inspect a complete application. The [registry](pattern-registry.json) maps every ID to its file, collection, dependencies and evidence. The original [joint reference project](../joint-reference/README.md) supplies J01–J21 and A01.
 
-The [illustrated scene guide](../README.md) shows every gallery overview and numbered study. Phase 2 adds eight standalone galleries with six concepts each. A source ID on a study identifies the canonical collection to append. All local illustrations open with their gallery file.
+The [illustrated scene gallery](../GALLERY.md) shows every gallery overview and numbered study. Phase 2 adds eight standalone galleries with six concepts each. A source ID on a study identifies the canonical collection to append. All local illustrations open with their gallery file.
 
 | File | What to inspect |
 |---|---|

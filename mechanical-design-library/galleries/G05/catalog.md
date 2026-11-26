@@ -2,7 +2,7 @@
 
 Compare freely lifting and captive carriages, round and square guides, and an integral end stop.
 
-[Open the gallery](../../G05-slides-and-linear-guides.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#g05)
+[Open the gallery](../../G05-slides-and-linear-guides.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g05)
 
 <a id="g05-001"></a>
 

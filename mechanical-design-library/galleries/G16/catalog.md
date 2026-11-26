@@ -2,7 +2,7 @@
 
 Follow the installation and removal paths for gravity-supported, captured and magnetically held plates.
 
-[Open the gallery](../../G16-mounting-and-attachment-systems.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#g16)
+[Open the gallery](../../G16-mounting-and-attachment-systems.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g16)
 
 <a id="g16-001"></a>
 

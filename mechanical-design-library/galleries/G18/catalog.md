@@ -2,7 +2,7 @@
 
 Inspect print direction, unsupported regions and access for cleanup on six manufacturing examples.
 
-[Open the gallery](../../G18-printability-and-manufacturing-patterns.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#g18)
+[Open the gallery](../../G18-printability-and-manufacturing-patterns.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g18)
 
 <a id="g18-001"></a>
 

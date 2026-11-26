@@ -2,7 +2,7 @@
 
 Compare an engaged tooth flank, a rounded detent and a removable pin as ways to restrict motion or select a position.
 
-[Open the gallery](../../G07-ratchets-detents-and-indexing.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#g07)
+[Open the gallery](../../G07-ratchets-detents-and-indexing.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g07)
 
 <a id="g07-001"></a>
 

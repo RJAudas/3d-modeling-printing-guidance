@@ -2,7 +2,7 @@
 
 Inspect fixed ends, clear spans and bend directions on six exposed flexures. Displaced shapes illustrate the intended motion.
 
-[Open the gallery](../../G06-springs-and-compliant-mechanisms.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../README.md#g06)
+[Open the gallery](../../G06-springs-and-compliant-mechanisms.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g06)
 
 <a id="g06-001"></a>
 
