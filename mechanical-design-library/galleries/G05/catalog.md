@@ -1,8 +1,12 @@
+<a id="studies"></a>
+
 # Slides and linear guides
 
-Compare freely lifting and captive carriages, round and square guides, and an integral end stop.
+[Open the Blender project](../../G05-slides-and-linear-guides.blend) · [Choose by function](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g05) · [Verification](#verification)
 
-[Open the gallery](../../G05-slides-and-linear-guides.blend) · [Intent catalog](../../catalog.md) · [Illustrated scenes](../../../GALLERY.md#g05)
+[Rectangular channel slide](#g05-001) · [Captive dovetail slide](#g05-002) · [Captive T-track slide](#g05-003) · [Round rod and sleeve](#g05-004) · [Telescoping square tubes](#g05-005) · [Simple travel stop](#g05-006)
+
+Dimensions are nominal. [Check fit and print orientation](../../README.md#read-the-evidence) before use. Physical trials are pending.
 
 <a id="g05-001"></a>
 
@@ -10,14 +14,17 @@ Compare freely lifting and captive carriages, round and square guides, and an in
 
 Guide a block in one direction while allowing it to lift out.
 
-- **Use and access** Feed the slider from the open left end. Lift it off or reverse the feed to remove it.
-- **Constraints and removal** Sidewalls guide the slider. Lift and endwise withdrawal remain free.
-- **Print pose and failure points** Print the channel upright, open face up. Inspect side seams, the floor and slider edges.
-- **Nominal inputs** channel length mm = 36 · slider width mm = 8 · stroke mm = 15.
-- **Editable geometry** [G05-001 MASTER](../../G05-slides-and-linear-guides.blend). Native master.
-- **Lookup terms** slide back and forth · open linear guide.
-- **Fit and evidence** running face allowance unresolved. [Policy and conventions](../../README.md#inspect-and-adapt-a-pattern) · [Geometry and motion](../../validation/G05-digital.json) · [Saved-file checks](../../validation/G05-full-readback.json). Physical testing pending.
-- **Open question** Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.
+**Append** [G05-001 MASTER](../../G05-slides-and-linear-guides.blend)
+
+[![G05-001 · Rectangular channel slide in Blender](../../../scene-previews/G05/G05-001.webp)](../../../scene-previews/G05/G05-001.webp)
+
+- **Use** Feed the slider from the open left end. Lift it off or reverse the feed to remove it.
+- **Retention** Sidewalls guide the slider. Lift and endwise withdrawal remain free.
+- **Print** Print the channel upright, open face up. Inspect side seams, the floor and slider edges.
+- **Nominal** channel length 36 mm · slider width 8 mm · stroke 15 mm
+- **Fit** running face allowance unresolved
+
+[Construction](../../scripts/phase2_slides.py) · [Scene](../../../GALLERY.md#g05-001) · [Back to studies](#studies)
 
 <a id="g05-002"></a>
 
@@ -25,15 +32,17 @@ Guide a block in one direction while allowing it to lift out.
 
 Guide a flat carriage repeatedly while shoulders capture it across the rail.
 
-- **Use and access** Feed the head through an open end. Slide back out through either end.
-- **Constraints and removal** The undercut blocks lift. The open ends allow axial escape; long contact faces can bind.
-- **Print pose and failure points** Print the track on its end to expose the profile. Check the lip and sliding faces for seams.
-- **Nominal inputs** rail length mm = 36 · carriage length mm = 10 · stroke mm = 16.
-- **Editable geometry** [G05-002 MASTER](../../G05-slides-and-linear-guides.blend). Native master.
-- **Lookup terms** slide without pulling out sideways · dovetail carriage.
-- **Fit and evidence** running flank allowance unresolved. [Policy and conventions](../../README.md#inspect-and-adapt-a-pattern) · [Geometry and motion](../../validation/G05-digital.json) · [Saved-file checks](../../validation/G05-full-readback.json). Physical testing pending.
-- **Related geometry** [J01](../../../joint-reference/joint-catalog.md).
-- **Open question** Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.
+**Append** [G05-002 MASTER](../../G05-slides-and-linear-guides.blend)
+
+[![G05-002 · Captive dovetail slide in Blender](../../../scene-previews/G05/G05-002.webp)](../../../scene-previews/G05/G05-002.webp)
+
+- **Use** Feed the head through an open end. Slide back out through either end.
+- **Retention** The undercut blocks lift. The open ends allow axial escape; long contact faces can bind.
+- **Print** Print the track on its end to expose the profile. Check the lip and sliding faces for seams.
+- **Nominal** rail length 36 mm · carriage length 10 mm · stroke 16 mm
+- **Fit** running flank allowance unresolved
+
+[J01](../../../joint-reference/joint-catalog.md#j01) · [Construction](../../scripts/phase2_slides.py) · [Scene](../../../GALLERY.md#g05-002) · [Back to studies](#studies)
 
 <a id="g05-003"></a>
 
@@ -41,15 +50,17 @@ Guide a flat carriage repeatedly while shoulders capture it across the rail.
 
 Guide a flat carriage repeatedly while shoulders capture it across the rail.
 
-- **Use and access** Feed the head through an open end. Slide back out through either end.
-- **Constraints and removal** The undercut blocks lift. The open ends allow axial escape; long contact faces can bind.
-- **Print pose and failure points** Print the track on its end to expose the profile. Check the lip and sliding faces for seams.
-- **Nominal inputs** rail length mm = 36 · carriage length mm = 10 · stroke mm = 16.
-- **Editable geometry** [G05-003 MASTER](../../G05-slides-and-linear-guides.blend). Native master.
-- **Lookup terms** T-slot carriage · captive T rail.
-- **Fit and evidence** running flank allowance unresolved. [Policy and conventions](../../README.md#inspect-and-adapt-a-pattern) · [Geometry and motion](../../validation/G05-digital.json) · [Saved-file checks](../../validation/G05-full-readback.json). Physical testing pending.
-- **Related geometry** [J03](../../../joint-reference/joint-catalog.md).
-- **Open question** Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.
+**Append** [G05-003 MASTER](../../G05-slides-and-linear-guides.blend)
+
+[![G05-003 · Captive T-track slide in Blender](../../../scene-previews/G05/G05-003.webp)](../../../scene-previews/G05/G05-003.webp)
+
+- **Use** Feed the head through an open end. Slide back out through either end.
+- **Retention** The undercut blocks lift. The open ends allow axial escape; long contact faces can bind.
+- **Print** Print the track on its end to expose the profile. Check the lip and sliding faces for seams.
+- **Nominal** rail length 36 mm · carriage length 10 mm · stroke 16 mm
+- **Fit** running flank allowance unresolved
+
+[J03](../../../joint-reference/joint-catalog.md#j03) · [Construction](../../scripts/phase2_slides.py) · [Scene](../../../GALLERY.md#g05-003) · [Back to studies](#studies)
 
 <a id="g05-004"></a>
 
@@ -57,14 +68,17 @@ Guide a flat carriage repeatedly while shoulders capture it across the rail.
 
 Slide a sleeve along a round rod with free rotation about the same axis.
 
-- **Use and access** Thread the sleeve over either rod end. Slide off to remove.
-- **Constraints and removal** A single round rod cannot index rotation or stop axial escape.
-- **Print pose and failure points** Stand the sleeve on its annular end. Inspect the bore and the rod seam.
-- **Nominal inputs** rod diameter mm = 6 · sleeve length mm = 10 · stroke mm = 16.
-- **Editable geometry** [G05-004 MASTER](../../G05-slides-and-linear-guides.blend). Native master.
-- **Lookup terms** linear bushing · shaft sleeve.
-- **Fit and evidence** radial running allowance unresolved. [Policy and conventions](../../README.md#inspect-and-adapt-a-pattern) · [Geometry and motion](../../validation/G05-digital.json) · [Saved-file checks](../../validation/G05-full-readback.json). Physical testing pending.
-- **Open question** Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.
+**Append** [G05-004 MASTER](../../G05-slides-and-linear-guides.blend)
+
+[![G05-004 · Round rod and sleeve in Blender](../../../scene-previews/G05/G05-004.webp)](../../../scene-previews/G05/G05-004.webp)
+
+- **Use** Thread the sleeve over either rod end. Slide off to remove.
+- **Retention** A single round rod cannot index rotation or stop axial escape.
+- **Print** Stand the sleeve on its annular end. Inspect the bore and the rod seam.
+- **Nominal** rod diameter 6 mm · sleeve length 10 mm · stroke 16 mm
+- **Fit** radial running allowance unresolved
+
+[Construction](../../scripts/phase2_slides.py) · [Scene](../../../GALLERY.md#g05-004) · [Back to studies](#studies)
 
 <a id="g05-005"></a>
 
@@ -72,14 +86,17 @@ Slide a sleeve along a round rod with free rotation about the same axis.
 
 Extend a nested tube while its square faces maintain angular alignment.
 
-- **Use and access** Insert the inner tube from the right. Extend 16 mm, leaving 10 mm of overlap; continue out for removal.
-- **Constraints and removal** Flat faces prevent continuous roll. There is no end stop.
-- **Print pose and failure points** Stand both tubes on open ends. Check corners, wall seams and play.
-- **Nominal inputs** outer width mm = 12 · inner width mm = 8 · extended overlap mm = 10.
-- **Editable geometry** [G05-005 MASTER](../../G05-slides-and-linear-guides.blend). Native master.
-- **Lookup terms** extend without rotating · nested square sleeves.
-- **Fit and evidence** running face allowance unresolved. [Policy and conventions](../../README.md#inspect-and-adapt-a-pattern) · [Geometry and motion](../../validation/G05-digital.json) · [Saved-file checks](../../validation/G05-full-readback.json). Physical testing pending.
-- **Open question** Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.
+**Append** [G05-005 MASTER](../../G05-slides-and-linear-guides.blend)
+
+[![G05-005 · Telescoping square tubes in Blender](../../../scene-previews/G05/G05-005.webp)](../../../scene-previews/G05/G05-005.webp)
+
+- **Use** Insert the inner tube from the right. Extend 16 mm, leaving 10 mm of overlap; continue out for removal.
+- **Retention** Flat faces prevent continuous roll. There is no end stop.
+- **Print** Stand both tubes on open ends. Check corners, wall seams and play.
+- **Nominal** outer width 12 mm · inner width 8 mm · extended overlap 10 mm
+- **Fit** running face allowance unresolved
+
+[Construction](../../scripts/phase2_slides.py) · [Scene](../../../GALLERY.md#g05-005) · [Back to studies](#studies)
 
 <a id="g05-006"></a>
 
@@ -87,12 +104,18 @@ Extend a nested tube while its square faces maintain angular alignment.
 
 Stop a translating block against an end shoulder.
 
-- **Use and access** Feed the slider from the open left end. Lift it off or reverse the feed to remove it.
-- **Constraints and removal** The shoulder stops forward travel. The open top permits lift-out.
-- **Print pose and failure points** Print the channel upright, open face up. Inspect side seams, the floor and slider edges.
-- **Nominal inputs** channel length mm = 36 · slider width mm = 8 · stroke mm = 17.
-- **Editable geometry** [G05-006 MASTER](../../G05-slides-and-linear-guides.blend). Native master.
-- **Lookup terms** stop this slide at the end · end shoulder.
-- **Fit and evidence** running face allowance unresolved. [Policy and conventions](../../README.md#inspect-and-adapt-a-pattern) · [Geometry and motion](../../validation/G05-digital.json) · [Saved-file checks](../../validation/G05-full-readback.json). Physical testing pending.
-- **Open question** Nominal contact datums only. Bind the required fit to the target material, orientation and mating component before printing.
+**Append** [G05-006 MASTER](../../G05-slides-and-linear-guides.blend)
 
+[![G05-006 · Simple travel stop in Blender](../../../scene-previews/G05/G05-006.webp)](../../../scene-previews/G05/G05-006.webp)
+
+- **Use** Feed the slider from the open left end. Lift it off or reverse the feed to remove it.
+- **Retention** The shoulder stops forward travel. The open top permits lift-out.
+- **Print** Print the channel upright, open face up. Inspect side seams, the floor and slider edges.
+- **Nominal** channel length 36 mm · slider width 8 mm · stroke 17 mm
+- **Fit** running face allowance unresolved
+
+[Construction](../../scripts/phase2_slides.py) · [Scene](../../../GALLERY.md#g05-006) · [Back to studies](#studies)
+
+## Verification
+
+[Manifest](manifest.json) · [Geometry and motion](../../validation/G05-digital.json) · [Blender readback](../../validation/G05-full-readback.json) · [Trial procedures](../../validation/physical-trials.md)

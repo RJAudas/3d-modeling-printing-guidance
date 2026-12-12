@@ -6,17 +6,12 @@ from math import cos, sin, radians, pi, sqrt
 from itertools import combinations
 import numpy as np
 
-ROOT=Path(__file__).resolve().parents[1]
-G01=ROOT.parent/"joint-reference"
+from library import ROOT, G01, FILES, TITLES
 sys.path.insert(0,str(G01/"scripts"))
 from geometry import M,mf,box,cylinder,outline,prism,xz,turn,ring,hook,fuse
 from build_joint_library import solid_mesh, crop_section
 import examples as joints
 
-FILES={"G02":"G02-hinges-and-pivots","G03":"G03-locks-latches-and-catches",
-       "G04":"G04-buttons-and-actuators","G13":"G13-holes-cutouts-and-pockets","A":"phase1-assemblies"}
-TITLES={"G02":"Hinges and pivots","G03":"Locks, latches and catches","G04":"Buttons and actuators",
-        "G13":"Holes, cutouts and pockets","A":"Mechanical assemblies"}
 FIT="Etsy Modeling/skill_packages/design-durable-fdm-parts/SKILL.md#guide-entry-seat-progressively-and-retain-deliberately"
 EPS=1e-4
 

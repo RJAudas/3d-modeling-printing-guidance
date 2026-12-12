@@ -1,6 +1,6 @@
 # Phase 2 validation and physical trials
 
-All 48 entries have a saved local study. Forty own native masters and eight point to a canonical master in another gallery. Each native master was appended into an empty Blender scene. Each local source view was compared with the geometry hash of the master it identifies. Hardware and display meshes are excluded from native master exports. [Illustrated guide](../../README.md) · [Machine-readable audit](phase2-audit.json)
+All 48 entries have a saved local study. Forty own native masters and eight point to a canonical master in another gallery. Each native master was appended into an empty Blender scene. Each local source view was compared with the geometry hash of the master it identifies. Hardware and display meshes are excluded from native master exports. [Illustrated guide](../../GALLERY.md) · [Machine-readable audit](phase2-audit.json)
 
 | Gallery | Native | Canonical studies | Blocked | Digital evidence | What to check on a physical example |
 |---|---:|---:|---:|---|---|

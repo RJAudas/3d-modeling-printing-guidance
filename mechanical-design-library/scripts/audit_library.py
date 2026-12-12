@@ -1,21 +1,74 @@
 """Cross-check published IDs, sources, documentation links, readbacks and protected inputs."""
 from collections import Counter
+from functools import lru_cache
+from urllib.parse import unquote, urlsplit
+import argparse
 import hashlib,json,re
-from common import ROOT,FILES,G01
-from build import save
+from lookup import REPO, load_patterns, resolve, search
+from library import FILES, G01, ROOT, save
+from phase2_audit import check as check_phase2
+from phase2_protection import original_bytes
 from validation_paths import (
     expand_recorded_links, portable_path, publication_checksums, resolve_path, verify_hashes,
 )
 def read(p):return json.loads((ROOT/p).read_text(encoding="utf8"))
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def audit():
+
+
+@lru_cache(maxsize=None)
+def anchors(page):
+    text = page.read_text(encoding="utf8")
+    explicit = re.findall(r'<a (?:id|name)="([^"]+)"', text)
+    headings = re.findall(r"^#+ +(.+)$", text, re.M)
+    return set(explicit) | {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings}
+
+
+def check_link(page, link):
+    url = urlsplit(link)
+    if url.scheme or url.netloc:
+        return 0
+    target = (page.parent / unquote(url.path)).resolve() if url.path else page
+    assert target.exists(), (page, link, "missing file")
+    if url.fragment and target.suffix == ".md":
+        assert unquote(url.fragment) in anchors(target), (page, link, "missing section")
+    return 1
+
+
+def check_guides():
+    anchors.cache_clear()
+    pages = [REPO / name for name in ("README.md", "GALLERY.md", "AGENTS.md")]
+    for folder in (ROOT, G01, REPO / "print-studies", REPO / "templates"):
+        pages.extend(p for p in folder.rglob("*.md") if ".work" not in p.parts)
+    links = 0
+    for page in pages:
+        prose = re.sub(r"^```.*?^```[^\n]*", "", page.read_text(encoding="utf8"), flags=re.M | re.S)
+        for match in re.finditer(r'\]\((<[^>]+>|[^)\n]+)\)', prose):
+            links += check_link(page, match.group(1).strip("<>"))
+
+    rows = load_patterns()
+    gallery = (REPO / "GALLERY.md").read_text(encoding="utf8")
+    for key, row in rows.items():
+        item = resolve(rows, key)
+        for field in ("gallery", "notes", "preview", "source", "evidence", "master_evidence", "study_file", "master_file"):
+            check_link(REPO / "README.md", item[field])
+        route = f"[Study notes]({item['notes']}) · Append [{item['collection']}]({item['master_file']})"
+        assert route + "\n\n[![" + key + " " in gallery, (key, "missing gallery route")
+        assert item["master_id"] == (row["canonical_ref"] or key), key
+        assert item["collection"] == item["master_id"] + " MASTER", key
+        assert item["parts"] and search(rows, key.lower(), 1) == [key], key
+    assert "G02-002" in search(rows, "pinless hinge", 5)
+    assert search(rows, "hold lid open", 5) == ["G02-007", "G02-008"]
+    assert search(rows, "hinges", 5) == search(rows, "hinge", 5) != []
+    assert len(search(rows, "G15", 5)) == 6
+    assert not search(rows, "unknown-pattern-999", 5)
+    return links
+
+
+def audit(*, geometry=True, write_reports=False):
     registry=read("pattern-registry.json")
     reg=registry["patterns"]
-    phase2="G05-001" in reg
-    if phase2:
-        from phase2_audit import check as check_phase2
-        check_phase2()
-    assert len(reg)==(122 if phase2 else 74)
+    phase2_report = check_phase2(geometry=geometry)
+    assert len(reg) == 122
     ids=set();groups={}
     for group,file in FILES.items():
         rows=read(f"galleries/{group}/manifest.json")
@@ -27,7 +80,7 @@ def audit():
         counts=Counter(); poses=probes=0
         for pid,r in rows.items():
             ids.add(pid)
-            assert reg[pid]["collection"]==r["collection"] and (ROOT/r["source"]).is_file()
+            assert reg[pid] == dict(r, aliases=reg[pid]["aliases"]) and (ROOT/r["source"]).is_file(), pid
             assert reg[pid]["aliases"] and (ROOT/r["evidence"]).is_file()
             policy,section=r["fit_policy_ref"].split("#")
             prefix,relative=policy.split("/",1)
@@ -63,27 +116,26 @@ def audit():
         path=resolve_path(reference)
         if path is None:
             continue
-        if phase2:
-            from phase2_protection import original_bytes
-            b=original_bytes(reference)
-        else:b=path.read_bytes()
+        b = original_bytes(reference)
         i=e["offset"];block=expand_recorded_links(e["inserted"]).encode()
         assert b[i:i+len(block)]==block and hashlib.sha256(b[:i]+b[i+len(block):]).hexdigest()==e["before"]
         guide_count+=1
-    links=0;targets=set()
-    for f in ROOT.rglob("*.md"):
-        prose=re.sub(r"^```.*?^```[^\n]*","",f.read_text(encoding="utf8"),flags=re.M|re.S)
-        for match in re.finditer(r"\[[^\]]*\]\((<[^>]+>|[^)]+)\)",prose):
-            raw=match.group(1).strip("<>")
-            if raw.startswith(("https:","http:")):continue
-            dst,_,anchor=raw.partition("#");target=(f.parent/dst).resolve()
-            targets.add(target)
-            if re.fullmatch(r"(?:g\d\d-\d{3}|a\d\d)",anchor):assert f'id="{anchor}"' in target.read_text(encoding="utf8"),(f,raw)
-            links+=1
-    report=ROOT/"validation/library-audit.json"
-    assert all(p.exists() for p in targets-{report}),[str(p) for p in targets-{report} if not p.exists()]
-    save(report,dict(legacy_entries=22,phase1_entries=len(ids),phase2_entries=48 if phase2 else 0,groups=groups,
-        local_links_checked=links,protected_files_rehashed=protected_count,guides_original_bytes_verified=guide_count))
-    assert all(p.exists() for p in targets),[str(p) for p in targets if not p.exists()]
-if __name__=="__main__":audit()
+    links = check_guides()
+    if write_reports:
+        save(ROOT / "validation/phase2-audit.json", phase2_report)
+        save(ROOT / "validation/library-audit.json", dict(
+            legacy_entries=22, phase1_entries=len(ids), phase2_entries=phase2_report["phase2_entries"],
+            groups=groups, local_links_checked=links, protected_files_rehashed=protected_count,
+            guides_original_bytes_verified=guide_count))
+    print(f"Checked {len(reg)} pattern routes and {links} local links.")
 
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--quick", action="store_true", help="Use saved measurements without rebuilding Phase 2 geometry")
+    mode.add_argument("--write-reports", action="store_true", help="Refresh aggregate audit reports after all checks pass")
+    args = parser.parse_args()
+    if not __debug__:
+        parser.error("Audit checks require Python assertions. Run without -O.")
+    audit(geometry=not args.quick, write_reports=args.write_reports)

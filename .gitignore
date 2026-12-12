@@ -1,3 +1,5 @@
 *.blend[0-9]*
 __pycache__/
 /00000.log
+/mechanical-design-library/.work/
+/print-studies/*/.work/

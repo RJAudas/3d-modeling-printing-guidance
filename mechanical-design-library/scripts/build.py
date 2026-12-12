@@ -1,15 +1,12 @@
 """Prepare self-contained Blender payloads and machine-readable engineering checks."""
 import argparse
-import hashlib
 import json
-from dataclasses import asdict
+from importlib import import_module
 from common import *
 from pilots import bolt,basic_button,through,counterbore
 from hinges import basic
 
-def save(path,value):
-    path.parent.mkdir(parents=True,exist_ok=True)
-    path.write_text(json.dumps(value,indent=2,ensure_ascii=False,allow_nan=False)+"\n",encoding="utf-8")
+from library import save
 
 def run_checks(e):
     result={"travel":[],"retention":[],"variants":{}}
@@ -120,7 +117,7 @@ def prepare(group,rows,stage):
         records[e.id]=dict(info=record,master=master,section=cut,tools=shapes(e.tools),states=states,
                            variants={n:shapes(v) for n,v in e.variants.items()})
     save(stage/(group+".json"),dict(group=group,title=GROUPS[group][0] if phase2 else TITLES[group],records=records,meshes=meshes))
-    if phase2:
+    if phase2 or stage.name=="pilot":
         save(stage/(group+"-digital.json"),checks)
         save(stage/(group+"-manifest.json"),catalog)
     else:
@@ -129,22 +126,20 @@ def prepare(group,rows,stage):
 
 def run(pilot,only=None):
     from phase2_common import GROUPS
-    if only in GROUPS:
-        from importlib import import_module
-        rows=import_module("phase2_"+GROUPS[only][1]).examples()
-        # The native T-track precedes its cross-gallery mounting alias.
-        if pilot:rows=[rows[0]]
-        prepare(only,rows,ROOT/".work"/("pilot" if pilot else "full"))
-        return
-    groups={"G02":[basic(1)],"G03":[bolt()],"G04":[basic_button()],"G13":[through(),counterbore()]}
-    if not pilot:
-        import importlib
-        modules={"G02":"hinges","G03":"closures","G04":"actuators","G13":"cutouts","A":"demos"}
-        groups={k:importlib.import_module(module).all_patterns() for k,module in modules.items() if not only or k==only}
-    for g,p in groups.items():
-        if not only or g==only:prepare(g,p,ROOT/".work"/("pilot" if pilot else "full"))
-    if only is None:
-        for g in GROUPS:run(pilot,g)
+    modules={"G02":"hinges","G03":"closures","G04":"actuators","G13":"cutouts","A":"demos"}
+    pilots={"G02":lambda:[basic(1)],"G03":lambda:[bolt()],"G04":lambda:[basic_button()],
+            "G13":lambda:[through(),counterbore()]}
+    stage=ROOT/".work"/("pilot" if pilot else "full")
+    for group in ([only] if only else [*modules,*GROUPS]):
+        if group in GROUPS:
+            rows=import_module("phase2_"+GROUPS[group][1]).examples()
+            if pilot:rows=rows[:1]
+        elif pilot and group in pilots:
+            rows=pilots[group]()
+        else:
+            rows=import_module(modules[group]).all_patterns()
+            if pilot:rows=rows[:1]
+        prepare(group,rows,stage)
 
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)

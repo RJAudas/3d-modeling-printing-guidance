@@ -2,14 +2,7 @@
 from copy import copy
 from common import *
 
-GROUPS = {
-    "G05": ("Slides and linear guides", "slides"), "G06": ("Springs and compliant mechanisms", "springs"),
-    "G07": ("Ratchets, detents and indexing", "indexing"), "G14": ("Structural reinforcement", "reinforcement"),
-    "G15": ("Fasteners and hardware integration", "hardware"), "G16": ("Mounting and attachment systems", "mounts"),
-    "G17": ("Ergonomics and user interaction", "grips"), "G18": ("Printability and manufacturing patterns", "manufacturing"),
-}
-def filename(group):
-    return group+"-"+GROUPS[group][0].lower().replace(",", "").replace(" ", "-")
+from library import GROUPS, filename
 
 def study(pid, title, parts, intent, action, limits, printing, *, terms, dims, fit="not_applicable", deps=(), hardware=(), section=(1,0)):
     e=Pattern(pid,title,parts,intent,action,"",limits,printing,dependencies=deps,hardware=hardware,section=section,dimensions=dims,fit=fit)
