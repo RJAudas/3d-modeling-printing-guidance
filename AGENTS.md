@@ -1,5 +1,6 @@
 # Using the mechanical reference library
 
+- For Blender product work, follow [one working file and a scene manifest](docs/blender-projects.md). Read `SCENES.md` before edits, verify the exact master and target scene, and update the index with changes. Preserve the existing layout of reference galleries and generated catalogs.
 - Start with [the function selector](mechanical-design-library/catalog.md) or run `python mechanical-design-library/scripts/lookup.py "pinless hinge" --json` from the repository root. Use an exact ID for one study or a group such as `G16` to list its studies. The lookup needs only Python's standard library.
 - For advice, name the pattern and explain what blocks the unwanted motion, what remains free and how to assemble or release it. Cite the study or relevant test. Treat nominal dimensions, diagnostic slices and physical trials as separate evidence.
 - For a model edit, open `study_file` at `scene` to inspect the mechanism. Append `collection` from `master_file`. Paths in lookup results are relative to the repository root. Exclude display copies, cutters and hardware gauges. Keep the mating datum and verify installation, travel, retention and removal on the adapted parts.
