@@ -1,6 +1,6 @@
 # Organize Blender product projects
 
-Use one working `.blend` per product. Keep assembly views, variants, fit studies and experiments in named scenes. Preserve the existing design when exploring an alternative. Keep backups, recovered files, staging copies and component builds separate from the designated master. Print setups can have their own STLs and 3MFs. A separate product or an explicit request for a separate project can have another master.
+Use one working `.blend` per product. Keep assembly views, variants, fit studies and experiments in named scenes. Preserve the existing design when exploring an alternative. Keep backups, recovered files, staging copies and component builds separate from the designated master. Keep supplemental setups and coupons in `3mf/` and individual STLs in `stl/`. A separate product or an explicit request for a separate project can have another master.
 
 This convention applies to product work. Keep the reference galleries, named MASTER collections, study IDs and generated library manifests in their existing layout.
 
@@ -15,11 +15,20 @@ Put `SCENES.md` next to the working file. Use one row per saved scene, one Prima
 
 | Exact scene | Role | What it contains | Why open it | Edit scope and shared data | Exports |
 | --- | --- | --- | --- | --- | --- |
-| 01 Assembly | Primary | Box with sliding lid | Check the preferred design | Edit the common base here. Recheck 02 | [Box](3mf/box.3mf) |
-| 02 Snap lid | Variant | Second lid on the same base | Compare release effort | Edit the independent lid only | [Lid](stl/snap-lid.stl) |
+| 01 Assembly | Primary | Box with sliding lid | Check the preferred design | Edit the common base here. Recheck 02 | [Plate 1](<Storage Box.3mf>) |
+| 02 Snap lid | Variant | Second lid on the same base | Compare release effort | Edit the independent lid only | [Plate 2](<Storage Box.3mf>) |
 | 03 Section | Study | Section through the slide | Check running clearance | Inspect here. Edit the slide in 01 | — |
 | 04 Original lid | Archive | First lid before the fit change | Compare the original seat | Preserve unchanged | — |
 ```
+
+## Publish the print project
+
+Always deliver an editable, colored Bambu Studio project for the **Bambu Lab P3C** at the product root, beside the Blender master. Use the same basename, for example `Storage Box.blend` and `Storage Box.3mf`. Refresh this stable file on printable geometry, plate layout or color changes. Follow explicit user exceptions. Folder setup and design discussion alone do not create model or print files.
+
+1. Stage the current printable parts at full size. Keep matched alternatives on named plates and include shared parts once. Preserve the user's P3C nozzle, bed, material and process choices. Keep separate artwork and inspection geometry out of the print unless requested.
+2. Assign solid parts and contrasting faces to the intended filament colors. Regenerate thumbnails, reopen in Bambu Studio and check the filament preview against Blender. A palette alone can still print entirely from slot 1.
+3. Test-slice all plates. Verify the part list, orientation, dimensions, per-part color extrusion and [prime tower paths](../README.md#slicer-guidance) on every multicolor plate. Use the [P3C checker and publishing instructions](https://github.com/RJAudas/codex-skills/blob/master/.agents/skills/coordinate-blender-assemblies/references/p3c-export.md) when available. Do not send a print.
+4. Back up the prior 3MF before publishing the checked project. Keep the last good version if validation fails and flag the issue. Update the README and scene table with root links and plate choices. Report the settings, spool mapping and any warnings.
 
 ## Route an edit
 
