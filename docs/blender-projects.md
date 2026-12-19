@@ -39,6 +39,17 @@ When correcting a loose fit, keep the hinge, closed position and catch fixed whe
 
 Check that the relaxed catch blocks an initial lift and that the pressed arm clears it through opening and closing. Test the full-size parts in their print orientations for play, binding, complete return and repeated release before treating the fit as proven.
 
+### Keep the latch engaged across hinge play
+
+A lid that stays caught when pushed toward the hook and lifts free when pushed away has failed the retention test, even with zero seated gap. Check the actual shoulder bearing on the tab. Exclude the entry ramp, rounded corners and any area lost to sag or support cleanup.
+
+* Give locating screws, hinge cheeks and moving barrels the smallest running fit the actual print and hardware allow. Use a close locating fit on the fixed side and just enough bearing clearance for free rotation. Reduce excess end float between the cheeks. Keep a short entry chamfer separate from the bearing. Do not rely on tightening the nut until the hinge binds.
+* Measure the screw where it bears and the printed holes in their working orientation. For round coaxial bores, a first bound on travel from center is half the fixed hole's diametral clearance plus half the moving hole's. A 3.00 mm shank in 3.50 and 3.56 mm bores allows 0.53 mm from center, or 1.06 mm between extremes, before tilt. Check yaw over the bearing span, end float, flex, wear and print error at the latch itself. Use measured travel at the tab when available and avoid counting the same play twice.
+* Subtract motion away from the hook and edge losses from usable overlap. Require positive bearing with reserve for handling. If needed, lengthen the flat hook with a backed root and keep its lead-in. At the opposite limit, verify local tab travel clears the longer nose across its whole width before the arm bottoms out. The thumb can move farther than the part under the hook. Check both end positions along the screw as well.
+* For an exposed flat hook underside, provide a removable support when the slice or print shows it needs one. Use an accessible breakaway web, a controlled release gap and a grip or cutter entry. Keep attachments off the bearing face. Inspect the sliced separation and check that automatic supports do not fill the removal path.
+
+Test a full-size hinge-to-hook sample with the actual screw, nut, material and print orientation. Push and rock the closed lid in each direction and lift at both corners without touching the release. Reject any escape. Then hold it at each limit, press, open, close and release repeatedly. Check for rubbing, incomplete return, damaged edges and new play. Treat untested clearances as trial dimensions.
+
 ## Ramp raised lettering on upright walls
 
 A short horizontal ledge under a letter can sag even when the slicer places no support there. In the intended print orientation, start each downward-facing stroke flush with the wall and slope its underside up and out to the raised face. Apply this to curves, crossbars, the tops of openings inside letters and separate marks such as apostrophes. A bevel around the outside of the word can leave unsupported starts inside it.
