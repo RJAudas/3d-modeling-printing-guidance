@@ -31,6 +31,14 @@ Always deliver an editable, colored Bambu Studio project for the **Bambu Lab P3C
 4. Test-slice all plates with the reviewed poses fixed. Inspect the actual first layer of every object for the intended contact area and isolated starts. Verify the part list, orientation, dimensions, per-part color extrusion and [prime tower paths](../README.md#slicer-guidance) on every multicolor plate. Use the [P3C checker and publishing instructions](https://github.com/RJAudas/codex-skills/blob/master/.agents/skills/coordinate-blender-assemblies/references/p3c-export.md) when available. Do not send a print.
 5. Back up the prior 3MF before publishing the checked project. Keep the last good version if validation fails and flag the issue. Update the README and scene table with root links and plate choices. Report the settings, spool mapping and any warnings.
 
+## Seat snap latches without a gap
+
+For a snug snap latch, design the two retaining faces to touch when fully closed. Target **0.00 mm nominal gap** in the opening direction between the seated arm and the underside of its catch. A gap here allows the lid to lift before the catch takes load. Measure it in a section through the actual overlap. Record the overlap and the clearance for sideways release separately.
+
+When correcting a loose fit, keep the hinge, closed position and catch fixed where possible. Build up the arm toward the catch from its existing base. Check the flexible root, available travel, bed contact and opening stops after thickening. Keep running clearance along sliding faces and around the pivot. Zero nominal gap does not create preload. Use interference only with a deliberate flex path and a measured fit test.
+
+Check that the relaxed catch blocks an initial lift and that the pressed arm clears it through opening and closing. Test the full-size parts in their print orientations for play, binding, complete return and repeated release before treating the fit as proven.
+
 ## Ramp raised lettering on upright walls
 
 A short horizontal ledge under a letter can sag even when the slicer places no support there. In the intended print orientation, start each downward-facing stroke flush with the wall and slope its underside up and out to the raised face. Apply this to curves, crossbars, the tops of openings inside letters and separate marks such as apostrophes. A bevel around the outside of the word can leave unsupported starts inside it.
