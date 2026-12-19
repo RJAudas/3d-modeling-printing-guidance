@@ -31,6 +31,16 @@ Always deliver an editable, colored Bambu Studio project for the **Bambu Lab P3C
 4. Test-slice all plates with the reviewed poses fixed. Inspect the actual first layer of every object for the intended contact area and isolated starts. Verify the part list, orientation, dimensions, per-part color extrusion and [prime tower paths](../README.md#slicer-guidance) on every multicolor plate. Use the [P3C checker and publishing instructions](https://github.com/RJAudas/codex-skills/blob/master/.agents/skills/coordinate-blender-assemblies/references/p3c-export.md) when available. Do not send a print.
 5. Back up the prior 3MF before publishing the checked project. Keep the last good version if validation fails and flag the issue. Update the README and scene table with root links and plate choices. Report the settings, spool mapping and any warnings.
 
+## Ramp raised lettering on upright walls
+
+A short horizontal ledge under a letter can sag even when the slicer places no support there. In the intended print orientation, start each downward-facing stroke flush with the wall and slope its underside up and out to the raised face. Apply this to curves, crossbars, the tops of openings inside letters and separate marks such as apostrophes. A bevel around the outside of the word can leave unsupported starts inside it.
+
+One way to build the ramp is to shift the front outline upward relative to the outline at the wall and join matching edges. Keep the face readable and check the openings from the front. For two colors, a matching recess can carry the lettering into the wall so the first colored line has enough width. Keep the two volumes in contact without overlap.
+
+For a straight ramp, the outward step per layer is `projection × layer height / rise`. In one test slice, 0.72 mm of projection over 0.88 mm of rise gave about 0.16 mm per 0.20 mm layer. The square ledge produced overhang paths without support. The ramp sliced without either at the lettering. This was a digital check with a 0.4 mm nozzle. Pick the slope for the actual line width, layer height and material.
+
+Inspect the first few layers of each stroke for overlap with the layer below, missing thin lines, bridges and support. Check small openings and punctuation in the filament preview. For a physical test, crop a full-size strip and keep it upright like the wall, even if Auto Rotate favors its back.
+
 ## Route an edit
 
 1. Read the project instructions and manifest. Identify the requested design, its source scene and affected consumers. If the manifest is missing or stale, inspect the saved scenes and any live changes. File dates, backup suffixes and the current viewport alone are insufficient to pick the master.
