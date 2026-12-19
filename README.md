@@ -19,9 +19,11 @@ Already have an ID? Run `python mechanical-design-library/scripts/lookup.py G15-
 
 ## Slicer guidance
 
-Prefer **Arachne** as the default wall generator for single-color and multicolor FDM prints. Use it for new jobs and fit samples unless the user or a validated project specifies another generator. Check object overrides when reusing a 3MF and inspect the sliced paths around thin walls, lettering and mating surfaces.
+For every new or edited 3MF, set **Wall generator** to **Arachne**, turn on **Enable support** and **Enable prime tower**, and verify all three after reopening. Check imported parts and local overrides on every plate. Apply this to single-color and multicolor jobs, fit samples, re-exports and combined projects. Use `wall_generator=arachne`, `enable_support=1` and `enable_prime_tower=1`. Keep the separate `slicing_mode` unchanged. Honor explicit user exceptions.
 
-Always enable a **prime tower** on every plate that prints more than one filament color, including toolchanger prints. Reserve space for the tower when arranging the plate. After slicing, verify in Preview that the tower has extrusion paths at color changes before saving the print-ready 3MF.
+Check the project and any plate, object, part or height-range settings after the last import. Clear conflicting overrides and reslice. Inspect thin walls, lettering, mating faces and access for removing supports. Use local blockers to keep breakaway gaps clear while support remains enabled.
+
+Keep the **prime tower** enabled in the saved project. Single-color plates may have no tower paths. Verify actual tower extrusion on multicolor plates, including toolchanger prints. Reserve space for the tower when arranging the plate. After slicing, verify in Preview that the tower has extrusion paths at color changes before saving the print-ready 3MF.
 
 ## Applied examples
 
